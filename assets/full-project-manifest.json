@@ -1,0 +1,566 @@
+{
+  "syneste": [
+    {
+      "file": "full-syneste-001.webp",
+      "name": "Syneste_1.png"
+    },
+    {
+      "file": "full-syneste-002.webp",
+      "name": "Syneste_2.png"
+    },
+    {
+      "file": "full-syneste-003.webp",
+      "name": "Syneste_3.png"
+    },
+    {
+      "file": "full-syneste-004.webp",
+      "name": "Syneste_4.png"
+    },
+    {
+      "file": "full-syneste-005.webp",
+      "name": "Syneste_5.png"
+    },
+    {
+      "file": "full-syneste-006.webp",
+      "name": "Syneste_Cover.png"
+    }
+  ],
+  "pizza": [
+    {
+      "file": "full-pizza-001.webp",
+      "name": "Pizza Saucer-1.jpg"
+    },
+    {
+      "file": "full-pizza-002.webp",
+      "name": "Pizza Saucer-2.jpg"
+    },
+    {
+      "file": "full-pizza-003.webp",
+      "name": "Pizza Saucer-3.jpg"
+    },
+    {
+      "file": "full-pizza-004.webp",
+      "name": "Pizza Saucer封面.jpg"
+    },
+    {
+      "file": "full-pizza-005.webp",
+      "name": "Pizza Saucer封面新.jpg"
+    }
+  ],
+  "star": [
+    {
+      "file": "full-star-001.webp",
+      "name": "character animation.gif"
+    },
+    {
+      "file": "full-star-002.webp",
+      "name": "enemy animation.gif"
+    },
+    {
+      "file": "full-star-003.webp",
+      "name": "new character animation.gif"
+    },
+    {
+      "file": "full-star-004.webp",
+      "name": "Star and Dream-1.jpg"
+    },
+    {
+      "file": "full-star-005.webp",
+      "name": "Star and Dream-2.jpg"
+    },
+    {
+      "file": "full-star-006.webp",
+      "name": "Star and Dream-3.jpg"
+    },
+    {
+      "file": "full-star-007.webp",
+      "name": "Star and Dream-4.jpg"
+    },
+    {
+      "file": "full-star-008.webp",
+      "name": "Star and Dream-5.jpg"
+    },
+    {
+      "file": "full-star-009.webp",
+      "name": "Star and Dream-6.jpg"
+    },
+    {
+      "file": "full-star-010.webp",
+      "name": "Star and Dream-7.jpg"
+    },
+    {
+      "file": "full-star-011.webp",
+      "name": "Star and Dream封面.jpg"
+    },
+    {
+      "file": "full-star-012.webp",
+      "name": "Star and Dream封面新.jpg"
+    },
+    {
+      "file": "full-star-013.webp",
+      "name": "分镜.jpg"
+    }
+  ],
+  "alta": [
+    {
+      "file": "full-alta-001.webp",
+      "name": "Alta-1.jpg"
+    },
+    {
+      "file": "full-alta-002.webp",
+      "name": "Alta-2.jpg"
+    },
+    {
+      "file": "full-alta-003.webp",
+      "name": "Alta-3.jpg"
+    },
+    {
+      "file": "full-alta-004.webp",
+      "name": "Alta-4.jpg"
+    },
+    {
+      "file": "full-alta-005.webp",
+      "name": "Alta封面.jpg"
+    },
+    {
+      "file": "full-alta-006.webp",
+      "name": "Alta封面新.jpg"
+    }
+  ],
+  "awake": [
+    {
+      "file": "full-awake-001.webp",
+      "name": "Awake in a Dream-1.jpg"
+    },
+    {
+      "file": "full-awake-002.webp",
+      "name": "Awake in a Dream-2-1.jpg"
+    },
+    {
+      "file": "full-awake-003.webp",
+      "name": "Awake in a Dream-2-2.jpg"
+    },
+    {
+      "file": "full-awake-004.webp",
+      "name": "Awake in a Dream-2.jpg"
+    },
+    {
+      "file": "full-awake-005.webp",
+      "name": "Awake in a Dream-3-1.jpg"
+    },
+    {
+      "file": "full-awake-006.webp",
+      "name": "Awake in a Dream-3-2.jpg"
+    },
+    {
+      "file": "full-awake-007.webp",
+      "name": "Awake in a Dream-3.jpg"
+    },
+    {
+      "file": "full-awake-008.webp",
+      "name": "Awake in a Dream-4-1.jpg"
+    },
+    {
+      "file": "full-awake-009.webp",
+      "name": "Awake in a Dream-4-2.jpg"
+    },
+    {
+      "file": "full-awake-010.webp",
+      "name": "Awake in a Dream-4.jpg"
+    },
+    {
+      "file": "full-awake-011.webp",
+      "name": "Awake in a Dream.jpg"
+    },
+    {
+      "file": "full-awake-012.webp",
+      "name": "Awake in a Dream新.jpg"
+    }
+  ],
+  "dive": [
+    {
+      "file": "full-dive-001.webp",
+      "name": "0718d7f0-9d31-4b4d-9486-92b448857d3d.png"
+    },
+    {
+      "file": "full-dive-002.webp",
+      "name": "b87b1dbf-6d80-4ea5-bd78-e564af9bee46.png"
+    },
+    {
+      "file": "full-dive-003.webp",
+      "name": "DiveIn_1.png"
+    },
+    {
+      "file": "full-dive-004.webp",
+      "name": "DiveIn_2.png"
+    },
+    {
+      "file": "full-dive-005.webp",
+      "name": "DiveIn_3.png"
+    },
+    {
+      "file": "full-dive-006.webp",
+      "name": "DiveIn_4.png"
+    },
+    {
+      "file": "full-dive-007.webp",
+      "name": "DiveIn_5.png"
+    },
+    {
+      "file": "full-dive-008.webp",
+      "name": "DiveIn_6.png"
+    },
+    {
+      "file": "full-dive-009.webp",
+      "name": "DiveIn_7.png"
+    },
+    {
+      "file": "full-dive-010.webp",
+      "name": "DiveIn_8.png"
+    },
+    {
+      "file": "full-dive-011.webp",
+      "name": "DiveIn_9.png"
+    },
+    {
+      "file": "full-dive-012.webp",
+      "name": "DiveIn_Cover.png"
+    }
+  ],
+  "endmon": [
+    {
+      "file": "full-endmon-001.webp",
+      "name": "Character_Ardeila.png"
+    },
+    {
+      "file": "full-endmon-002.webp",
+      "name": "Character_Chenqianyu(shazi).png"
+    },
+    {
+      "file": "full-endmon-003.webp",
+      "name": "Character_Estella.png"
+    },
+    {
+      "file": "full-endmon-004.webp",
+      "name": "Character_Fluorite.png"
+    },
+    {
+      "file": "full-endmon-005.webp",
+      "name": "Character_Saixi.png"
+    },
+    {
+      "file": "full-endmon-006.webp",
+      "name": "Character_Tangtang.png"
+    },
+    {
+      "file": "full-endmon-007.webp",
+      "name": "Skill Effects_Ardeila.png"
+    },
+    {
+      "file": "full-endmon-008.webp",
+      "name": "Skill Effects_Blank.png"
+    },
+    {
+      "file": "full-endmon-009.webp",
+      "name": "Skill Effects_Chen qianyu.png"
+    },
+    {
+      "file": "full-endmon-010.webp",
+      "name": "Skill Effects_Estella.png"
+    },
+    {
+      "file": "full-endmon-011.webp",
+      "name": "Skill Effects_Fluorite.png"
+    },
+    {
+      "file": "full-endmon-012.webp",
+      "name": "Skill Effects_Saixi.png"
+    },
+    {
+      "file": "full-endmon-013.webp",
+      "name": "Skill Effects_Tangtang.png"
+    }
+  ],
+  "dig": [
+    {
+      "file": "full-dig-001.webp",
+      "name": "Enemy / Goblin_1.png"
+    },
+    {
+      "file": "full-dig-002.webp",
+      "name": "Enemy / Goblin_2.png"
+    },
+    {
+      "file": "full-dig-003.webp",
+      "name": "Enemy / Goblin_BOSS.png"
+    },
+    {
+      "file": "full-dig-004.webp",
+      "name": "Enemy / GoblinTribe.png"
+    },
+    {
+      "file": "full-dig-005.webp",
+      "name": "Enemy / Slime_1.png"
+    },
+    {
+      "file": "full-dig-006.webp",
+      "name": "Enemy / Slime_2.png"
+    },
+    {
+      "file": "full-dig-007.webp",
+      "name": "Enemy / Slime_3.png"
+    },
+    {
+      "file": "full-dig-008.webp",
+      "name": "Enemy / SlimeCave.png"
+    },
+    {
+      "file": "full-dig-009.webp",
+      "name": "Tile / Base_1.png"
+    },
+    {
+      "file": "full-dig-010.webp",
+      "name": "Tile / Base_2.png"
+    },
+    {
+      "file": "full-dig-011.webp",
+      "name": "Tile / Base_3.png"
+    },
+    {
+      "file": "full-dig-012.webp",
+      "name": "Tile / BaseStone_down.png"
+    },
+    {
+      "file": "full-dig-013.webp",
+      "name": "Tile / BaseStone_downleft.png"
+    },
+    {
+      "file": "full-dig-014.webp",
+      "name": "Tile / BaseStone_downright.png"
+    },
+    {
+      "file": "full-dig-015.webp",
+      "name": "Tile / BaseStone_middleleft.png"
+    },
+    {
+      "file": "full-dig-016.webp",
+      "name": "Tile / BaseStone_middleright.png"
+    },
+    {
+      "file": "full-dig-017.webp",
+      "name": "Tile / BaseStone_top.png"
+    },
+    {
+      "file": "full-dig-018.webp",
+      "name": "Tile / BaseStone_topleft.png"
+    },
+    {
+      "file": "full-dig-019.webp",
+      "name": "Tile / BaseStone_topright.png"
+    },
+    {
+      "file": "full-dig-020.webp",
+      "name": "Tile / Bedrock_1.png"
+    },
+    {
+      "file": "full-dig-021.webp",
+      "name": "Tile / Bedrock_2.png"
+    },
+    {
+      "file": "full-dig-022.webp",
+      "name": "Tile / Bedrock_3.png"
+    },
+    {
+      "file": "full-dig-023.webp",
+      "name": "Tile / BedrockStone_down.png"
+    },
+    {
+      "file": "full-dig-024.webp",
+      "name": "Tile / BedrockStone_downleft.png"
+    },
+    {
+      "file": "full-dig-025.webp",
+      "name": "Tile / BedrockStone_downright.png"
+    },
+    {
+      "file": "full-dig-026.webp",
+      "name": "Tile / BedrockStone_middleleft.png"
+    },
+    {
+      "file": "full-dig-027.webp",
+      "name": "Tile / BedrockStone_middleright.png"
+    },
+    {
+      "file": "full-dig-028.webp",
+      "name": "Tile / BedrockStone_top.png"
+    },
+    {
+      "file": "full-dig-029.webp",
+      "name": "Tile / BedrockStone_topleft.png"
+    },
+    {
+      "file": "full-dig-030.webp",
+      "name": "Tile / BedrockStone_topright.png"
+    },
+    {
+      "file": "full-dig-031.webp",
+      "name": "Tile / Gold_1.png"
+    },
+    {
+      "file": "full-dig-032.webp",
+      "name": "Tile / Gold_2.png"
+    },
+    {
+      "file": "full-dig-033.webp",
+      "name": "Tile / Stone_1 拷贝.png"
+    },
+    {
+      "file": "full-dig-034.webp",
+      "name": "Tile / Stone_1.png"
+    },
+    {
+      "file": "full-dig-035.webp",
+      "name": "Tile / Stone_2.png"
+    },
+    {
+      "file": "full-dig-036.webp",
+      "name": "Tile / Stone_3_.png"
+    },
+    {
+      "file": "full-dig-037.webp",
+      "name": "Tile / StoneBase_down.png"
+    },
+    {
+      "file": "full-dig-038.webp",
+      "name": "Tile / StoneBase_downleft.png"
+    },
+    {
+      "file": "full-dig-039.webp",
+      "name": "Tile / StoneBase_downright.png"
+    },
+    {
+      "file": "full-dig-040.webp",
+      "name": "Tile / StoneBase_middleleft.png"
+    },
+    {
+      "file": "full-dig-041.webp",
+      "name": "Tile / StoneBase_middleright.png"
+    },
+    {
+      "file": "full-dig-042.webp",
+      "name": "Tile / StoneBase_top.png"
+    },
+    {
+      "file": "full-dig-043.webp",
+      "name": "Tile / StoneBase_topleft.png"
+    },
+    {
+      "file": "full-dig-044.webp",
+      "name": "Tile / StoneBase_topright.png"
+    },
+    {
+      "file": "full-dig-045.webp",
+      "name": "Tile / StoneBedrock_down.png"
+    },
+    {
+      "file": "full-dig-046.webp",
+      "name": "Tile / StoneBedrock_downleft.png"
+    },
+    {
+      "file": "full-dig-047.webp",
+      "name": "Tile / StoneBedrock_downright.png"
+    },
+    {
+      "file": "full-dig-048.webp",
+      "name": "Tile / StoneBedrock_middleleft.png"
+    },
+    {
+      "file": "full-dig-049.webp",
+      "name": "Tile / StoneBedrock_middleright.png"
+    },
+    {
+      "file": "full-dig-050.webp",
+      "name": "Tile / StoneBedrock_top.png"
+    },
+    {
+      "file": "full-dig-051.webp",
+      "name": "Tile / StoneBedrock_topleft.png"
+    },
+    {
+      "file": "full-dig-052.webp",
+      "name": "Tile / StoneBedrock_topright.png"
+    },
+    {
+      "file": "full-dig-053.webp",
+      "name": "Tower / AOEShootingTower.png"
+    },
+    {
+      "file": "full-dig-054.webp",
+      "name": "Tower / AOEShootingTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-055.webp",
+      "name": "Tower / Bullet_AOEShootingTower.png"
+    },
+    {
+      "file": "full-dig-056.webp",
+      "name": "Tower / Bullet_ShootingTower.png"
+    },
+    {
+      "file": "full-dig-057.webp",
+      "name": "Tower / CoreTower.png"
+    },
+    {
+      "file": "full-dig-058.webp",
+      "name": "Tower / CoreTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-059.webp",
+      "name": "Tower / DefenseTower.png"
+    },
+    {
+      "file": "full-dig-060.webp",
+      "name": "Tower / DefenseTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-061.webp",
+      "name": "Tower / Destroy_BOMB.png"
+    },
+    {
+      "file": "full-dig-062.webp",
+      "name": "Tower / ExplosionEffects.png"
+    },
+    {
+      "file": "full-dig-063.webp",
+      "name": "Tower / ResourceTower.png"
+    },
+    {
+      "file": "full-dig-064.webp",
+      "name": "Tower / ResourceTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-065.webp",
+      "name": "Tower / ShootingTower.png"
+    },
+    {
+      "file": "full-dig-066.webp",
+      "name": "Tower / ShootingTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-067.webp",
+      "name": "Tower / SignalTower.png"
+    },
+    {
+      "file": "full-dig-068.webp",
+      "name": "Tower / SignalTower_Skin1.png"
+    },
+    {
+      "file": "full-dig-069.webp",
+      "name": "Tower / Sub-CoreTower.png"
+    },
+    {
+      "file": "full-dig-070.webp",
+      "name": "Tower / Sub-CoreTower_Skin1.png"
+    }
+  ]
+}

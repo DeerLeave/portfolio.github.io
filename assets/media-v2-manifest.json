@@ -1,0 +1,410 @@
+{
+  "dig": [
+    {
+      "file": "full-dig-004.webp",
+      "name": "GoblinTribe.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-001.webp",
+      "name": "Goblin_1.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-002.webp",
+      "name": "Goblin_2.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-003.webp",
+      "name": "Goblin_BOSS.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-008.webp",
+      "name": "SlimeCave.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-005.webp",
+      "name": "Slime_1.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-006.webp",
+      "name": "Slime_2.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-007.webp",
+      "name": "Slime_3.png",
+      "group": "Enemy"
+    },
+    {
+      "file": "full-dig-012.webp",
+      "name": "BaseStone_down.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-013.webp",
+      "name": "BaseStone_downleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-014.webp",
+      "name": "BaseStone_downright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-015.webp",
+      "name": "BaseStone_middleleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-016.webp",
+      "name": "BaseStone_middleright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-017.webp",
+      "name": "BaseStone_top.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-018.webp",
+      "name": "BaseStone_topleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-019.webp",
+      "name": "BaseStone_topright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-009.webp",
+      "name": "Base_1.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-010.webp",
+      "name": "Base_2.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-011.webp",
+      "name": "Base_3.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-023.webp",
+      "name": "BedrockStone_down.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-024.webp",
+      "name": "BedrockStone_downleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-025.webp",
+      "name": "BedrockStone_downright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-026.webp",
+      "name": "BedrockStone_middleleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-027.webp",
+      "name": "BedrockStone_middleright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-028.webp",
+      "name": "BedrockStone_top.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-029.webp",
+      "name": "BedrockStone_topleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-030.webp",
+      "name": "BedrockStone_topright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-020.webp",
+      "name": "Bedrock_1.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-021.webp",
+      "name": "Bedrock_2.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-022.webp",
+      "name": "Bedrock_3.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-031.webp",
+      "name": "Gold_1.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-032.webp",
+      "name": "Gold_2.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-038.webp",
+      "name": "StoneBase_downleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-039.webp",
+      "name": "StoneBase_downright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-043.webp",
+      "name": "StoneBase_topleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-044.webp",
+      "name": "StoneBase_topright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-045.webp",
+      "name": "StoneBedrock_down.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-046.webp",
+      "name": "StoneBedrock_downleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-047.webp",
+      "name": "StoneBedrock_downright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-048.webp",
+      "name": "StoneBedrock_middleleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-050.webp",
+      "name": "StoneBedrock_top.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-051.webp",
+      "name": "StoneBedrock_topleft.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-052.webp",
+      "name": "StoneBedrock_topright.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-033.webp",
+      "name": "Stone_1 拷贝.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-035.webp",
+      "name": "Stone_2.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-036.webp",
+      "name": "Stone_3_.png",
+      "group": "Tile"
+    },
+    {
+      "file": "full-dig-053.webp",
+      "name": "AOEShootingTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-054.webp",
+      "name": "AOEShootingTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-055.webp",
+      "name": "Bullet_AOEShootingTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-056.webp",
+      "name": "Bullet_ShootingTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-057.webp",
+      "name": "CoreTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-058.webp",
+      "name": "CoreTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-059.webp",
+      "name": "DefenseTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-060.webp",
+      "name": "DefenseTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-061.webp",
+      "name": "Destroy_BOMB.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-062.webp",
+      "name": "ExplosionEffects.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-063.webp",
+      "name": "ResourceTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-064.webp",
+      "name": "ResourceTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-065.webp",
+      "name": "ShootingTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-066.webp",
+      "name": "ShootingTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-067.webp",
+      "name": "SignalTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-068.webp",
+      "name": "SignalTower_Skin1.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-069.webp",
+      "name": "Sub-CoreTower.png",
+      "group": "Tower"
+    },
+    {
+      "file": "full-dig-070.webp",
+      "name": "Sub-CoreTower_Skin1.png",
+      "group": "Tower"
+    }
+  ],
+  "models": [
+    {
+      "file": "model-extra-01.gif",
+      "name": "Attack_animation_Playblast.gif"
+    },
+    {
+      "file": "model-extra-02.gif",
+      "name": "ThrowBall_animation_Playblast.gif"
+    },
+    {
+      "file": "model-extra-03.gif",
+      "name": "ZombieWalking_Playblast.gif"
+    },
+    {
+      "file": "model-extra-04.webp",
+      "name": "协议塔--.png"
+    },
+    {
+      "file": "model-extra-05.webp",
+      "name": "协议塔.png"
+    },
+    {
+      "file": "model-extra-07.webp",
+      "name": "核心塔-3（带背景）.png"
+    },
+    {
+      "file": "model-extra-08.webp",
+      "name": "浮标.png"
+    },
+    {
+      "file": "model-extra-09.webp",
+      "name": "海下地图.png"
+    },
+    {
+      "file": "model-extra-10.webp",
+      "name": "海面浮标-1.png"
+    },
+    {
+      "file": "model-extra-11.webp",
+      "name": "海面浮标-2.png"
+    },
+    {
+      "file": "model-extra-12.gif",
+      "name": "海面浮标.gif"
+    },
+    {
+      "file": "model-extra-13.webp",
+      "name": "源石.png"
+    }
+  ],
+  "awake": [
+    {
+      "file": "awake-current-01.webp",
+      "name": "Awake in a Dream-1.jpg"
+    },
+    {
+      "file": "awake-current-02.webp",
+      "name": "Awake in a Dream-2.jpg"
+    },
+    {
+      "file": "awake-current-03.webp",
+      "name": "Awake in a Dream-3.jpg"
+    },
+    {
+      "file": "awake-current-04.webp",
+      "name": "Awake in a Dream-4.jpg"
+    },
+    {
+      "file": "awake-current-05.webp",
+      "name": "Awake in a Dream新.jpg"
+    }
+  ],
+  "star_gifs": [
+    {
+      "file": "star-animation-1.gif",
+      "name": "character animation.gif"
+    },
+    {
+      "file": "star-animation-2.gif",
+      "name": "enemy animation.gif"
+    },
+    {
+      "file": "star-animation-3.gif",
+      "name": "new character animation.gif"
+    }
+  ]
+}
