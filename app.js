@@ -171,7 +171,7 @@
       role: bi("3D 美术 / 关卡设计 / VFX", "3D ART / LEVEL DESIGN / VFX"),
       type: bi("GameJam / 3D / 动作", "GAME JAM / 3D / ACTION"),
       tagline: bi("冲入不断变化的空间，在速度与风险之间寻找突破口。", "Dive into a shifting space and find an opening between speed and risk."),
-      description: bi("围绕“突入”主题制作的 GameJam 项目，以快速移动、空间穿越和高强度视觉反馈构成体验。", "A game-jam project built around the theme of diving in, combining rapid movement, spatial traversal, and high-impact visual feedback."),
+      description: bi("围绕“膨胀（Inflate）”主题制作的 Game Jam 项目，以快速移动、空间穿越和高强度视觉反馈构成体验。", "A Game Jam project created around the theme “Inflate,” combining rapid movement, spatial traversal, and high-impact visual feedback."),
       contribution: bi("负责模型资产、地图场景、关卡布局与视觉特效，快速建立统一的 3D 视觉和可玩空间。", "Created models, environments, level layouts, and VFX, rapidly establishing a coherent 3D look and playable space."),
       cover: "dive-cover.webp", images: ["dive-1.webp", "dive-2.webp", "dive-3.webp", "vfx-loop.webp"],
       tags: ["Game Jam", "3D", "VFX"],
@@ -184,7 +184,7 @@
       slug: "orbiting", file: "orbiting.html", group: "gamejam", year: "2025.11",
       title: bi("ORBITING", "ORBITING"),
       label: bi("Roll Your Fate Game Jam", "ROLL YOUR FATE GAME JAM"),
-      role: bi("关卡设计 / 环境布局 / 3D 美术", "LEVEL DESIGN / ENVIRONMENT LAYOUT / 3D ART"),
+      role: bi("地编 / 关卡设计 / 3D 美术", "LEVEL ART / LEVEL DESIGN / 3D ART"),
       type: bi("GameJam / 3D", "GAME JAM / 3D"),
       tagline: bi("在失控的轨道设施中探索，以空间布局引导紧张节奏。", "Navigate an orbital facility where spatial layout drives tension."),
       description: bi("围绕轨道设施展开的短篇 3D 游戏，通过环境结构、路线和空间叙事建立探索体验。", "A short 3D game set in an orbital facility, using environment structure, routes, and spatial storytelling to shape exploration."),
@@ -248,7 +248,9 @@
     Tower: [53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70]
   };
   function digGroup(key, title) {
-    return { title: title, files: digFiles[key].map(function (n, i) { return { file: "full-dig-" + String(n).padStart(3,"0") + ".webp", name: digNames[key][i] + ".png" }; }) };
+    var files = digFiles[key].map(function (n, i) { return { file: "full-dig-" + String(n).padStart(3,"0") + ".webp", name: digNames[key][i] + ".png" }; });
+    files.sort(function (a, b) { return a.name.localeCompare(b.name, "en", { numeric: true, sensitivity: "base" }); });
+    return { title: title, files: files };
   }
 
   var expandedMedia = {
@@ -278,7 +280,7 @@
       cover: "official-pizza-banner.webp", bannerType: bi("项目页宣传图", "PROJECT PAGE PROMOTIONAL IMAGE"),
       personal: fileRange("pizza", 1, 5)
     },
-    "star-and-dream": { cover: "full-star-012.webp", bannerType: bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"), personal: ["star-animation-1.gif","star-animation-2.gif","star-animation-3.gif"].concat(fileRange("star", 4, 10),["full-star-012.webp","full-star-013.webp"]) },
+    "star-and-dream": { cover: "full-star-012.webp", bannerType: bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"), personal: ["star-animation-1.webp","star-animation-2.webp","star-animation-3.webp"].concat(fileRange("star", 4, 10),["full-star-012.webp","full-star-013.webp"]) },
     "alta-centauri": { cover: "official-alta-banner.webp", bannerType: bi("项目视频宣传图", "PROJECT VIDEO PROMOTIONAL IMAGE"), personal: fileRange("alta", 1, 6) },
     "awake-in-a-dream": { cover: "awake-current-05.webp", bannerType: bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"), personal: [1,2,3,4,5].map(function(n){return "awake-current-"+String(n).padStart(2,"0")+".webp";}), layout: "single-column" },
     "dive-in": { cover: "official-dive-banner.webp", bannerType: bi("项目视频宣传图", "PROJECT VIDEO PROMOTIONAL IMAGE"), personal: fileRange("dive", 1, 12) }
@@ -352,7 +354,7 @@
   }
   function projectCard(p, wide) {
     return '<a class="project-card' + (wide ? " wide" : "") + '" href="./' + p.file + '" data-group="' + p.group + '">' +
-      '<div class="card-image"><img src="' + A + p.cover + '" alt="' + esc(tx(p.title)) + '" loading="lazy"><span class="media-badge">' + esc(tx(p.bannerType || bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"))) + '</span></div>' +
+      '<div class="card-image"><img src="' + A + p.cover + '" alt="' + esc(tx(p.title)) + '" loading="lazy" decoding="async"><span class="media-badge">' + esc(tx(p.bannerType || bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"))) + '</span></div>' +
       '<div class="card-meta"><small>' + esc(p.year) + ' · ' + esc(tx(p.label)) + '</small><h3>' + esc(tx(p.title)) + '</h3><p>' + esc(tx(p.role)) + '</p></div>' +
       '<span class="card-arrow">＋</span>' +
     '</a>';
@@ -371,7 +373,7 @@
           '<div class="hero-actions">' + buttonLink("./works.html", tx(ui.explore), false) + buttonLink("./contact.html", tx(ui.contact), true) + '</div>' +
           '<div class="hero-tags"><span>GAME DESIGN</span><span>2D / 3D ART</span><span>TECH ART</span><span>VFX</span></div>' +
         '</div>' +
-      '<div class="hero-visual"><img class="hero-character-final" src="' + A + 'hero-character-final.webp" alt="Wenpeng Liao character artwork"><span class="media-badge hero-media-badge">' + (zh ? "个人作品" : "PERSONAL WORK") + '</span><div class="hero-code"><b>CREATOR PROFILE</b><span>ART × DESIGN × TECH</span><span>AVAILABLE FOR COLLABORATION</span></div></div>' +
+      '<div class="hero-visual"><img class="hero-character-final" src="' + A + 'hero-character-final.webp" alt="Wenpeng Liao character artwork" decoding="async" fetchpriority="high"><span class="media-badge hero-media-badge">' + (zh ? "个人作品" : "PERSONAL WORK") + '</span><div class="hero-code"><b>CREATOR PROFILE</b><span>ART × DESIGN × TECH</span><span>AVAILABLE FOR COLLABORATION</span></div></div>' +
       '</section>' +
       '<section class="section">' + kicker("02", "精选作品", "FEATURED WORKS") +
         '<div class="project-grid">' + featured.map(function (p) { return projectCard(p, false); }).join("") + '</div>' +
@@ -386,7 +388,7 @@
             capability("04", zh ? "协作研究" : "COLLABORATION", zh ? "跨职能团队、动作捕捉与制作流程研究" : "Cross-functional teams, motion capture, and pipeline research") +
           '</div>' +
         '</div>' +
-        '<div class="profile-card panel"><img src="' + A + 'avatar.webp" alt="Wenpeng Liao"><div><span>ABOUT / 关于我</span><h2>WENPENG<br>LIAO</h2><p>' + (zh ? "在游戏设计与视觉表达之间寻找最合适的连接方式。" : "Finding the right connection between game design and visual expression.") + '</p>' + buttonLink("./about.html", zh ? "查看简历" : "VIEW RESUME", false) + '</div></div>' +
+        '<div class="profile-card panel"><img src="' + A + 'avatar.webp" alt="Wenpeng Liao" loading="lazy" decoding="async"><div><span>ABOUT / 关于我</span><h2>WENPENG<br>LIAO</h2><p>' + (zh ? "在游戏设计与视觉表达之间寻找最合适的连接方式。" : "Finding the right connection between game design and visual expression.") + '</p>' + buttonLink("./about.html", zh ? "查看简历" : "VIEW RESUME", false) + '</div></div>' +
       '</section>' +
       '<section class="section">' + kicker("04", "GameJam 项目", "GAME JAM PROJECTS") +
         '<div class="project-grid three">' + jams.map(function (p) { return projectCard(p, false); }).join("") + '</div>' +
@@ -445,9 +447,9 @@
     ["vfx-loop.webp", "vfx", bi("循环特效", "LOOPING VFX")]
   ];
   var newModelItems = [
-    ["model-extra-01.gif", bi("攻击动画 Playblast", "ATTACK ANIMATION PLAYBLAST"), "motion"],
-    ["model-extra-02.gif", bi("投球动画 Playblast", "THROW ANIMATION PLAYBLAST"), "motion"],
-    ["model-extra-03.gif", bi("敌人行走动画", "ENEMY WALK CYCLE"), "motion"],
+    ["model-extra-01.webp", bi("攻击动画 Playblast", "ATTACK ANIMATION PLAYBLAST"), "motion"],
+    ["model-extra-02.webp", bi("投球动画 Playblast", "THROW ANIMATION PLAYBLAST"), "motion"],
+    ["model-extra-03.webp", bi("敌人行走动画", "ENEMY WALK CYCLE"), "motion"],
     ["model-extra-04.webp", bi("协议塔模型细节", "PROTOCOL TOWER DETAIL")],
     ["model-extra-05.webp", bi("协议塔模型", "PROTOCOL TOWER MODEL")],
     ["model-extra-07.webp", bi("核心塔场景模型", "CORE TOWER ENVIRONMENT")],
@@ -455,7 +457,7 @@
     ["model-extra-09.webp", bi("海下地图", "UNDERWATER MAP")],
     ["model-extra-10.webp", bi("海面浮标视图 01", "SURFACE BUOY VIEW 01")],
     ["model-extra-11.webp", bi("海面浮标视图 02", "SURFACE BUOY VIEW 02")],
-    ["model-extra-12.gif", bi("海面浮标动画", "SURFACE BUOY ANIMATION"), "motion"],
+    ["model-extra-12.webp", bi("海面浮标动画", "SURFACE BUOY ANIMATION"), "motion"],
     ["model-extra-13.webp", bi("源石模型", "ORIGINIUM MODEL")]
   ];
   newModelItems.forEach(function (item) { galleryItems.push([item[0], item[2] || "3d", item[1]]); });
@@ -468,7 +470,7 @@
       '<h1>' + (zh ? "作品画廊" : "ART<br>GALLERY") + '</h1><p>' + (zh ? "角色、模型、特效与动画练习的集中展示。" : "A collection of character art, models, VFX, and animation studies.") + '</p></section>' +
       '<div class="filters gallery-filters">' + tabs.map(function (x) { return '<button class="' + (x[0] === "all" ? "active" : "") + '" data-gallery-filter="' + x[0] + '">' + x[1] + '</button>'; }).join("") + '</div>' +
       '<section class="masonry" id="gallery-grid">' + galleryItems.map(function (item, i) {
-        return '<button class="gallery-item g' + (i % 5) + '" data-gallery-group="' + item[1] + '" data-full="' + A + item[0] + '"><img src="' + A + item[0] + '" alt="' + esc(tx(item[2])) + '" loading="lazy"><span>' + esc(tx(item[2])) + '</span></button>';
+        return '<button class="gallery-item g' + (i % 5) + '" data-gallery-group="' + item[1] + '" data-full="' + A + item[0] + '"><img src="' + A + item[0] + '" alt="' + esc(tx(item[2])) + '" loading="lazy" decoding="async"><span>' + esc(tx(item[2])) + '</span></button>';
       }).join("") + '</section>';
     return shell(content, "gallery");
   }
@@ -484,16 +486,16 @@
     var content = '<section class="page-head">' + kicker("05", "进行中的项目", "WORK IN PROGRESS") +
       '<h1>WORK<br>IN PROGRESS</h1><p>' + (zh ? "过程片段、方向探索与尚未完成的实验。" : "Process fragments, directional studies, and unfinished experiments.") + '</p></section>' +
       '<section class="wip-grid">' + items.map(function (x, i) {
-        return '<article class="panel"><div class="wip-image"><img src="' + A + x[0] + '" alt="' + esc(tx(x[1])) + '" loading="lazy"></div><div><span>0' + (i + 1) + ' / ' + x[3] + '</span><h2>' + esc(tx(x[1])) + '</h2><p>' + esc(tx(x[2])) + '</p></div></article>';
+        return '<article class="panel"><div class="wip-image"><img src="' + A + x[0] + '" alt="' + esc(tx(x[1])) + '" loading="lazy" decoding="async"></div><div><span>0' + (i + 1) + ' / ' + x[3] + '</span><h2>' + esc(tx(x[1])) + '</h2><p>' + esc(tx(x[2])) + '</p></div></article>';
       }).join("") + '</section>';
     return shell(content, "wip");
   }
 
   function renderAbout() {
     var zh = state.lang === "zh";
-    var content = '<section class="about-hero panel"><img src="' + A + 'avatar.webp" alt="Wenpeng Liao"><div><span>ABOUT / PROFILE</span><h1>WENPENG<br>LIAO</h1><p>' + (zh ? "跨学科游戏创作者，关注玩法、视觉与技术之间的连接。我希望让每一项设计都清晰、可感知，并最终成为完整的玩家体验。" : "A multidisciplinary game creator focused on the connection between mechanics, visuals, and technology. I aim to make every design clear, tangible, and part of a complete player experience.") + '</p><div class="profile-stats"><b>GAME DESIGN</b><b>2D / 3D ART</b><b>TECH ART</b></div></div></section>' +
+    var content = '<section class="about-hero panel"><img src="' + A + 'avatar.webp" alt="Wenpeng Liao" decoding="async" fetchpriority="high"><div><span>ABOUT / PROFILE</span><h1>WENPENG<br>LIAO</h1><p>' + (zh ? "跨学科游戏创作者，关注玩法、视觉与技术之间的连接。我希望让每一项设计都清晰、可感知，并最终成为完整的玩家体验。" : "A multidisciplinary game creator focused on the connection between mechanics, visuals, and technology. I aim to make every design clear, tangible, and part of a complete player experience.") + '</p><div class="profile-stats"><b>GAME DESIGN</b><b>2D / 3D ART</b><b>TECH ART</b></div></div></section>' +
       '<section class="resume-section">' + kicker("01", "经历", "EXPERIENCE") +
-        resumeRow("2026.05—08", zh ? "叠纸游戏" : "PAPER GAMES", zh ? "国内发行实习生" : "DOMESTIC PUBLISHING INTERN", zh ? "参与《无限暖暖》2.8 版本国内发行，并参与后续版本宣发内容的设计与制作。" : "Contributed to the domestic publishing of Infinity Nikki Version 2.8 and designed promotional content for subsequent versions.") +
+        resumeRow("2026.05—08", zh ? "叠纸游戏" : "PAPER GAMES", zh ? "国内发行实习生" : "DOMESTIC PUBLISHING INTERN", zh ? "• 参与《无限暖暖》2.8 版本国内发行工作以及宣传向小游戏制作。\n• 参与《无限暖暖》后续版本的宣发内容设计与相关资源制作。" : "• Contributed to the domestic publishing of Infinity Nikki Version 2.8 and the production of a promotional mini-game.\n• Contributed to promotional content design and related asset production for subsequent versions of Infinity Nikki.") +
         resumeRow("2026.01—04", "RIT MAGIC SPELL STUDIOS", zh ? "Syneste 项目兼职研究员" : "SYNESTE PART-TIME RESEARCHER", zh ? "研究动作捕捉数据面向游戏引擎与影视制作的工作流。" : "Researched motion-capture workflows for game engines and film production.") +
         resumeRow("2024.07—2025.01", zh ? "腾讯" : "TENCENT", zh ? "游戏策划实习生" : "GAME DESIGN INTERN", zh ? "参与市场研究、系统机制与奖励设计、角色世界观、调试及设计文档维护。" : "Contributed to market research, systems and rewards, character/world design, debugging, and design documentation.") +
         resumeRow("2021.09—2025.06", "RIT TIGER HOUSE", "PRESIDENT", zh ? "组织社群活动并协调成员合作。" : "Organized community activities and coordinated member collaboration.") +
@@ -519,14 +521,25 @@
     return '<article><h3>' + esc(title) + '</h3><div>' + items.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join("") + '</div></article>';
   }
 
+  function contactIcon(name) {
+    var paths = {
+      email: '<path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>',
+      artstation: '<path d="M2.4 16.5 4.7 20h12.8l-2.3-3.5H2.4zm6.5-10L4 14h10l-5.1-7.5zM10.6 4l10.9 16 2.5-4L16 4h-5.4z"/>',
+      bilibili: '<path d="M17.8 3.1 15.7 5H8.3L6.2 3.1 4.8 4.5 5.4 5H4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h16a4 4 0 0 0 4-4V9a4 4 0 0 0-4-4h-1.4l.6-.5-1.4-1.4zM20 17H4V9h16v8zm-11-6H7v4h2v-4zm8 0h-2v4h2v-4z"/>',
+      github: '<path d="M12 .7C5.5.7.3 6 .3 12.5c0 5.2 3.4 9.6 8 11.1.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2V23c0 .3.2.7.8.6 4.7-1.6 8-5.9 8-11.1C23.7 6 18.5.7 12 .7z"/>',
+      discord: '<path d="M20.3 4.4A16 16 0 0 0 16.3 3l-.5 1a15 15 0 0 0-7.6 0l-.5-1a16 16 0 0 0-4 1.4C1.2 8.1.5 11.7.8 15.2a16 16 0 0 0 4.9 2.5l1.2-1.6c-.7-.3-1.4-.7-2-1.2 3.9 1.8 10.3 1.8 14.2 0-.6.5-1.3.9-2 1.2l1.2 1.6a16 16 0 0 0 4.9-2.5c.4-4.1-.7-7.7-2.9-10.8zM8.5 13.5c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2z"/>'
+    };
+    return '<span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" fill="currentColor">' + paths[name] + '</svg></span>';
+  }
+
   function renderContact() {
     var zh = state.lang === "zh";
     var contacts = [
-      ["EMAIL / 01", "windchime092@gmail.com", "mailto:windchime092@gmail.com"],
-      ["EMAIL / 02", "lw3396@g.rit.edu", "mailto:lw3396@g.rit.edu"],
-      ["ARTSTATION", "windchime092", "https://www.artstation.com/windchime092"],
-      ["BILIBILI", "悬鸣WindChime", "https://space.bilibili.com/422403772"],
-      ["GITHUB", "DeerLeave", "https://github.com/DeerLeave"]
+      ["email", "EMAIL / 01", "windchime092@gmail.com", "mailto:windchime092@gmail.com"],
+      ["email", "EMAIL / 02", "lw3396@g.rit.edu", "mailto:lw3396@g.rit.edu"],
+      ["artstation", "ARTSTATION", "windchime092", "https://www.artstation.com/windchime092"],
+      ["bilibili", "BILIBILI", "悬鸣WindChime", "https://space.bilibili.com/422403772"],
+      ["github", "GITHUB", "DeerLeave", "https://github.com/DeerLeave"]
     ];
     var content = '<section class="contact-page">' +
       '<div class="contact-intro">' + kicker("07", "建立连接", "ESTABLISH CONTACT") +
@@ -535,9 +548,9 @@
         '<div class="contact-status"><i></i><span>' + (zh ? "当前可接收新消息" : "COMMUNICATION CHANNEL OPEN") + '</span></div>' +
       '</div>' +
       '<div class="contact-list panel">' + contacts.map(function (x) {
-        return '<a href="' + x[2] + '" ' + (x[2].indexOf("http") === 0 ? 'target="_blank" rel="noopener noreferrer"' : "") + '><small>' + x[0] + '</small><b>' + esc(x[1]) + '</b><span>↗</span></a>';
+        return '<a href="' + x[3] + '" ' + (x[3].indexOf("http") === 0 ? 'target="_blank" rel="noopener noreferrer"' : "") + '>' + contactIcon(x[0]) + '<small>' + x[1] + '</small><b>' + esc(x[2]) + '</b><span>↗</span></a>';
       }).join("") +
-      '<button class="copy-contact" data-copy="wenpengliao_31966"><small>DISCORD</small><b>wenpengliao_31966</b><span>' + (zh ? "复制" : "COPY") + '</span></button></div>' +
+      '<button class="copy-contact" data-copy="wenpengliao_31966">' + contactIcon("discord") + '<small>DISCORD</small><b>wenpengliao_31966</b><span>' + (zh ? "复制" : "COPY") + '</span></button></div>' +
       '</section>';
     return shell(content, "contact");
   }
@@ -560,23 +573,23 @@
       }).join("") + '</div></div>';
     }).join("");
     var gameplayHtml = p.gameplayImages && p.gameplayImages.length ? '<section class="detail-gallery gameplay-gallery">' + kicker("04", "游戏实机图", "GAMEPLAY CAPTURES") + '<p class="media-note">' + (state.lang === "zh" ? "以下图片来自项目公开网页，用于展示作品在游戏中的实际呈现。" : "The following images are sourced from the public project page and show the work in the playable game.") + '</p><div class="gameplay-layout">' + p.gameplayImages.map(function (img, i) { return mediaTile(img, tx(p.title), i, bi("游戏实机图", "GAMEPLAY CAPTURE")); }).join("") + '</div></section>' : "";
-    var content = '<article class="project-detail">' +
+    var content = '<article class="project-detail project-' + esc(p.slug) + '">' +
       '<header class="detail-head">' +
         '<div><a class="back-link" href="./works.html">← ' + (state.lang === "zh" ? "返回项目" : "BACK TO WORKS") + '</a><span class="signal">' + esc(tx(p.label)) + '</span><h1>' + esc(tx(p.title)) + '</h1><p>' + esc(tx(p.tagline)) + '</p></div>' +
-        '<div class="detail-cover"><img src="' + A + p.cover + '" alt="' + esc(tx(p.title)) + '"><span class="media-badge cover-badge">' + esc(tx(p.bannerType || bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"))) + '</span></div>' +
+        '<div class="detail-cover"><img src="' + A + p.cover + '" alt="' + esc(tx(p.title)) + '" decoding="async" fetchpriority="high"><span class="media-badge cover-badge">' + esc(tx(p.bannerType || bi("个人作品 · 项目封面", "PERSONAL WORK · PROJECT COVER"))) + '</span></div>' +
       '</header>' +
       '<section class="detail-facts panel"><div><small>' + esc(tx(ui.date)) + '</small><b>' + esc(p.year) + '</b></div><div><small>' + esc(tx(ui.role)) + '</small><b>' + esc(tx(p.role)) + '</b></div><div><small>' + esc(tx(ui.category)) + '</small><b>' + esc(tx(p.type)) + '</b></div></section>' +
       '<section class="detail-copy"><article>' + kicker("01", "项目概览", "OVERVIEW") + '<p>' + esc(tx(p.description)) + '</p></article><article>' + kicker("02", "个人贡献", "CONTRIBUTION") + '<p>' + esc(tx(p.contribution)) + '</p></article></section>' +
       '<section class="detail-links panel"><div>' + kicker("03", "外部链接", "PROJECT LINKS") + '</div><div>' + linkHtml + '</div></section>' +
       gameplayHtml + '<section class="detail-gallery">' + kicker("05", "个人作品图集", "PERSONAL WORK GALLERY") +
-        '<p class="media-note">' + (state.lang === "zh" ? "以下内容均为本人在该项目中的个人作品；图片仅做尺寸适配，不修改画面。" : "All media below is my personal work for this project. Images are resized for the web without altering the artwork.") + '</p>' + personalHtml + '</section>' +
+        '<p class="media-note">' + (state.lang === "zh" ? "以下内容均为本人在该项目中的个人作品。" : "All media below is my personal work for this project.") + '</p>' + personalHtml + '</section>' +
       '<section class="next-project">' + nextProjectLink(p) + '</section>' +
     '</article>';
     return shell(content, p.group === "gamejam" ? "gamejams" : "works");
   }
 
   function mediaTile(img, projectTitle, index, type, filename) {
-    return '<button data-full="' + A + img + '" class="media-tile tile-' + (index % 7) + '"><span class="media-frame"><img src="' + A + img + '" alt="' + esc(projectTitle) + ' — ' + esc(tx(type)) + ' ' + (index + 1) + '" loading="lazy"><span class="media-badge">' + esc(tx(type)) + '</span></span>' + (filename ? '<b class="media-filename">' + esc(filename) + '</b>' : '') + '</button>';
+    return '<button data-full="' + A + img + '" class="media-tile tile-' + (index % 7) + '"><span class="media-frame"><img src="' + A + img + '" alt="' + esc(projectTitle) + ' — ' + esc(tx(type)) + ' ' + (index + 1) + '" loading="lazy" decoding="async"><span class="media-badge">' + esc(tx(type)) + '</span></span>' + (filename ? '<b class="media-filename">' + esc(filename) + '</b>' : '') + '</button>';
   }
 
   function nextProjectLink(p) {

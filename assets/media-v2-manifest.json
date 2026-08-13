@@ -323,15 +323,15 @@
   ],
   "models": [
     {
-      "file": "model-extra-01.gif",
+      "file": "model-extra-01.webp",
       "name": "Attack_animation_Playblast.gif"
     },
     {
-      "file": "model-extra-02.gif",
+      "file": "model-extra-02.webp",
       "name": "ThrowBall_animation_Playblast.gif"
     },
     {
-      "file": "model-extra-03.gif",
+      "file": "model-extra-03.webp",
       "name": "ZombieWalking_Playblast.gif"
     },
     {
@@ -363,7 +363,7 @@
       "name": "海面浮标-2.png"
     },
     {
-      "file": "model-extra-12.gif",
+      "file": "model-extra-12.webp",
       "name": "海面浮标.gif"
     },
     {
@@ -395,15 +395,15 @@
   ],
   "star_gifs": [
     {
-      "file": "star-animation-1.gif",
+      "file": "star-animation-1.webp",
       "name": "character animation.gif"
     },
     {
-      "file": "star-animation-2.gif",
+      "file": "star-animation-2.webp",
       "name": "enemy animation.gif"
     },
     {
-      "file": "star-animation-3.gif",
+      "file": "star-animation-3.webp",
       "name": "new character animation.gif"
     }
   ]
