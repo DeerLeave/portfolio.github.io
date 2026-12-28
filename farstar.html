@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>远星号 Farstar · 廖文鹏</title>
+  <meta name="description" content="RIT 团队项目《远星号》中的角色三视图、基础模型、发束与服装，以及服装绑定测试和内景调整。" data-en-description="Character design, base modeling, hair, garment fittings, rig tests and ship interiors for Farstar, a team project at RIT.">
+  <link rel="icon" href="./assets/study/wl.svg">
+  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <link rel="stylesheet" href="./assets/study/farstar.css">
+  <script src="./assets/study/portfolio.js"></script>
+</head>
+<body class="project" id="top">
+  <header id="masthead"></header>
+  <main id="main">
+    <section class="far-cover">
+      <img class="room" src="./assets/study/scenes/bed-main.webp" fetchpriority="high" width="1536" height="1024" alt="">
+      <div class="wrap cover-frame">
+        <img class="crew" src="./assets/study/jensyn/rest.webp" fetchpriority="high" width="1373" height="1720" alt="船员 Jensyn 站在舷窗前，腰带下方垂着长布和挂包" data-alt="Jensyn by the cabin window, with a long drape and a pouch at her waist">
+        <div class="cover-copy">
+          <a href="./index.html#works" class="go-back"><i data-icon="left"></i><span data-en="Selected work">返回精选作品</span></a>
+          <div class="feature-label"><i data-icon="star"></i> RIT CAPSTONE <span>/</span> 2026</div>
+          <h1>FARSTAR<small lang="zh-CN">远星号</small></h1>
+          <p data-en="In Farstar, you play the ship’s AI and guide crew member Jensyn through conversation. A hand-drawn turnaround set the proportions for her uniform. The cropped jacket was patterned and fitted in Marvelous Designer.">玩家扮演「远星号」的船载 AI，通过对话引导船员 Jensyn。她的制服以手绘三视图为基础，短外套在 Marvelous Designer 里打版、试穿。</p>
+          <div class="cover-meta"><span data-en="Character design">角色设计</span><i></i><span data-en="Digital clothing">服装制作</span><i></i><span data-en="Environment art">内景调整</span></div>
+        </div>
+        <span class="cover-credit"><span data-en="Jensyn composited over the cabin render">合成图 · Jensyn 与卧室场景</span></span>
+      </div>
+    </section>
+    <nav class="chapters" aria-label="项目章节" data-label="Project sections">
+      <div class="wrap">
+        <a href="#top" class="chapter-home"><i data-icon="star"></i> FARSTAR</a>
+        <a href="#jensyn"><b>01</b><span data-en="Character">角色</span></a>
+        <a href="#garment"><b>02</b><span data-en="Clothing">服装</span></a>
+        <a href="#motion-test"><b>03</b><span data-en="Motion">动作测试</span></a>
+        <a href="#scenes"><b>04</b><span data-en="Interiors">飞船内景</span></a>
+      </div>
+    </nav>
+    <section id="jensyn" class="chapter wrap character">
+      <div class="model-layout">
+        <div class="chapter-intro">
+          <div class="chapter-title"><div class="eyebrow"><span class="locator"></span>01 <span>/</span> CHARACTER</div><h2 data-en="Jensyn">船员 Jensyn</h2></div>
+          <p data-en="The hair clip echoes the ship’s insignia. A low ponytail keeps the clip visible, while the uneven lengths of the black and white panels give Jensyn a distinctive silhouette in wider shots.">星轨发夹沿用了飞船标志的形状。头发在脑后束成低马尾，露出耳侧的发夹。镜头拉远后，腰侧一长一短的黑白垂布仍然很容易辨认。</p>
+          <p data-en="The same light brings out a soft sheen on the white twill jacket and the vertical ribbing of the black turtleneck. A thin highlight traces the edge of each metal snap.">同样的光照下，白色外套的斜纹泛着柔和的光泽，黑色高领的竖向针织纹理更明显。金属按扣的高光则集中在边缘。</p>
+          <p class="tool-line">Blender Cycles <span>/</span> Marvelous Designer</p>
+        </div>
+        <figure class="plate gallery model" data-gallery>
+        <button class="enlarge" data-zoom data-group="character" aria-label="放大当前图片" data-label="Enlarge current image"><img loading="lazy" src="./assets/study/jensyn/uniform-final-front.webp" alt="正面" data-alt="Front" ><i data-icon="expand"></i></button>
+        <div class="frame-buttons"><button data-frame="jensyn/uniform-final-front" aria-pressed="true" data-en="Front">正面</button><button data-frame="jensyn/uniform-final-back" aria-pressed="false" data-en="Back">背面</button><button data-frame="jensyn/uniform-portrait" aria-pressed="false" data-en="Portrait">面部近景</button><button data-frame="jensyn/uniform-final-layers" aria-pressed="false" data-en="Outfit">服装细节</button><button data-frame="jensyn/uniform-fabric" aria-pressed="false" data-en="Fabrics">面料近景</button></div>
+        <figcaption><span data-en="Uniform and accessories">常服与配饰</span></figcaption>
+      </figure>
+      </div>
+      <article class="breakdown">
+        <h3 data-en="Character Turnaround &amp; Base Mesh">角色三视图与基础建模</h3>
+        <p data-en="The hand-drawn front and profile views set the proportions and shoulder width of the Blender base mesh. Fitting the jacket over it made two clearances important. The sleeves needed room to lift, and the hem had to clear the pouch.">正面和侧面的手绘设定确定了头身比和肩宽。按这个比例在 Blender 里搭好基础模型，再套上短外套试穿。抬手时袖窿要留出余量，下摆也要避开腰包。</p>
+        <div class="paired concept">
+          <figure class="plate gallery " data-gallery>
+        <button class="enlarge" data-zoom data-group="character" aria-label="放大当前图片" data-label="Enlarge current image"><img loading="lazy" src="./assets/study/jensyn/turnaround-final.webp" alt="制服三视图" data-alt="Uniform" ><i data-icon="expand"></i></button>
+        <div class="frame-buttons"><button data-frame="jensyn/turnaround-final" aria-pressed="true" data-en="Uniform">制服三视图</button><button data-frame="jensyn/turnaround-base" aria-pressed="false" data-en="Base layer">内搭三视图</button></div>
+        <figcaption><span data-en="The hand-drawn turnaround shows the shoulder, waist and profile with and without the jacket.">手绘设定 · 制服和内搭的肩线、腰线与侧面轮廓。</span></figcaption>
+      </figure>
+          <figure class="plate gallery " data-gallery>
+        <button class="enlarge" data-zoom data-group="character" aria-label="放大当前图片" data-label="Enlarge current image"><img loading="lazy" src="./assets/study/jensyn/sept-hair-front.webp" alt="基础造型" data-alt="Early model" ><i data-icon="expand"></i></button>
+        <div class="frame-buttons"><button data-frame="jensyn/sept-hair-front" aria-pressed="true" data-en="Base mesh">基础模型</button><button data-frame="jensyn/shape-base-wire" aria-pressed="false" data-en="Revised topology">后期布线</button></div>
+        <figcaption><span data-en="The base mesh establishes the main volumes. The rear wireframe shows edge flow across the shoulders, back and limbs.">基础模型确定体块，背面线框图展示肩背和四肢的布线。</span></figcaption>
+      </figure>
+        </div>
+      </article>
+      <article class="hair">
+        <div>
+          <h3 data-en="Hair Modeling & Shading">发束建模与材质</h3>
+          <p data-en="Large locks define the volume. If the ponytail narrows too quickly at the tie, a notch appears in profile. Thin hair cards soften that transition. Fine ridges running along the strands break up the highlights over the original normal map.">大束头发决定整体体积。马尾在发圈附近收得太快，侧面就会出现一道凹口。沿后脑补几层细发片，过渡更顺。渲染时，在原有法线上顺着发束叠加细小的凹凸，发丝的高光就能分开。</p>
+
+        </div>
+        <figure class="plate ">
+        <button class="enlarge" data-zoom data-group="character" aria-label="放大后脑发束" data-label="Enlarge the back view of the hair"><img loading="lazy" src="./assets/study/jensyn/hair-flow-after.webp" alt="后脑发束" data-alt="Back of the hair" ><i data-icon="expand"></i></button>
+        <figcaption><span data-en="Back view · Strand direction">后视图 · 发束走向</span></figcaption>
+      </figure>
+        <figure class="plate ">
+        <button class="enlarge" data-zoom data-group="character" aria-label="放大低马尾侧后方近景" data-label="Enlarge the rear three-quarter view of the ponytail"><img loading="lazy" src="./assets/study/jensyn/hair-ponytail.webp" alt="侧后方近景，银色发束在发圈处收拢，细发片在马尾上投下窄影" data-alt="A rear three-quarter close-up of silver locks gathered at the tie, with fine strands casting shadows on the ponytail" ><i data-icon="expand"></i></button>
+        <figcaption><span data-en="Cycles · Highlights and shadows on the ponytail">Cycles 近景 · 马尾的高光与投影</span></figcaption>
+      </figure>
+      </article>
+      <article class="passes facial" id="expressions">
+        <div><h3 data-en="Facial Expressions">面部表情</h3>
+          <p data-en="Jensyn gives a small, closed-mouth smile as she waves. Lifting the cheeks and corners of her mouth just slightly keeps her eyes from narrowing too much. A warm reflection sits low in each iris. The original rig test shows six expressions from the front and in profile.">挥手时，Jensyn 闭着嘴微笑。嘴角和脸颊只轻轻上提，眼睛就不会眯得太窄。虹膜下缘留了一点暖色反光。原始绑定测试保留了六种表情，方便从正面和侧面核对嘴型。</p></div>
+        <figure class="plate">
+          <div class="inline-loop"><button class="enlarge" data-zoom data-group="character" data-play="./assets/study/show/face-play.webp" aria-label="放大表情测试" data-label="Enlarge expression study">
+            <img loading="lazy" src="./assets/study/show/face.webp" width="1080" height="690" alt="Jensyn 原发型，正面与侧面表情" data-alt="Jensyn with her original hairstyle, front and profile"><i data-icon="expand"></i>
+          </button></div>
+          <figcaption><span data-en="Facial rig test · Neutral, joy, sadness, anger, surprise and worry.">面部表情测试 · 平静、喜悦、悲伤、愤怒、惊讶、担忧。</span></figcaption>
+        </figure>
+      </article>
+    </section>
+    <section class="chapter clothing" id="garment">
+      <div class="wrap">
+        <div class="chapter-title"><div class="eyebrow"><span class="locator"></span>02 <span>/</span> DIGITAL CLOTHING</div><h2 data-en="Pattern Drafting &amp; Fitting">服装打版与试穿</h2></div>
+        <div class="two-copy">
+          <p data-en="The cropped jacket ends above the belt. A gusset at the armhole in the Marvelous Designer pattern gives the arm room to lift.">短外套下摆停在腰带上方。在 Marvelous Designer 的纸样中，袖窿处加了一块插片，给抬手留出余量。</p>
+          <p data-en="The hood lifted off the left shoulder during fitting. Removing the previous solidification setting and reducing local pressure settled the fabric along the shoulder without changing the pattern or seams.">试穿时，兜帽左侧翘起，和肩膀之间留了一条缝。保留纸样和缝线，解除兜帽的固化设置，再降低局部压力，帽片就顺着肩线贴了下来。</p>
+        </div>
+        <div class="paired patterns">
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="garment" aria-label="放大短外套纸样示意" data-label="Enlarge Jacket pattern diagram">
+              <img loading="lazy" src="./assets/study/jensyn/everyday-coat-cut.webp" alt="短外套纸样示意" data-alt="Jacket pattern diagram">
+              <i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Jacket pattern diagram · Center front, side front, underarm gusset, outer hood, lining and folded edge.">外套纸样示意 · 前中片、前侧片、袖窿插片、兜帽面片和里片、帽口折边。</span></figcaption>
+          </figure>
+          <figure class="plate gallery seam" data-gallery>
+            <button class="enlarge" data-zoom data-group="garment" aria-label="放大左肩试穿图" data-label="Enlarge the left shoulder fitting">
+              <img loading="lazy" src="./assets/study/jensyn/hood-v37.webp" alt="试穿时左肩的帽片翘起" data-alt="Raised hood edge at the left shoulder">
+              <i data-icon="expand"></i>
+            </button>
+            <div class="frame-buttons">
+              <button data-frame="jensyn/hood-v37" aria-pressed="true" data-en="Raised edge">帽片翘起</button>
+              <button data-frame="jensyn/hood-v38" aria-pressed="false" data-en="Fitted hood">贴合肩部</button>
+            </div>
+            <figcaption><span data-en="Left shoulder fitting with the same pattern pieces and seams in both versions.">左肩试穿 · 两版使用同一套纸样和缝线。</span></figcaption>
+          </figure>
+        </div>
+        <article class="fittings">
+          <h3 data-en="Layered Fittings">分层试穿</h3>
+          <p data-en="The turtleneck and skirt establish the fit. With the belt, drape and bag in place, the jacket hem needs to clear all three.">高领内搭和短裙决定了基础围度。腰带、垂布和挂包固定后，短外套下摆要给这三件配饰留足空间。</p>
+          <div class="fit-grid" role="group" aria-label="六阶段试穿" data-label="Six fitting stages">
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大高领无袖内搭" data-label="Enlarge Sleeveless base layer">
+              <img loading="lazy" src="./assets/study/jensyn/fit-01.webp" alt="高领无袖内搭" data-alt="Sleeveless base layer">
+              <b aria-hidden="true">01</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Sleeveless turtleneck">无袖高领内搭</span></figcaption>
+          </figure>
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大上身绑带与扣具" data-label="Enlarge Harness and buckles">
+              <img loading="lazy" src="./assets/study/jensyn/fit-02.webp" alt="上身绑带与扣具" data-alt="Harness and buckles">
+              <b aria-hidden="true">02</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Harness and buckles">上身绑带与扣具</span></figcaption>
+          </figure>
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大短裙与白色覆片" data-label="Enlarge Skirt and white overlays">
+              <img loading="lazy" src="./assets/study/jensyn/fit-03.webp" alt="短裙与白色覆片" data-alt="Skirt and white overlays">
+              <b aria-hidden="true">03</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Skirt and white panels">短裙与白色覆片</span></figcaption>
+          </figure>
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大腰带和可拆垂布" data-label="Enlarge Belt and detachable drape">
+              <img loading="lazy" src="./assets/study/jensyn/fit-04.webp" alt="腰带和可拆垂布" data-alt="Belt and detachable drape">
+              <b aria-hidden="true">04</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Belt and detachable drape">腰带与可拆垂布</span></figcaption>
+          </figure>
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大左侧挂包" data-label="Enlarge Left hip bag">
+              <img loading="lazy" src="./assets/study/jensyn/fit-05.webp" alt="左侧挂包" data-alt="Left hip bag">
+              <b aria-hidden="true">05</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Left hip bag">左侧挂包</span></figcaption>
+          </figure>
+          <figure class="plate">
+            <button class="enlarge" data-zoom data-group="fits" aria-label="放大短外套初次试穿" data-label="Enlarge Early jacket fitting">
+              <img loading="lazy" src="./assets/study/jensyn/fit-06.webp" alt="短外套初次试穿" data-alt="Early jacket fitting">
+              <b aria-hidden="true">06</b><i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="Early jacket fitting">短外套初次试穿</span></figcaption>
+          </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="chapter wrap motion" id="motion-test">
+      <div class="chapter-title"><div class="eyebrow"><span class="locator"></span>03 <span>/</span> MOTION TEST</div><h2 data-en="Clothing Rigging &amp; Motion Tests">服装绑定与动作测试</h2></div>
+      <div class="two-copy">
+        <p data-en="The black panel was pulled inward to prevent clipping. When Jensyn stood upright, the white panel hid the stripe and most of the cutout. Both rigs passed the layer checks, so it took a silhouette review to spot the problem.">为了减少穿插，黑色垂布曾向内收。角色一站直，白布就遮住了腰侧的条带和大半个圆孔。两版绑定都通过了层间检查，要对照站姿，才能看出两层布料的遮挡关系。</p>
+        <p data-en="The black panel was moved back, keeping the PVC clearance and the smoothing on the reverse of the white fabric. The standing pose shows how much of the stripe and cutout is visible. A side kick tests how the layers fold around the leg.">调整时只把黑布移回原位，保留 PVC 层的间距和白布背面的平滑处理。站姿看条带和孔边是否露出，侧踢时再看垂布能否顺着腿部弯折。</p>
+      </div>
+      <div class="rig-study" data-pose-view="rest">
+        <div class="study-controls">
+          <h3 data-en="Before &amp; After">调整前后对比</h3>
+          <div class="frame-buttons" role="group" aria-label="切换对照姿势" data-label="Choose a pose">
+            <button data-posture="rest" aria-pressed="true" data-en="At rest">站姿</button>
+            <button data-posture="kick" aria-pressed="false" data-en="95° side kick">95° 侧踢</button>
+          </div>
+        </div>
+        <div class="paired rig-pair" aria-live="polite">
+          <figure class="plate rig-version">
+            <button class="enlarge" data-rig="V08" data-zoom data-group="rig" aria-label="放大调整前 · 站姿" data-label="Enlarge Before · At rest">
+              <img loading="lazy" src="./assets/study/jensyn/v08-rest.webp" alt="调整前 · 站姿" data-alt="Before · At rest">
+              <b><span data-en="Before">调整前</span></b>
+              <span class="marker stripe" aria-hidden="true"><span data-en="Stripe">条带</span></span>
+              <span class="marker hole" aria-hidden="true"><span data-en="Cutout">圆孔</span></span>
+              <i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="The white fabric hides the stripe and most of the cutout.">白布盖住条带，圆孔只露出一小部分。</span><span data-en="The white layer covers the stripe above the raised knee.">抬腿时，膝盖上方的条带被白布遮住。</span></figcaption>
+          </figure>
+          <figure class="plate rig-version">
+            <button class="enlarge" data-rig="V09" data-zoom data-group="rig" aria-label="放大调整后 · 站姿" data-label="Enlarge After · At rest">
+              <img loading="lazy" src="./assets/study/jensyn/v09-rest.webp" alt="调整后 · 站姿" data-alt="After · At rest">
+              <b><span data-en="After">调整后</span></b>
+              <span class="marker stripe" aria-hidden="true"><span data-en="Stripe">条带</span></span>
+              <span class="marker hole" aria-hidden="true"><span data-en="Cutout">圆孔</span></span>
+              <i data-icon="expand"></i>
+            </button>
+            <figcaption><span data-en="The stripe and the edge of the cutout are visible again.">黑布回到原位，条带和圆孔的边缘重新露出。</span><span data-en="The stripe follows the fold above the knee.">条带沿膝盖上方的弯折处延伸。</span></figcaption>
+          </figure>
+        </div>
+        <p class="view-note" data-en="Both views use the same lighting adjustment. The PVC is opaque here to make the overlapping edges easier to read. ">两张图等量提亮，PVC 层以不透明材质显示，便于辨认边缘。</p>
+      </div>
+      <div class="audit">
+        <strong>141 <small data-en="poses per rig">个姿势 / 每版</small></strong>
+        <p data-en="In Blender, each pair of layers was checked across the same poses. Neither rig showed crossings between layers. The black fabric still folded into itself locally at the cutout. These tests cover skeletal deformation.">在 Blender 中逐对检查三层布料，两版均未检出层间交叉，黑布孔边仍有局部自交。测试范围为骨骼驱动的服装变形。</p>
+      </div>
+      <div class="rig-breakdown" id="rigging">
+        <h3 data-en="How the sleeves and panels follow the body">袖子和垂布如何跟随动作</h3>
+        <div class="bind-parts"><figure class="plate bind-body"><button class="enlarge" data-zoom data-group="rigging" aria-label="放大角色骨架" data-label="Enlarge character rig"><img loading="lazy" decoding="async" src="./assets/study/jensyn/rig-body.webp" width="900" height="1270" alt="身体主骨骼与肩部、垂布的辅助骨骼" data-alt="Main skeleton with additional bones at the shoulders and draped panels"><i data-icon="expand"></i></button><figcaption><b data-en="Character rig">角色骨架</b><span data-en="Cyan marks the main skeleton. Two additional sets of bones shape the sleeves and panels.">青色标出身体主骨骼。肩部和垂布的变形还用到了两组辅助骨骼。</span></figcaption></figure>
+<figure class="plate bind-shoulder"><button class="enlarge" data-zoom data-group="rigging" aria-label="放大肩部辅助骨" data-label="Enlarge shoulder helpers"><img loading="lazy" decoding="async" src="./assets/study/jensyn/rig-shoulder.webp" width="1112" height="550" alt="上臂和锁骨之间的橙色辅助骨" data-alt="Orange helper bones between the upper arm and clavicle"><i data-icon="expand"></i></button><figcaption><b data-en="Shoulder helpers">肩部辅助骨</b><span data-en="The orange helpers are parented to the clavicle. Copy Rotation constraints make them follow the upper arm, spreading the bend across the sleeve cap as the arm lifts.">橙色辅助骨挂在锁骨下，用「复制旋转」约束跟随上臂。抬手时，袖山的变形就能分摊到肩部周围。</span></figcaption></figure>
+<figure class="plate bind-drape"><button class="enlarge" data-zoom data-group="rigging" aria-label="放大垂布骨链" data-label="Enlarge drape chains"><img loading="lazy" decoding="async" src="./assets/study/jensyn/rig-drape.webp" width="798" height="1120" alt="绿色骨链沿不等长的下摆排列" data-alt="Green bone chains follow the uneven hem"><i data-icon="expand"></i></button><figcaption><b data-en="Drape chains">垂布骨链</b><span data-en="All three panels share the green bone chains. The chains follow the varying hem lengths so the layers bend together during a kick.">三层垂布共用绿色骨链。每列骨链沿着布面延伸到各自的下摆，侧踢时三层可以一起弯折。</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="chapter interior" id="scenes">
+      <div class="wrap">
+        <div class="chapter-title"><div class="eyebrow"><span class="locator"></span>04 <span>/</span> ENVIRONMENT</div><h2 data-en="Ship Interiors">飞船内部场景</h2></div>
+        <div class="two-copy">
+          <p data-en="Daylight enters the cabin through the window, and warm strips run beneath the dining seats. In the lab, evenly spaced overhead lights keep small instruments visible on the worktops.">卧室靠舷窗采光，餐厅卡座下方装了暖色灯带。实验室要看清台面上的小道具，顶灯沿通道均匀排开。</p>
+          <p data-en="The three interiors were built with the help of Blender MCP and Tripo. Teammates led UE5 integration. These are Blender renders.">三个舱室使用 Blender MCP 和 Tripo 辅助搭建。队友主导 UE5 渲染集成，以下为 Blender 渲染图。</p>
+        </div>
+        <nav class="room-links" aria-label="舱室" data-label="Ship interiors"><a href="#cabin" data-en="Cabin">卧室</a><a href="#dining" data-en="Dining area">餐厅</a><a href="#lab" data-en="Lab">实验室</a></nav>
+        <article class="passes" id="cabin">
+          <div><h3 data-en="Cabin Geometry &amp; Lighting">卧室模型与灯光</h3><p data-en="A deeper window frame leaves room for a sill. Light along the edge of the sofa separates the cushions from the wall, even on the shaded side.">窗框做厚后，窗台有了进深。沙发边缘能接到窗外的光，背光处的靠垫也能和墙面区分开。</p></div>
+          <figure class="plate gallery passes-view" data-gallery>
+        <button class="enlarge" data-zoom data-group="scenes" aria-label="放大当前图片" data-label="Enlarge current image"><img loading="lazy" src="./assets/study/scenes/bed-layer-final.webp" alt="卧室灯光" data-alt="Cabin lighting" ><i data-icon="expand"></i></button>
+        <div class="frame-buttons"><button data-frame="scenes/bed-layer-final" aria-pressed="true" data-en="Lighting">灯光</button><button data-frame="scenes/bed-layer-material" aria-pressed="false" data-en="Materials">材质</button><button data-frame="scenes/bed-layer-clay" aria-pressed="false" data-en="Clay">白模</button><button data-frame="scenes/bed-layer-wire" aria-pressed="false" data-en="Wireframe">线框</button><button data-frame="scenes/bed-layout" aria-pressed="false" data-en="Layout">布局</button></div>
+        <figcaption><span data-en="Cabin · Four render passes and a layout study. The maintenance hatch is a third-party asset.">卧室 · 同机位四层渲染与布局图。维护舱盖为外部资产。</span></figcaption>
+      </figure>
+        </article>
+        <figure class="comparison" data-focus="full">
+          <div class="study-controls">
+            <h3 data-en="Cabin Details">卧室细节</h3>
+            <div class="frame-buttons" role="group" aria-label="对比区域" data-label="Comparison area">
+              <button data-area="full" aria-pressed="true" data-en="Full view">全景</button>
+              <button data-area="vine" aria-pressed="false" data-en="Vines">垂藤</button>
+              <button data-area="desk" aria-pressed="false" data-en="Desk">书桌</button>
+            </div>
+          </div>
+          <div data-split>
+            <img loading="lazy" src="./assets/study/scenes/bed-main.webp" alt="卧室调整后" data-alt="Cabin after adjustments" width="1536" height="1024">
+            <div class="before"><img loading="lazy" src="./assets/study/scenes/bed-main-v27.webp" alt="卧室调整前" data-alt="Cabin before adjustments" width="1536" height="1024"></div>
+            <span class="left-tag" data-en="Before">调整前</span><span class="right-tag" data-en="After">调整后</span>
+            <div class="divider"><i data-icon="move"></i></div>
+            <input type="range" min="0" max="100" value="50" aria-label="对比书桌和垂藤调整前后的卧室" data-label="Compare the cabin before and after the desk and vine adjustments">
+          </div>
+          <figcaption><i data-icon="move"></i>
+            <span data-en="The earlier cabin is on the left. The revised view on the right shows the vines behind the sofa and the new desk base.">左侧是早期方案，右侧是调整后的卧室。变化集中在沙发后的垂藤和书桌底座。</span>
+            <span data-en="More leaves hang over the back of the sofa in the revised scene.">调整后，更多叶片垂到沙发靠背前方。</span>
+            <span data-en="A wider base with a vertical seam replaces the narrow desk support.">书桌的窄支柱换成宽底座，正面增加了一条竖向分缝。</span>
+          </figcaption>
+        </figure>
+        <article class="ship-room" id="dining">
+  <div class="passes"><div><h3 data-en="Dining Booths and Materials">餐厅卡座与材质</h3><p data-en="The curved booth faces the planet outside the window. A strip of light tucked beneath the cushions illuminates the metal base.">卡座沿着舷窗弯过去，坐下就能看到窗外的星球。灯带藏在坐垫下面，照亮金属底座。</p></div>
+  <figure class="plate gallery passes-view" data-gallery>
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大餐厅卡座与材质" data-label="Enlarge · Dining Booths and Materials"><img loading="lazy" src="./assets/study/scenes/dining-layer-final.webp" alt="餐厅卡座与材质" data-alt="Dining Booths and Materials"><i data-icon="expand"></i></button>
+ <div class="frame-buttons"><button data-frame="scenes/dining-layer-final" aria-pressed="true" data-en="Lighting">灯光</button><button data-frame="scenes/dining-layer-material" aria-pressed="false" data-en="Materials">材质</button><button data-frame="scenes/dining-layer-clay" aria-pressed="false" data-en="Clay">白模</button><button data-frame="scenes/dining-layer-wire" aria-pressed="false" data-en="Wireframe">线框</button><button data-frame="scenes/dining-layout" aria-pressed="false" data-en="Layout">布局</button></div>
+ <figcaption><span data-en="Dining area · Stone and fabric textures from Poly Haven. Food props generated with Tripo.">餐厅 · 石材与织物纹理来自 Poly Haven，食物道具由 Tripo 生成。</span></figcaption></figure></div>
+  <div class="paired rooms"><figure class="plate " >
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大坐垫与靠背" data-label="Enlarge · Seat and backrest"><img loading="lazy" src="./assets/study/scenes/dining-seat.webp" alt="坐垫与靠背" data-alt="Seat and backrest"><i data-icon="expand"></i></button>
+ 
+ <figcaption><span data-en="Shallow creases show where the cushions compress. Softer reflections distinguish the fabric from the metal trim below.">靠垫受压的位置只留浅褶。减弱布面的反光后，坐垫看起来比下方的金属包边柔软得多。</span></figcaption></figure>
+<figure class="plate " >
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大大理石桌面" data-label="Enlarge · Marble tabletop"><img loading="lazy" src="./assets/study/scenes/dining-stone.webp" alt="大理石桌面" data-alt="Marble tabletop"><i data-icon="expand"></i></button>
+ 
+ <figcaption><span data-en="The metal rim reflects a lot of light. Lowering the exposure slightly keeps the marble veins visible around the glass and plate.">金属桌沿反光很强。稍微降低曝光，杯子和餐盘旁的大理石纹路就清楚了。</span></figcaption></figure></div></article><article class="ship-room" id="lab">
+  <div class="passes"><div><h3 data-en="Lab Layout and Camera Placement">实验室布局与机位</h3><p data-en="Placing the fume hood against the wall leaves a clear route around the island and workspace at either end. Bottles on the right bench sit outside the desk camera’s sightline to the glass room.">通风橱靠墙放，走道就能绕过岛台，两端也留出了操作空间。右侧工作台上的摄像机要拍到尽头的玻璃房，摆放瓶罐时得避开这条视线。</p></div>
+  <figure class="plate gallery passes-view" data-gallery>
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大实验室布局与机位" data-label="Enlarge · Lab Layout and Camera Placement"><img loading="lazy" src="./assets/study/scenes/lab-layer-final.webp" alt="实验室布局与机位" data-alt="Lab Layout and Camera Placement"><i data-icon="expand"></i></button>
+ <div class="frame-buttons"><button data-frame="scenes/lab-layer-final" aria-pressed="true" data-en="Lighting">灯光</button><button data-frame="scenes/lab-layer-material" aria-pressed="false" data-en="Materials">材质</button><button data-frame="scenes/lab-layer-clay" aria-pressed="false" data-en="Clay">白模</button><button data-frame="scenes/lab-layer-wire" aria-pressed="false" data-en="Wireframe">线框</button><button data-frame="scenes/lab-layout" aria-pressed="false" data-en="Layout">布局</button></div>
+ <figcaption><span data-en="Lab · Ceiling lights follow the aisles. Reflections trace the boundaries of the glass enclosure.">实验室 · 顶灯沿通道排列，玻璃隔断的反射勾出房间边界。</span></figcaption></figure></div>
+  <div class="paired rooms"><figure class="plate " >
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大右侧桌面机位" data-label="Enlarge · Right counter camera"><img loading="lazy" src="./assets/study/scenes/lab-deskcam.webp" alt="右侧桌面机位" data-alt="Right counter camera"><i data-icon="expand"></i></button>
+ 
+ <figcaption><span data-en="The desk camera frames the island, stool and glass enclosure.">桌面机位朝向玻璃房，岛台和座椅都在视野内。</span></figcaption></figure>
+<figure class="plate " >
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大药瓶与实验耗材" data-label="Enlarge · Vials and supplies"><img loading="lazy" src="./assets/study/scenes/lab-props.webp" alt="药瓶与实验耗材" data-alt="Vials and supplies"><i data-icon="expand"></i></button>
+ 
+ <figcaption><span data-en="Cap and label colors distinguish the amber and clear bottles on the bench.">棕色药瓶和透明试剂瓶放在一起，靠瓶盖和标签的颜色区分。</span></figcaption></figure>
+<figure class="plate gallery passes-view" data-gallery>
+ <button class="enlarge" data-zoom data-group="scenes" aria-label="放大玻璃门开合" data-label="Enlarge · Glass door positions"><img loading="lazy" src="./assets/study/scenes/lab-door-open.webp" alt="玻璃门开合" data-alt="Glass door positions"><i data-icon="expand"></i></button>
+ <div class="frame-buttons"><button data-frame="scenes/lab-door-open" aria-pressed="true" data-en="Open">开门</button><button data-frame="scenes/lab-door-closed" aria-pressed="false" data-en="Closed">关门</button></div>
+ <figcaption><span data-en="The door opens onto the aisle. When shut, its narrow frame and the reflected light strips mark the seam.">门片打开后，走道与玻璃房相通。关闭时，窄边框和灯带反射标出门缝。</span></figcaption></figure></div></article>
+      </div>
+    </section>
+    <div class="wrap end-case"><a class="text-link" href="./index.html#works"><i data-icon="left"></i><span data-en="Selected work">返回精选作品</span></a><a class="text-link" href="./dive-in.html"><span data-en="Next · Dive In">下一项 · 突入行动</span><i data-icon="right"></i></a></div>
+  </main>
+  <footer id="contact"></footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "canopy": {
+    "diagram": "crown",
+    "first": 7,
+    "step": 2,
+    "ticks": 128,
+    "count": 64,
+    "per": 7,
+    "w": 800,
+    "h": 450,
+    "gw": 672,
+    "gh": 448,
+    "poster": 103
+  },
+  "vine": {
+    "diagram": "sway",
+    "first": 212,
+    "step": 2,
+    "ticks": 120,
+    "count": 60,
+    "per": 7,
+    "w": 896,
+    "h": 504,
+    "gw": 756,
+    "gh": 504,
+    "poster": 244
+  },
+  "leaf": {
+    "diagram": "flight",
+    "first": 101,
+    "step": 1,
+    "ticks": 163,
+    "count": 82,
+    "per": 7,
+    "w": 896,
+    "h": 504,
+    "gw": 756,
+    "gh": 504,
+    "poster": 174
+  },
+  "steps": {
+    "diagram": "treads",
+    "first": 164,
+    "step": 2,
+    "ticks": 120,
+    "count": 60,
+    "per": 7,
+    "w": 800,
+    "h": 450,
+    "gw": 672,
+    "gh": 448,
+    "poster": 244
+  },
+  "foot": {
+    "diagram": "sole",
+    "first": 81,
+    "step": 2,
+    "ticks": 104,
+    "count": 52,
+    "per": 7,
+    "w": 960,
+    "h": 540,
+    "gw": 768,
+    "gh": 512,
+    "poster": 141
+  },
+  "barrel": {
+    "diagram": "oak",
+    "first": 122,
+    "step": 2,
+    "ticks": 112,
+    "count": 56,
+    "per": 7,
+    "w": 896,
+    "h": 504,
+    "gw": 756,
+    "gh": 504,
+    "poster": 204
+  },
+  "snap": {
+    "diagram": "trajectory",
+    "first": 273,
+    "step": 1,
+    "ticks": 175,
+    "count": 88,
+    "per": 7,
+    "w": 960,
+    "h": 540,
+    "gw": 768,
+    "gh": 512,
+    "poster": 330
+  }
+}

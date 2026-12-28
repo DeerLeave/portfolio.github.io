@@ -1,0 +1,226 @@
+[
+ [
+  "art-luli-1.webp",
+  "2d",
+  [
+   "Luli · 绿色连衣裙",
+   "Luli in a green dress"
+  ]
+ ],
+ [
+  "art-bear.webp",
+  "2d",
+  [
+   "Bear · 熊耳与百褶裙",
+   "Bear with round ears and a pleated skirt"
+  ]
+ ],
+ [
+  "art-chibi.webp",
+  "2d",
+  [
+   "Neko · 角色比例与三视图",
+   "Neko · Proportions and turnaround"
+  ]
+ ],
+ [
+  "art-christmas.webp",
+  "2d",
+  [
+   "圣诞树下的礼物",
+   "Presents under the Christmas tree"
+  ]
+ ],
+ [
+  "art-blue.webp",
+  "2d",
+  [
+   "银发角色与蓝白制服",
+   "Silver-haired character in a blue and white uniform"
+  ]
+ ],
+ [
+  "art-white.webp",
+  "2d",
+  [
+   "蓝裙与飘动的长发",
+   "Blue dress and flowing hair"
+  ]
+ ],
+ [
+  "art-new-character-02.webp",
+  "2d",
+  [
+   "浅紫色双丸子头与白衬衫",
+   "Lavender twin buns and a white shirt"
+  ]
+ ],
+ [
+  "art-new-deer.webp",
+  "2d",
+  [
+   "鹿离鲸落 · 角色设定",
+   "DeerLeave · Character design"
+  ]
+ ],
+ [
+  "art-new-lin-rock.webp",
+  "2d",
+  [
+   "琳 · 摇滚歌手",
+   "Lin · Rock singer"
+  ]
+ ],
+ [
+  "art-new-lin-turnaround.webp",
+  "2d",
+  [
+   "琳 · 三视图与服装细节",
+   "Lin · Turnaround and costume details"
+  ]
+ ],
+ [
+  "model-bangboo.webp",
+  "3d",
+  [
+   "邦布 · 同人建模练习",
+   "Bangboo · Fan model"
+  ]
+ ],
+ [
+  "model-bangboo-uv.webp",
+  "3d",
+  [
+   "邦布 · UV 与贴图练习（同人）",
+   "Bangboo · Fan UV and texture study"
+  ]
+ ],
+ [
+  "vfx-1.webp",
+  "vfx",
+  [
+   "突入行动 · 枪口火光",
+   "Dive In · Muzzle flash"
+  ]
+ ],
+ [
+  "vfx-2.webp",
+  "vfx",
+  [
+   "突入行动 · 传送门特效",
+   "Dive In · Portal effect"
+  ]
+ ],
+ [
+  "vfx-3.webp",
+  "vfx",
+  [
+   "突入行动 · 特效测试场",
+   "Dive In · VFX test level"
+  ]
+ ],
+ [
+  "vfx-loop.webp",
+  "vfx",
+  [
+   "绿色光带循环特效",
+   "Looping green trail effect"
+  ]
+ ],
+ [
+  "model-extra-01.webp",
+  "motion",
+  [
+   "攻击动作预览",
+   "Attack animation playblast"
+  ]
+ ],
+ [
+  "model-extra-02.webp",
+  "motion",
+  [
+   "投球动作预览",
+   "Throw animation playblast"
+  ]
+ ],
+ [
+  "model-extra-03.webp",
+  "motion",
+  [
+   "敌人行走循环",
+   "Enemy walk cycle"
+  ]
+ ],
+ [
+  "model-extra-04.webp",
+  "3d",
+  [
+   "协议塔 · 塔身与底座",
+   "Protocol tower · Structure and base"
+  ]
+ ],
+ [
+  "model-extra-05.webp",
+  "3d",
+  [
+   "协议塔 · 场景与模型对照",
+   "Protocol tower · In scene and in isolation"
+  ]
+ ],
+ [
+  "model-extra-07.webp",
+  "3d",
+  [
+   "核心塔与周边植被",
+   "Core tower and surrounding foliage"
+  ]
+ ],
+ [
+  "model-extra-08.webp",
+  "3d",
+  [
+   "浮标模型与材质样本",
+   "Buoy model and material samples"
+  ]
+ ],
+ [
+  "model-extra-09.webp",
+  "3d",
+  [
+   "海底地形白模",
+   "Underwater terrain blockout"
+  ]
+ ],
+ [
+  "model-extra-10.webp",
+  "3d",
+  [
+   "夜间海面与浮标灯光",
+   "Buoy lights at night"
+  ]
+ ],
+ [
+  "model-extra-11.webp",
+  "3d",
+  [
+   "闪电下的海面与浮标",
+   "Buoys lit by lightning"
+  ]
+ ],
+ [
+  "model-extra-12.webp",
+  "motion",
+  [
+   "风暴中的浮标动画",
+   "Animated buoys in a storm"
+  ]
+ ],
+ [
+  "model-extra-13.webp",
+  "3d",
+  [
+   "源石晶簇模型",
+   "Originium crystal cluster"
+  ]
+ ]
+]

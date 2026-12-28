@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>惯性收集 · 七阶段平均成功率 / Inertial Collection · Mean success rate</title>
+<rect width="1280" height="600" fill="#101b2d"/>
+<rect x="52" y="50" width="7" height="32" fill="#5388ff"/>
+<text x="76" y="79" text-anchor="start" fill="#f8fcff" font-size="33" font-weight="600">惯性收集 · 平均成功率</text><text x="1226" y="79" text-anchor="end" fill="#9abaff" font-size="23" font-weight="650">INERTIAL COLLECTION   /   MEAN SUCCESS RATE</text>
+<path d="M52 110H1227 M52 478H1227" stroke="#465b77"/>
+<text x="52" y="184" text-anchor="start" fill="#f8fcff" font-size="24" font-weight="600">仅练惯性收集</text><text x="52" y="215" text-anchor="start" fill="#b9c9e3" font-size="21" font-weight="450">Target only</text>
+<rect x="428" y="172" width="627" height="32" fill="#283956"/><rect x="428" y="172" width="506.3652" height="32" fill="#92a7c4"/>
+<text x="1226" y="200" text-anchor="end" fill="white" font-size="29" font-weight="700">80.76%</text>
+<text x="52" y="296" text-anchor="start" fill="#f8fcff" font-size="24" font-weight="600">先练定向护盾，再练惯性收集</text><text x="52" y="327" text-anchor="start" fill="#b9c9e3" font-size="21" font-weight="450">Shield first, then target</text>
+<rect x="428" y="284" width="627" height="32" fill="#283956"/><rect x="428" y="284" width="594.7722" height="32" fill="#669dff"/>
+<text x="1226" y="312" text-anchor="end" fill="white" font-size="29" font-weight="700">94.86%</text>
+<text x="52" y="408" text-anchor="start" fill="#f8fcff" font-size="24" font-weight="600">两轮都练惯性收集</text><text x="52" y="439" text-anchor="start" fill="#b9c9e3" font-size="21" font-weight="450">Two rounds on target</text>
+<rect x="428" y="396" width="627" height="32" fill="#283956"/><rect x="428" y="396" width="612.2655" height="32" fill="#92a7c4"/>
+<text x="1226" y="424" text-anchor="end" fill="white" font-size="29" font-weight="700">97.65%</text>
+<text x="52" y="528" text-anchor="start" fill="#cdd9ec" font-size="23" font-weight="600">三组在相同的七个阶段测试。后两组各多练习了 3,456 步。</text>
+<text x="52" y="565" text-anchor="start" fill="#b6c9e4" font-size="21" font-weight="450">Seven matched checkpoints. The last two groups each had 3,456 additional practice steps.</text></svg>

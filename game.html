@@ -1,16 +1,23 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Wenpeng Liao — Game Design & Game Art Portfolio">
-  <meta name="theme-color" content="#f4f6f8">
-  <title>WENPENG LIAO — Portfolio</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./app.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双人街机 · 廖文鹏</title><meta name="description" content="个人作品集彩蛋，两名玩家使用同一键盘对战，先得 7 分的一方获胜。" data-en-description="A hidden two-player arcade game in Wenpeng Liao’s portfolio. Share a keyboard and play to seven points.">
+<link rel="icon" href="./assets/study/wl.svg">
+<link rel="stylesheet" href="./assets/study/portfolio.css">
+<link rel="stylesheet" href="./styles.css">
+<script src="./assets/study/portfolio.js"></script>
+<script src="./app.js" defer></script>
 </head>
-<body data-page="game">
-  <div id="app"></div>
-  <noscript>This portfolio requires JavaScript. / 此作品集需要启用 JavaScript。</noscript>
-</body>
-</html>
+<body id="top" data-nav="-1" data-title="Pong Protocol · Wenpeng Liao">
+<header id="masthead"></header>
+<main id="main" class="wrap">
+<div class="eyebrow"><span class="locator"></span>ARCADE / 1972</div>
+<h1>PONG PROTOCOL</h1>
+<p data-en="Move the left paddle with Q and A, and the right paddle with P and L. Press Space to serve. The first player to score 7 points wins.">左侧玩家用 Q 和 A 上下移动球拍，右侧玩家用 P 和 L。按空格键发球，先得 7 分的一方获胜。</p>
+<div class="score"><span>Q / A</span><b><i id="pong-left">0</i> : <i id="pong-right">0</i></b><span>P / L</span></div>
+<div class="arcade"><canvas id="runner-canvas" width="960" height="540" aria-label="双人对战球场" data-label="Two-player court"></canvas>
+<div id="game-overlay"><b data-en="Press Space to serve">按空格键发球</b></div></div>
+<button class="cta" id="game-start" data-en="Restart match">重新开始</button>
+</main><footer id="contact"></footer>
+</body></html>

@@ -3,14 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Wenpeng Liao — Game Design & Game Art Portfolio">
-  <meta name="theme-color" content="#f4f6f8">
-  <title>WENPENG LIAO — Portfolio</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./app.js"></script>
+  <meta name="color-scheme" content="light dark">
+
+  <title>Awake in a Dream · 廖文鹏</title>
+  <meta name="description" content="Awake in a Dream · 关卡设计 / 交互程序。熟悉的卧室变了样。" data-en-description="Awake in a Dream · Level design / Interaction programming. A familiar bedroom has changed overnight.">
+  <link rel="icon" href="./assets/study/wl.svg">
+  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <link rel="stylesheet" href="./assets/study/collection.css">
+  <script src="./assets/study/portfolio.js"></script>
 </head>
-<body data-page="project" data-project="awake-in-a-dream">
-  <div id="app"></div>
-  <noscript>This portfolio requires JavaScript. / 此作品集需要启用 JavaScript。</noscript>
+<body class="catalogue" id="top" data-nav="1" data-title="Awake in a Dream · Wenpeng Liao" >
+  <header id="masthead"></header>
+  <main id="main"><section class="work-intro"><div class="wrap">
+  <div class="case-label"><a href="./works.html#archive" class="text-link"><i data-icon="left"></i><span  data-en="Archive">旧作归档</span></a><span>ARCHIVE　/　2024.12</span></div>
+  <div class="case-front"><div class="brief"><h1  data-en="Awake in a Dream">Awake in a Dream</h1><p  data-en="A familiar bedroom has changed overnight. Moving blocks unlocks a route through a dream built from bookshelves, clock faces and keys.">熟悉的卧室变了样。玩家先搬动积木解开房间里的机关，再走进由书架、钟表和键盘组成的梦境。</p><small class="specs">Unity 3D / C# / Photoshop</small><div class="case-links"><a class="text-link" rel="noopener" target="_blank" href="https://youtu.be/ENX1x-Zb6Yk"><span  data-en="Watch on YouTube">在 YouTube 观看演示</span><i data-icon="diagonal"></i></a></div></div>
+   <div class="front-image"><button class="view-art" style="--aspect:1280/720" data-zoom data-group="overview"
+ data-credit="Awake in a Dream" data-credit-en="Awake in a Dream" aria-label="放大图片 · Awake in a Dream · 卧室书桌与笔记本电脑的封面插画" data-label="Enlarge image · Awake in a Dream · Cover illustration of a bedroom desk and laptop"><img width="1280" height="720" fetchpriority="high" decoding="async" src="./assets/official-awake-banner.webp" alt="Awake in a Dream · 卧室书桌与笔记本电脑的封面插画" data-alt="Awake in a Dream · Cover illustration of a bedroom desk and laptop"><i data-icon="expand"></i></button></div>
+  </div>
+ </div></section><section id="part-1" class="case-section "><div class="wrap">
+  <div class="case-text"><div><span class="eyebrow"><span class="locator"></span>01 / ARCHIVE</span><h2  data-en="Room puzzles and object handling">卧室解谜与物件拾取</h2></div><p  data-en="A block must stay on the switch to hold it down. A raycast selects the block under the reticle. Once held, it follows a grip point and a separate camera draws it. Releasing it restores rigid-body physics so it can land on the switch.">积木柜的机关要靠方块压住。视线前方的射线选中方块，拾起后，方块跟随手持点，由单独的相机渲染。松手时恢复刚体模拟，方块落下，压住按钮。</p></div>
+  <div class="case-media cols-2"><figure><button class="view-art" style="--aspect:2000/1125" data-zoom data-group="breakdown"
+ data-credit="卧室解谜与物件拾取" data-credit-en="Room puzzles and object handling" aria-label="放大图片 · 六关布局、情绪曲线与剧情流程。" data-label="Enlarge image · Six-level layout, emotional arc and story flow."><img width="2000" height="1125" loading="lazy" decoding="async" src="./assets/awake-current-01.webp" alt="六关布局、情绪曲线与剧情流程。" data-alt="Six-level layout, emotional arc and story flow."><i data-icon="expand"></i></button><figcaption><span  data-en="Six-level layout, emotional arc and story flow.">六关布局、情绪曲线与剧情流程。</span></figcaption></figure>
+<figure><button class="view-art" style="--aspect:2000/1125" data-zoom data-group="breakdown"
+ data-credit="卧室解谜与物件拾取" data-credit-en="Room puzzles and object handling" aria-label="放大图片 · 卧室前后对照与积木机关，部分室内模型来自外部素材库" data-label="Enlarge image · Bedroom changes and the block puzzle, with third-party interior models"><img width="2000" height="1125" loading="lazy" decoding="async" src="./assets/awake-current-02.webp" alt="卧室前后对照与积木机关，部分室内模型来自外部素材库" data-alt="Bedroom changes and the block puzzle, with third-party interior models"><i data-icon="expand"></i></button><figcaption><span  data-en="Bedroom changes and the block puzzle, with third-party interior models">卧室前后对照与积木机关，部分室内模型来自外部素材库</span></figcaption></figure></div>
+ </div></section>
+<section id="part-2" class="case-section "><div class="wrap">
+  <div class="case-text"><div><span class="eyebrow"><span class="locator"></span>02 / ARCHIVE</span><h2  data-en="Rotating platforms and the keyboard puzzle">旋转平台与键盘谜题</h2></div><p  data-en="Beyond the bookshelf maze, each clock face turns around its own pivot. Stepping onto a platform temporarily parents the player to its rotating transform. Jumping clear releases that link so the player can land on a clock turning at a different speed or in the opposite direction. The final puzzle uses a sequence of keys as platforms.">书架迷宫后面的钟面各自绕中心旋转。踏上钟面时，角色临时成为旋转平台的子物体，跟着平台转动。起跳离开触发区后，角色就能脱离平台，跳到转速或方向不同的下一个钟面。最后一关要按线索依次踩中正确的按键。</p></div>
+  <div class="case-media cols-2"><figure><button class="view-art" style="--aspect:2000/1125" data-zoom data-group="breakdown"
+ data-credit="旋转平台与键盘谜题" data-credit-en="Rotating platforms and the keyboard puzzle" aria-label="放大图片 · 书架迷宫的路线与旋转钟面" data-label="Enlarge image · Routes through the bookcase maze and rotating clock platforms"><img width="2000" height="1125" loading="lazy" decoding="async" src="./assets/awake-current-03.webp" alt="书架迷宫的路线与旋转钟面" data-alt="Routes through the bookcase maze and rotating clock platforms"><i data-icon="expand"></i></button><figcaption><span  data-en="Routes through the bookcase maze and rotating clock platforms">书架迷宫的路线与旋转钟面</span></figcaption></figure>
+<figure><button class="view-art" style="--aspect:2000/1125" data-zoom data-group="breakdown"
+ data-credit="旋转平台与键盘谜题" data-credit-en="Rotating platforms and the keyboard puzzle" aria-label="放大图片 · 家具平台、键盘谜题与两种结局" data-label="Enlarge image · Furniture platforms, keyboard puzzle and two endings"><img width="2000" height="1125" loading="lazy" decoding="async" src="./assets/awake-current-04.webp" alt="家具平台、键盘谜题与两种结局" data-alt="Furniture platforms, keyboard puzzle and two endings"><i data-icon="expand"></i></button><figcaption><span  data-en="Furniture platforms, keyboard puzzle and two endings">家具平台、键盘谜题与两种结局</span></figcaption></figure></div>
+ </div></section><aside class="case-notes wrap"><b  data-en="Credits">制作信息</b><p  data-en="A solo puzzle prototype. Some interior models come from Big Pack Cozy Cartoon Profession Rooms Interiors on the Unity Asset Store.">独立制作的解谜原型。部分室内模型来自 Unity Asset Store 的 Big Pack Cozy Cartoon Profession Rooms Interiors。</p></aside><nav class="case-trail wrap"><a href="./alta-centauri.html"><i data-icon="left"></i><span><small  data-en="Previous project">上一个项目</small><b  data-en="Alta Centauri">Alta Centauri</b></span></a><a href="./orbiting.html"><span><small  data-en="Next project">下一个项目</small><b  data-en="ORBITING">ORBITING</b></span><i data-icon="right"></i></a></nav></main>
+  <footer id="contact"></footer>
 </body>
 </html>

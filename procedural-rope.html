@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title>程序化绑绳 · 廖文鹏</title>
+  <meta name="description" content="程序化绑绳 · 绑绳工具设计与材质测试。沿模型画一条曲线，Blender 几何节点就会生成多股拧合的绳子。" data-en-description="Procedural Rope · Rope tool design &amp; material testing. Draw a curve over a prop and a Geometry Nodes setup twists strands into a rope.">
+  <link rel="icon" href="./assets/study/wl.svg">
+  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <link rel="stylesheet" href="./assets/study/collection.css">
+  <script src="./assets/study/portfolio.js"></script>
+</head>
+<body class="catalogue" id="top" data-nav="1" data-title="Procedural Rope · Wenpeng Liao" >
+  <header id="masthead"></header>
+  <main id="main"><section class="work-intro"><div class="wrap">
+  <div class="case-label"><a href="./works.html" class="text-link"><i data-icon="left"></i><span  data-en="All projects">全部项目</span></a><span>SELECTED WORK　/　2026</span></div>
+  <div class="case-front"><div class="brief"><h1  data-en="Procedural Rope">程序化绑绳</h1><p  data-en="Draw a curve over a prop and a Geometry Nodes setup twists strands into a rope. For static wraps, the path can hug the surface or stretch taut across a recess.">沿模型画一条曲线，Blender 几何节点就会生成多股拧合的绳子。绳子既能贴着表面起伏，也能绷直跨过凹槽，适合给道具制作静态绑绳。</p><small class="specs">Blender / Geometry Nodes / Python</small></div>
+   <div class="front-image"><button class="view-art" style="--aspect:1200/1000" data-zoom data-group="overview"
+ data-credit="程序化绑绳" data-credit-en="Procedural Rope" aria-label="放大图片 · 程序化绑绳 · 红色丝光绳的平结与纤维高光" data-label="Enlarge image · Procedural Rope · Fiber highlights on a red reef knot"><img width="1200" height="1000" fetchpriority="high" decoding="async" src="./assets/study/home/rope.webp" alt="程序化绑绳 · 红色丝光绳的平结与纤维高光" data-alt="Procedural Rope · Fiber highlights on a red reef knot"><i data-icon="expand"></i></button></div>
+  </div>
+ </div></section><section id="part-1" class="case-section "><div class="wrap">
+  <div class="case-text"><div><span class="eyebrow"><span class="locator"></span>01 / SELECTED WORK</span><h2  data-en="Following a surface or spanning a recess">贴面与跨凹面张紧</h2></div><p  data-en="A surface projection follows the eye socket inward. Tension mode projects the same path onto the convex hull, bridging the hollow between brow and cheek. Resampling the projected curve at equal distances keeps the twist spacing even around bends. Artists can edit the curve directly for more complex wraps.">绳子经过猴头的眼窝时，贴面模式沿模型表面向里走。切换到张紧模式，路径改为投射到模型的凸包上，直接跨过眼窝。投射后按弧长重新等距采样，转弯时绳股的捻距也能保持均匀。复杂缠绕还可以手动编辑曲线。</p></div>
+  <div class="case-media cols-2"><figure><button class="view-art" style="--aspect:1500/900" data-zoom data-group="breakdown"
+ data-credit="贴面与跨凹面张紧" data-credit-en="Following a surface or spanning a recess" aria-label="放大图片 · 丝光绳在猴头、圆角方块和球体上的走向。" data-label="Enlarge image · Satin rope following a monkey head, rounded cube and sphere."><img width="1500" height="900" loading="lazy" decoding="async" src="./assets/study/show/rope-set.webp" alt="丝光绳在猴头、圆角方块和球体上的走向。" data-alt="Satin rope following a monkey head, rounded cube and sphere."><i data-icon="expand"></i></button><figcaption><span  data-en="Satin rope following a monkey head, rounded cube and sphere.">丝光绳在猴头、圆角方块和球体上的走向。</span></figcaption></figure>
+<figure><button class="view-art" style="--aspect:1100/1100" data-zoom data-group="breakdown"
+ data-credit="贴面与跨凹面张紧" data-credit-en="Following a surface or spanning a recess" aria-label="放大图片 · 张紧模式 · 绳子从眉骨直接跨到面颊。" data-label="Enlarge image · Tension mode · The rope spans the hollow between brow and cheek."><img width="1100" height="1100" loading="lazy" decoding="async" src="./assets/study/recent/rope-tension.webp" alt="张紧模式 · 绳子从眉骨直接跨到面颊。" data-alt="Tension mode · The rope spans the hollow between brow and cheek."><i data-icon="expand"></i></button><figcaption><span  data-en="Tension mode · The rope spans the hollow between brow and cheek.">张紧模式 · 绳子从眉骨直接跨到面颊。</span></figcaption></figure></div>
+ </div></section>
+<section id="part-2" class="case-section solo"><div class="wrap">
+  <div class="case-text"><div><span class="eyebrow"><span class="locator"></span>02 / SELECTED WORK</span><h2  data-en="Knot size and rope diameter">平结大小与绳径</h2></div><p  data-en="Two centerlines trace the over-and-under crossings of a reef knot. Geometry Nodes sweeps the same profile along both the knot and the main rope. Knot Size scales the paths, while Radius sets the thickness of both.">平结用两条中心线描述绳子在哪里交叠、从哪一侧穿出。几何节点用同一套截面生成主绳和绳结。调整 Knot Size 只改变穿绕范围，Radius 则同时控制两处的粗细。</p></div>
+  <div class="case-media cols-1"><figure><button class="view-art" style="--aspect:1100/1100" data-zoom data-group="breakdown"
+ data-credit="平结大小与绳径" data-credit-en="Knot size and rope diameter" aria-label="放大图片 · 收紧后的平结与主绳保持同样的粗细，绳尾藏在结的背面。" data-label="Enlarge image · The tightened knot keeps the same diameter as the main rope. Both ends tuck behind the knot."><img width="1100" height="1100" loading="lazy" decoding="async" src="./assets/study/recent/rope-compact.webp" alt="收紧后的平结与主绳保持同样的粗细，绳尾藏在结的背面。" data-alt="The tightened knot keeps the same diameter as the main rope. Both ends tuck behind the knot."><i data-icon="expand"></i></button><figcaption><span  data-en="The tightened knot keeps the same diameter as the main rope. Both ends tuck behind the knot.">收紧后的平结与主绳保持同样的粗细，绳尾藏在结的背面。</span></figcaption></figure></div>
+ </div></section>
+<section id="part-3" class="case-section "><div class="wrap">
+  <div class="case-text"><div><span class="eyebrow"><span class="locator"></span>03 / SELECTED WORK</span><h2  data-en="Fiber highlights">丝光绳的纤维高光</h2></div><p  data-en="In the reference photos, highlights split into fine lines along the twist. A directional normal map turns the reflections along the fibers. Roughness varies the width of the highlights, and a tone map adds contrast between bundles. Only the larger strands need geometry.">实物照片里，丝光绳的亮斑沿着捻向分成许多细线。定向法线贴图控制纤维的反光方向，粗糙度贴图改变亮斑的宽窄，明暗贴图补上丝束之间的深浅变化。近看能读出纤维，模型仍只保留绳股的几何形状。</p></div>
+  <div class="case-media cols-2"><figure><button class="view-art" style="--aspect:1100/1100" data-zoom data-group="breakdown"
+ data-credit="丝光绳的纤维高光" data-credit-en="Fiber highlights" aria-label="放大图片 · 球面上的丝光绳，结头收在下方。" data-label="Enlarge image · Satin rope wrapped around a sphere with the knot tucked below."><img width="1100" height="1100" loading="lazy" decoding="async" src="./assets/study/recent/rope-silk.webp" alt="球面上的丝光绳，结头收在下方。" data-alt="Satin rope wrapped around a sphere with the knot tucked below."><i data-icon="expand"></i></button><figcaption><span  data-en="Satin rope wrapped around a sphere with the knot tucked below.">球面上的丝光绳，结头收在下方。</span></figcaption></figure>
+<figure><button class="view-art" style="--aspect:1200/1000" data-zoom data-group="breakdown"
+ data-credit="丝光绳的纤维高光" data-credit-en="Fiber highlights" aria-label="放大图片 · 平结近景 · 高光沿绳股分成细丝。" data-label="Enlarge image · Reef knot detail · Fine highlights follow the twist of each strand."><img width="1200" height="1000" loading="lazy" decoding="async" src="./assets/study/home/rope.webp" alt="平结近景 · 高光沿绳股分成细丝。" data-alt="Reef knot detail · Fine highlights follow the twist of each strand."><i data-icon="expand"></i></button><figcaption><span  data-en="Reef knot detail · Fine highlights follow the twist of each strand.">平结近景 · 高光沿绳股分成细丝。</span></figcaption></figure></div>
+ </div></section><aside class="case-notes wrap"><b  data-en="Credits">制作信息</b><p  data-en="Reef knot based on a public-domain diagram by CountingPine and BenFrantzDale. Early hemp textures by Deven James Langston.">平结参考 CountingPine 与 BenFrantzDale 的公有领域示意图，早期麻绳贴图来自 Deven James Langston。</p></aside><nav class="case-trail wrap"><a href="./syneste.html"><i data-icon="left"></i><span><small  data-en="Previous project">上一个项目</small><b  data-en="Syneste">Syneste 共感</b></span></a><a href="./star-and-dream.html"><span><small  data-en="Next project">下一个项目</small><b  data-en="Star and Dream">Star and Dream</b></span><i data-icon="right"></i></a></nav></main>
+  <footer id="contact"></footer>
+</body>
+</html>

@@ -3,14 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Wenpeng Liao — Game Design & Game Art Portfolio">
-  <meta name="theme-color" content="#f4f6f8">
-  <title>WENPENG LIAO — Portfolio</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./app.js"></script>
+  <meta name="color-scheme" content="light dark">
+  <title>廖文鹏 · 技术美术与游戏美术</title>
+  <meta name="description" content="廖文鹏的技术美术与游戏美术作品集，包括角色设计、三维建模、数字服装、实时特效和美术工具。" data-en-description="Technical art and game art by Wenpeng Liao. Character art, real-time VFX, animation and tools for artists.">
+  <link rel="icon" href="./assets/study/wl.svg">
+  <link rel="preload" href="./assets/study/jensyn/orbit.webp" as="image">
+  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <script src="./assets/study/portfolio.js"></script>
+  <script defer src="./assets/study/arbor-cards.js"></script>
 </head>
-<body data-page="home">
-  <div id="app"></div>
-  <noscript>This portfolio requires JavaScript. / 此作品集需要启用 JavaScript。</noscript>
+<body class="home" id="top">
+  <header id="masthead"></header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow"><span class="locator"></span>PORTFOLIO <span class="faint">/</span> 2026</p>
+          <h1 id="name">WENPENG<br><span>LIAO</span><small lang="zh-CN">廖文鹏</small></h1>
+          <p class="role">Technical Artist <span>/</span> Game Artist</p>
+          <p class="intro-text" data-en="Character art · Real-time VFX · Animation &amp; art tools">角色制作 · 实时特效 · 动画与美术工具</p>
+          <div class="actions">
+            <a class="cta" href="#works"><span data-en="View work">浏览作品</span><i data-icon="down"></i></a>
+            <a class="cta line" href="#contact"><i data-icon="mail"></i><span data-en="Contact">联系我</span></a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="grid-dots" aria-hidden="true"></div>
+          <div class="sweep" aria-hidden="true"></div>
+          <div class="orbit" aria-hidden="true">
+            <svg viewBox="0 0 600 600" fill="none">
+              <circle cx="300" cy="300" r="286" stroke="currentColor" stroke-dasharray="1 7" stroke-width="7"/>
+              <circle cx="300" cy="300" r="274" stroke="currentColor" opacity=".55"/>
+              <path d="M34 206 A282 282 0 0 1 222 29 M381 29 A282 282 0 0 1 564 201" stroke="currentColor" stroke-width="2"/>
+              <path d="M7 300H34 M300 7V34 M566 300H593 M300 566V593" stroke="currentColor" stroke-width="2"/>
+              <circle cx="300" cy="300" r="242" stroke="currentColor" opacity=".55" stroke-dasharray="5 6"/>
+            </svg>
+          </div>
+          <div class="sighting" aria-hidden="true"><span>+</span><span>+</span><span>+</span></div>
+          <a class="portrait" href="./farstar.html" aria-label="查看远星号项目" data-label="View the Farstar project">
+            <img id="portrait" data-view="orbit" src="./assets/study/jensyn/orbit.webp" width="1483" height="1660" fetchpriority="high" alt="Jensyn 侧身挥手，闭唇微笑，腰侧挂着黑色小包" data-alt="Jensyn turns to wave with a closed-lip smile, a black bag at her hip">
+          </a>
+          <div class="art-info">
+            <a href="./farstar.html" class="hero-credit">FARSTAR <span>/</span> JENSYN <i data-icon="diagonal"></i></a>
+            <div class="pose-switch">
+              <button data-pose="-1" aria-label="上一张角色图" data-label="Previous pose"><i data-icon="left"></i></button>
+              <span aria-live="polite"><b id="pose-index">01</b> / 04</span>
+              <button data-pose="1" aria-label="下一张角色图" data-label="Next pose"><i data-icon="right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap selected" id="works">
+      <div class="section-head">
+        <h2><span class="slashes"></span><span data-en="Selected work">精选作品</span></h2>
+        <span class="secondary-name" data-en="">SELECTED WORKS</span>
+        <a href="./works.html" class="text-link"><span data-en="All projects">全部项目</span><i data-icon="right"></i></a>
+      </div>
+      <a href="./farstar.html" class="feature">
+        <img src="./assets/study/scenes/bed-main.webp" width="1536" height="1024" alt="" decoding="async">
+        <span class="far-figure"><img loading="lazy" src="./assets/study/jensyn/greeting.webp" width="1483" height="1660" alt="Jensyn 在飞船舷窗前微笑挥手" data-alt="Jensyn smiles and waves by the cabin window"></span>
+        <div class="feature-body">
+          <div class="feature-label"><i data-icon="star"></i>RIT CAPSTONE <span>/</span> 2026</div>
+          <h3>FARSTAR <small data-en="">远星号</small></h3>
+          <p><span data-en="Character design">角色设计</span><span data-en="Garment fitting">服装打版</span><span data-en="Ship interiors">飞船内景</span></p>
+          <span class="text-link"><span data-en="View project">查看项目</span><i data-icon="right"></i></span>
+        </div>
+      </a>
+      <div class="cards">
+        <div class="ar-preview" data-preview="./assets/study/dive-motion/portal-play.webp" data-motion-zh="Niagara 传送门展开与发光" data-motion-en="A Niagara portal opens and lights up" style="position:relative;min-width:0">
+          <a class="card" href="./dive-in.html">
+          <span class="card-image"><img loading="lazy" src="./assets/full-dive-009.webp" alt="突入行动 · 无人机射击与传送门" data-alt="Dive In · Drone fire and the capture portal" width="1900" height="1069"></span>
+          <span class="card-info"><strong data-en="Dive In">突入行动 <small>Dive In</small></strong><span data-en="Drone modeling · Niagara VFX">无人机建模 · Niagara 特效</span><i data-icon="diagonal"></i></span>
+        </a>
+          <button type="button" hidden class="ar-play"><i data-icon="play"></i></button>
+        </div>
+        <div class="ar-preview" data-preview="./assets/study/arbor/foot-play.webp" style="position:relative;min-width:0">
+          <a class="card" href="./arbor-dynamics.html">
+            <span class="card-image"><img loading="lazy" decoding="async" src="./assets/study/arbor/cover.webp" width="1280" height="720" alt="Arbor Dynamics · 鞋尖拨起石路上的金色落叶" data-alt="Arbor Dynamics · A boot lifting golden leaves from the stone path"></span>
+            <span class="card-info"><strong>Arbor Dynamics</strong><span data-en="Blender · Branch breaks and leaf physics">Blender 植被动力学 · 断枝与落叶交互</span><i data-icon="diagonal"></i></span>
+          </a>
+          <button type="button" hidden class="ar-play"><i data-icon="play"></i></button>
+        </div>
+        <div class="ar-preview" data-preview="./assets/study/syneste-motion/ue-turn-loop.webp" data-motion-zh="演员转身与同帧 UE5 投影局部" data-motion-en="Performer turning beside the projected UE5 motion" style="position:relative;min-width:0">
+          <a class="card" href="./syneste.html">
+          <span class="card-image capture-pair"><img loading="lazy" src="./assets/study/classic/syneste-pair.webp" width="960" height="540" alt="左侧是 Vicon 追踪的骨架，右侧是 UE5 中的两个角色" data-alt="Tracked Vicon skeleton on the left and motion retargeted to two UE5 characters on the right"><b data-en="Vicon tracking">Vicon 骨架追踪</b><b data-en="UE5 retargeting">UE5 动画重定向</b></span>
+          <span class="card-info"><strong>Syneste</strong><span data-en="Motion capture · Vicon / Unreal Engine">动作捕捉 · Vicon / Unreal Engine</span><i data-icon="diagonal"></i></span>
+        </a>
+          <button type="button" hidden class="ar-play"><i data-icon="play"></i></button>
+        </div>
+        <div class="ar-preview" data-preview="./assets/study/voxel/gear-preview-play.webp" style="position:relative;min-width:0">
+          <a class="card" href="./voxel-destruction.html">
+            <span class="card-image"><img loading="lazy" decoding="async" src="./assets/study/voxel/gear-preview.webp" width="608" height="342" alt="UE5 体素破坏 · 橙色轮圈切开后露出灰色内芯" data-alt="UE5 voxel destruction · Cutting the painted gear exposes its solid core"></span>
+            <span class="card-info"><strong data-en="UE5 Voxel Destruction">UE5 体素破坏</strong><span data-en="Voxelization · Structural collapse · Interaction tests">模型体素化 · 结构坍塌 · 交互测试</span><i data-icon="diagonal"></i></span>
+          </a>
+          <button type="button" hidden class="ar-play"><i data-icon="play"></i></button>
+        </div>
+        <div class="home-play inline-loop tide-wide">
+        <a class="card" href="./tidebud-island.html">
+          <span class="card-image"><img loading="lazy" src="./assets/study/show-tide/night-raid.webp" data-play="./assets/study/show-tide/night-raid-motion.webp" alt="潮芽岛 · 雨夜守岛，第 78 波测试存档实录" data-alt="Tidebud Island · Defending in a rainstorm, wave 78 test save" width="1024" height="576"></span>
+          <span class="card-info"><strong data-en="Tidebud Island">潮芽岛</strong><span data-en="3D tower defense · Island expansion and seasonal battles">3D 增量塔防 · 扩岛与四季战役</span><i data-icon="diagonal"></i></span>
+        </a>
+        </div>
+      </div>
+    </section>
+    <section id="lab" class="wrap lab">
+      <div class="section-head"><h2><span class="slashes"></span>R&amp;D Lab</h2><span class="secondary-name" data-en="RESEARCH &amp; DEVELOPMENT">研发实验</span><a href="./lab.html" class="text-link"><span data-en="All experiments">全部实验</span><i data-icon="right"></i></a></div>
+      <div class="inline-loop"><a href="./game-lab.html" class="lab-frame">
+        <span class="lab-copy"><span class="eyebrow">AI / GAMEPLAY</span><strong data-en="Game Lab">游习室 <small>GAME LAB</small></strong><span data-en="In the teaching build, press F9 to take over, dodge an enemy and give control back to the AI. These six replays come from a separate test of one model across six offline games.">在教学版里按 F9 接管游戏，示范一次怎么躲开敌人，再交还给 AI。图中的六场回放来自另一组测试，同一套模型在六款游戏里分别操作。</span><span class="text-link"><span data-en="View project">项目详情</span><i data-icon="diagonal"></i></span></span>
+        <img loading="lazy" src="./assets/study/show-lab/six-games.webp" data-play="./assets/study/show-lab/six-games.gif" width="1280" height="768" alt="游习室 · 六款游戏独立评估回放" data-alt="Game Lab · Six independent evaluation replays">
+      </a></div>
+    </section>
+  </main>
+  <footer id="contact"></footer>
 </body>
 </html>

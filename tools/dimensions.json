@@ -1,0 +1,2769 @@
+{
+ "assets/alta-1.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/alta-2.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/alta-3.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/alta-cover.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/art-bear.webp": [
+  1273,
+  1800,
+  1
+ ],
+ "assets/art-blue.webp": [
+  1273,
+  1800,
+  1
+ ],
+ "assets/art-chibi.webp": [
+  1800,
+  1273,
+  1
+ ],
+ "assets/art-christmas.webp": [
+  1800,
+  1215,
+  1
+ ],
+ "assets/art-lin.webp": [
+  1273,
+  1800,
+  1
+ ],
+ "assets/art-luli-1.webp": [
+  804,
+  1800,
+  1
+ ],
+ "assets/art-luli-2.webp": [
+  804,
+  1800,
+  1
+ ],
+ "assets/art-new-character-02.webp": [
+  1697,
+  2400,
+  1
+ ],
+ "assets/art-new-deer.webp": [
+  1427,
+  2400,
+  1
+ ],
+ "assets/art-new-lin-rock.webp": [
+  1697,
+  2400,
+  1
+ ],
+ "assets/art-new-lin-turnaround.webp": [
+  2400,
+  1350,
+  1
+ ],
+ "assets/art-white.webp": [
+  1273,
+  1800,
+  1
+ ],
+ "assets/avatar.webp": [
+  1800,
+  1800,
+  1
+ ],
+ "assets/awake-1.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/awake-2.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/awake-3.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/awake-cover.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/awake-current-01.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/awake-current-02.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/awake-current-03.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/awake-current-04.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/awake-current-05.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/deep-25.webp": [
+  1786,
+  1005,
+  1
+ ],
+ "assets/deep-26.webp": [
+  1786,
+  1005,
+  1
+ ],
+ "assets/deep-27.webp": [
+  1786,
+  1005,
+  1
+ ],
+ "assets/deep-28.webp": [
+  1786,
+  1005,
+  1
+ ],
+ "assets/dig-enemy-boss.webp": [
+  875,
+  656,
+  1
+ ],
+ "assets/dig-enemy-slimes.webp": [
+  563,
+  508,
+  1
+ ],
+ "assets/dig-enemy-tribe.webp": [
+  487,
+  529,
+  1
+ ],
+ "assets/dig-tower-aoe.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/dig-tower-core.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/dig-tower-resource.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/dive-1.webp": [
+  1022,
+  622,
+  1
+ ],
+ "assets/dive-2.webp": [
+  857,
+  685,
+  1
+ ],
+ "assets/dive-3.webp": [
+  946,
+  730,
+  1
+ ],
+ "assets/dive-cover.webp": [
+  695,
+  612,
+  1
+ ],
+ "assets/endmon-character-ardeila.webp": [
+  896,
+  1600,
+  1
+ ],
+ "assets/endmon-character-estella.webp": [
+  896,
+  1600,
+  1
+ ],
+ "assets/endmon-character-fluorite.webp": [
+  896,
+  1600,
+  1
+ ],
+ "assets/endmon-skill-ardeila.webp": [
+  1600,
+  388,
+  1
+ ],
+ "assets/endmon-skill-chen.webp": [
+  1600,
+  388,
+  1
+ ],
+ "assets/endmon-skill-tangtang.webp": [
+  1600,
+  388,
+  1
+ ],
+ "assets/full-alta-001.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-alta-002.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-alta-003.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-alta-004.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-alta-005.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-alta-006.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-001.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-002.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-003.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-004.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-005.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-006.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-007.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-008.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-009.webp": [
+  1689,
+  1900,
+  1
+ ],
+ "assets/full-awake-010.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-011.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-awake-012.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-dig-001.webp": [
+  470,
+  397,
+  1
+ ],
+ "assets/full-dig-002.webp": [
+  428,
+  389,
+  1
+ ],
+ "assets/full-dig-003.webp": [
+  875,
+  656,
+  1
+ ],
+ "assets/full-dig-004.webp": [
+  487,
+  529,
+  1
+ ],
+ "assets/full-dig-005.webp": [
+  153,
+  147,
+  1
+ ],
+ "assets/full-dig-006.webp": [
+  180,
+  211,
+  1
+ ],
+ "assets/full-dig-007.webp": [
+  290,
+  257,
+  1
+ ],
+ "assets/full-dig-008.webp": [
+  563,
+  508,
+  1
+ ],
+ "assets/full-dig-009.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-010.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-011.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-012.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-013.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-014.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-015.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-016.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-017.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-018.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-019.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-020.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-021.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-022.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-023.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-024.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-025.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-026.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-027.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-028.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-029.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-030.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-031.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-032.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-033.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-034.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-035.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-036.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-037.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-038.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-039.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-040.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-041.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-042.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-043.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-044.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-045.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-046.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-047.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-048.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-049.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-050.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-051.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-052.webp": [
+  256,
+  256,
+  1
+ ],
+ "assets/full-dig-053.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-054.webp": [
+  513,
+  512,
+  1
+ ],
+ "assets/full-dig-055.webp": [
+  428,
+  479,
+  1
+ ],
+ "assets/full-dig-056.webp": [
+  192,
+  337,
+  1
+ ],
+ "assets/full-dig-057.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-058.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-059.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-060.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-061.webp": [
+  437,
+  428,
+  1
+ ],
+ "assets/full-dig-062.webp": [
+  918,
+  882,
+  1
+ ],
+ "assets/full-dig-063.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-064.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-065.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-066.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-067.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-068.webp": [
+  511,
+  512,
+  1
+ ],
+ "assets/full-dig-069.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dig-070.webp": [
+  512,
+  512,
+  1
+ ],
+ "assets/full-dive-001.webp": [
+  1533,
+  1175,
+  1
+ ],
+ "assets/full-dive-002.webp": [
+  1407,
+  972,
+  1
+ ],
+ "assets/full-dive-003.webp": [
+  1022,
+  622,
+  1
+ ],
+ "assets/full-dive-004.webp": [
+  857,
+  685,
+  1
+ ],
+ "assets/full-dive-005.webp": [
+  946,
+  730,
+  1
+ ],
+ "assets/full-dive-006.webp": [
+  1183,
+  870,
+  1
+ ],
+ "assets/full-dive-007.webp": [
+  801,
+  623,
+  1
+ ],
+ "assets/full-dive-008.webp": [
+  765,
+  678,
+  1
+ ],
+ "assets/full-dive-009.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-dive-010.webp": [
+  1900,
+  1067,
+  1
+ ],
+ "assets/full-dive-011.webp": [
+  1900,
+  1063,
+  1
+ ],
+ "assets/full-dive-012.webp": [
+  695,
+  612,
+  1
+ ],
+ "assets/full-endmon-001.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-002.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-003.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-004.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-005.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-006.webp": [
+  1008,
+  1801,
+  1
+ ],
+ "assets/full-endmon-007.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-008.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-009.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-010.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-011.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-012.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-endmon-013.webp": [
+  1900,
+  461,
+  1
+ ],
+ "assets/full-pizza-001.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-pizza-002.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-pizza-003.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-pizza-004.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-pizza-005.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-001.webp": [
+  1080,
+  608,
+  1
+ ],
+ "assets/full-star-002.webp": [
+  1080,
+  608,
+  1
+ ],
+ "assets/full-star-003.webp": [
+  1080,
+  608,
+  1
+ ],
+ "assets/full-star-004.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-005.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-006.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-007.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-008.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-009.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-010.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-011.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-012.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/full-star-013.webp": [
+  598,
+  1900,
+  1
+ ],
+ "assets/full-syneste-001.webp": [
+  677,
+  748,
+  1
+ ],
+ "assets/full-syneste-002.webp": [
+  833,
+  422,
+  1
+ ],
+ "assets/full-syneste-003.webp": [
+  812,
+  602,
+  1
+ ],
+ "assets/full-syneste-004.webp": [
+  808,
+  680,
+  1
+ ],
+ "assets/full-syneste-005.webp": [
+  1687,
+  978,
+  1
+ ],
+ "assets/full-syneste-006.webp": [
+  912,
+  797,
+  1
+ ],
+ "assets/hero-character-crop.webp": [
+  1697,
+  2400,
+  1
+ ],
+ "assets/hero-character-final.webp": [
+  2400,
+  1497,
+  1
+ ],
+ "assets/hero-character-new.webp": [
+  1697,
+  2400,
+  1
+ ],
+ "assets/hero.webp": [
+  1800,
+  1444,
+  1
+ ],
+ "assets/jam-link.webp": [
+  592,
+  1000,
+  1
+ ],
+ "assets/jam-orbiting.webp": [
+  623,
+  1000,
+  1
+ ],
+ "assets/jam-sleep.webp": [
+  657,
+  1000,
+  1
+ ],
+ "assets/link-gameplay-1.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/link-gameplay-2.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/link-gameplay-3.webp": [
+  2000,
+  1125,
+  1
+ ],
+ "assets/model-bangboo-uv.webp": [
+  1800,
+  1800,
+  1
+ ],
+ "assets/model-bangboo.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/model-extra-01.webp": [
+  1080,
+  608,
+  120
+ ],
+ "assets/model-extra-02.webp": [
+  1080,
+  608,
+  120
+ ],
+ "assets/model-extra-03.webp": [
+  1080,
+  608,
+  24
+ ],
+ "assets/model-extra-04.webp": [
+  2000,
+  949,
+  1
+ ],
+ "assets/model-extra-05.webp": [
+  2000,
+  647,
+  1
+ ],
+ "assets/model-extra-07.webp": [
+  1966,
+  2000,
+  1
+ ],
+ "assets/model-extra-08.webp": [
+  1920,
+  1080,
+  1
+ ],
+ "assets/model-extra-09.webp": [
+  1400,
+  1080,
+  1
+ ],
+ "assets/model-extra-10.webp": [
+  1920,
+  1080,
+  1
+ ],
+ "assets/model-extra-11.webp": [
+  1920,
+  1080,
+  1
+ ],
+ "assets/model-extra-12.webp": [
+  400,
+  225,
+  312
+ ],
+ "assets/model-extra-13.webp": [
+  1400,
+  1080,
+  1
+ ],
+ "assets/model-map.webp": [
+  1400,
+  1080,
+  1
+ ],
+ "assets/model-protocol.webp": [
+  1800,
+  582,
+  1
+ ],
+ "assets/model-stone.webp": [
+  1400,
+  1080,
+  1
+ ],
+ "assets/model-tower.webp": [
+  1769,
+  1800,
+  1
+ ],
+ "assets/motion-attack.webp": [
+  900,
+  507,
+  120
+ ],
+ "assets/motion-throw.webp": [
+  900,
+  507,
+  120
+ ],
+ "assets/motion-zombie.webp": [
+  900,
+  507,
+  24
+ ],
+ "assets/official-alta-banner.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/official-awake-banner.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/official-dig-banner.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/official-dig-gameplay-1.webp": [
+  794,
+  444,
+  1
+ ],
+ "assets/official-dig-gameplay-2.webp": [
+  794,
+  437,
+  1
+ ],
+ "assets/official-dig-gameplay-3.webp": [
+  794,
+  445,
+  1
+ ],
+ "assets/official-dive-banner.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/official-endmon-banner.webp": [
+  1900,
+  1069,
+  1
+ ],
+ "assets/official-endmon-gameplay-1.webp": [
+  794,
+  423,
+  1
+ ],
+ "assets/official-endmon-gameplay-2.webp": [
+  794,
+  421,
+  1
+ ],
+ "assets/official-endmon-gameplay-3.webp": [
+  794,
+  426,
+  1
+ ],
+ "assets/official-pizza-banner.webp": [
+  960,
+  400,
+  1
+ ],
+ "assets/official-syneste-banner.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/orbiting-gameplay-1.webp": [
+  718,
+  662,
+  1
+ ],
+ "assets/orbiting-gameplay-2.webp": [
+  630,
+  500,
+  1
+ ],
+ "assets/orbiting-gameplay-3.webp": [
+  1116,
+  746,
+  1
+ ],
+ "assets/orbiting-user-cover.webp": [
+  794,
+  630,
+  1
+ ],
+ "assets/pizza-1.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/pizza-2.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/pizza-3.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/pizza-cover.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/runner.webp": [
+  559,
+  798,
+  1
+ ],
+ "assets/sleep-gameplay-1.webp": [
+  670,
+  414,
+  1
+ ],
+ "assets/star-1.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/star-2.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/star-3.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/star-animation-1.webp": [
+  1080,
+  608,
+  46
+ ],
+ "assets/star-animation-2.webp": [
+  1080,
+  608,
+  42
+ ],
+ "assets/star-animation-3.webp": [
+  1080,
+  608,
+  52
+ ],
+ "assets/star-character.webp": [
+  900,
+  507,
+  46
+ ],
+ "assets/star-cover.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/star-enemy.webp": [
+  900,
+  507,
+  42
+ ],
+ "assets/syneste-1.webp": [
+  677,
+  748,
+  1
+ ],
+ "assets/syneste-2.webp": [
+  833,
+  422,
+  1
+ ],
+ "assets/syneste-3.webp": [
+  812,
+  602,
+  1
+ ],
+ "assets/syneste-cover.webp": [
+  912,
+  797,
+  1
+ ],
+ "assets/syneste-user-cover.webp": [
+  912,
+  797,
+  1
+ ],
+ "assets/topography.webp": [
+  1800,
+  1200,
+  1
+ ],
+ "assets/vfx-1.webp": [
+  1800,
+  1242,
+  1
+ ],
+ "assets/vfx-2.webp": [
+  1800,
+  1199,
+  1
+ ],
+ "assets/vfx-3.webp": [
+  1551,
+  975,
+  1
+ ],
+ "assets/vfx-loop.webp": [
+  900,
+  675,
+  75
+ ],
+ "assets/wip-buoy.webp": [
+  1800,
+  1013,
+  1
+ ],
+ "assets/wip-spring.webp": [
+  1800,
+  1273,
+  1
+ ],
+ "assets/wip-underwater.webp": [
+  1400,
+  1080,
+  1
+ ],
+ "assets/wip-vfx.webp": [
+  1551,
+  975,
+  1
+ ],
+ "assets/study/wl.svg": [
+  58,
+  38,
+  1
+ ],
+ "assets/study/classic/link-cards.webp": [
+  419,
+  282,
+  1
+ ],
+ "assets/study/classic/orbit-level.webp": [
+  554,
+  232,
+  1
+ ],
+ "assets/study/classic/pizza-bug-03.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-ending.webp": [
+  1720,
+  1494,
+  1
+ ],
+ "assets/study/classic/pizza-fire-01.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-flower-02.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-menu.webp": [
+  1720,
+  968,
+  1
+ ],
+ "assets/study/classic/pizza-opening.webp": [
+  1343,
+  1900,
+  1
+ ],
+ "assets/study/classic/pizza-plant-03.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-recipe.webp": [
+  1720,
+  1086,
+  1
+ ],
+ "assets/study/classic/pizza-roster.webp": [
+  902,
+  935,
+  1
+ ],
+ "assets/study/classic/pizza-ui.webp": [
+  1343,
+  1900,
+  1
+ ],
+ "assets/study/classic/pizza-water-01.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-water-02.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/pizza-water-03.webp": [
+  423,
+  650,
+  1
+ ],
+ "assets/study/classic/sleep-cast.webp": [
+  363,
+  230,
+  1
+ ],
+ "assets/study/classic/sleep-icons.webp": [
+  414,
+  235,
+  1
+ ],
+ "assets/study/classic/sleep-play.webp": [
+  242,
+  377,
+  1
+ ],
+ "assets/study/classic/star-animator.webp": [
+  666,
+  322,
+  1
+ ],
+ "assets/study/classic/star-art.webp": [
+  797,
+  560,
+  1
+ ],
+ "assets/study/classic/star-cover.webp": [
+  1283,
+  1069,
+  1
+ ],
+ "assets/study/classic/star-deer.webp": [
+  383,
+  287,
+  1
+ ],
+ "assets/study/classic/star-enemy.webp": [
+  406,
+  513,
+  1
+ ],
+ "assets/study/classic/star-map.webp": [
+  612,
+  437,
+  1
+ ],
+ "assets/study/classic/star-platform.webp": [
+  837,
+  503,
+  1
+ ],
+ "assets/study/classic/star-rig.webp": [
+  994,
+  292,
+  1
+ ],
+ "assets/study/classic/syneste-projection.webp": [
+  478,
+  310,
+  1
+ ],
+ "assets/study/classic/syneste-tracking.webp": [
+  481,
+  245,
+  1
+ ],
+ "assets/study/home/lab.png": [
+  1590,
+  1065,
+  1
+ ],
+ "assets/study/home/model-extra-01.webp": [
+  720,
+  405,
+  1
+ ],
+ "assets/study/home/model-extra-02.webp": [
+  720,
+  405,
+  1
+ ],
+ "assets/study/home/model-extra-03.webp": [
+  720,
+  405,
+  1
+ ],
+ "assets/study/home/model-extra-12.webp": [
+  400,
+  225,
+  1
+ ],
+ "assets/study/home/rope.webp": [
+  1200,
+  1000,
+  1
+ ],
+ "assets/study/home/tide.webp": [
+  1440,
+  810,
+  1
+ ],
+ "assets/study/home/vfx-loop.webp": [
+  720,
+  540,
+  1
+ ],
+ "assets/study/jensyn/coat-layers.webp": [
+  1500,
+  650,
+  1
+ ],
+ "assets/study/jensyn/everyday-coat-cut.webp": [
+  1500,
+  850,
+  1
+ ],
+ "assets/study/jensyn/everyday-fittings-revised.webp": [
+  1680,
+  1040,
+  1
+ ],
+ "assets/study/jensyn/everyday-hood-shoulder.webp": [
+  1500,
+  850,
+  1
+ ],
+ "assets/study/jensyn/fit-01.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/fit-02.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/fit-03.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/fit-04.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/fit-05.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/fit-06.webp": [
+  528,
+  392,
+  1
+ ],
+ "assets/study/jensyn/greeting.webp": [
+  1483,
+  1660,
+  1
+ ],
+ "assets/study/jensyn/hair-flow-after.webp": [
+  840,
+  860,
+  1
+ ],
+ "assets/study/jensyn/hood-v37.webp": [
+  1356,
+  1262,
+  1
+ ],
+ "assets/study/jensyn/hood-v38.webp": [
+  1356,
+  1262,
+  1
+ ],
+ "assets/study/jensyn/orbit.webp": [
+  1483,
+  1660,
+  1
+ ],
+ "assets/study/jensyn/ponytail.webp": [
+  700,
+  700,
+  1
+ ],
+ "assets/study/jensyn/rest.webp": [
+  1373,
+  1720,
+  1
+ ],
+ "assets/study/jensyn/sept-hair-front.webp": [
+  1000,
+  1300,
+  1
+ ],
+ "assets/study/jensyn/shape-base-wire.webp": [
+  880,
+  1160,
+  1
+ ],
+ "assets/study/jensyn/turnaround-base.webp": [
+  1448,
+  1086,
+  1
+ ],
+ "assets/study/jensyn/turnaround-final.webp": [
+  1600,
+  1131,
+  1
+ ],
+ "assets/study/jensyn/uniform-final-back.webp": [
+  1840,
+  1600,
+  1
+ ],
+ "assets/study/jensyn/uniform-final-front.webp": [
+  2000,
+  1739,
+  1
+ ],
+ "assets/study/jensyn/uniform-final-layers.webp": [
+  1536,
+  1104,
+  1
+ ],
+ "assets/study/jensyn/v08-kick.webp": [
+  850,
+  900,
+  1
+ ],
+ "assets/study/jensyn/v08-rest.webp": [
+  850,
+  900,
+  1
+ ],
+ "assets/study/jensyn/v09-kick.webp": [
+  850,
+  900,
+  1
+ ],
+ "assets/study/jensyn/v09-rest.webp": [
+  850,
+  900,
+  1
+ ],
+ "assets/study/lab/arbor-budget.svg": [
+  1280,
+  560,
+  1
+ ],
+ "assets/study/lab/arbor-f150.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/lab/arbor-f360.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/lab/arbor-hero.webp": [
+  1046,
+  529,
+  1
+ ],
+ "assets/study/lab/arbor-street.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/lab/arbor-time.webp": [
+  1540,
+  988,
+  1
+ ],
+ "assets/study/lab/arbor-undo.webp": [
+  1540,
+  988,
+  1
+ ],
+ "assets/study/lab/arbor-wide.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/lab/game-budget.webp": [
+  504,
+  720,
+  1
+ ],
+ "assets/study/lab/game-matched.svg": [
+  1280,
+  560,
+  1
+ ],
+ "assets/study/lab/game-matched.webp": [
+  504,
+  720,
+  1
+ ],
+ "assets/study/lab/game-trajectory.svg": [
+  1280,
+  560,
+  1
+ ],
+ "assets/study/lab/game-unified.webp": [
+  504,
+  720,
+  1
+ ],
+ "assets/study/lab/neko-213-arm.webp": [
+  850,
+  600,
+  1
+ ],
+ "assets/study/lab/neko-213-cuff.webp": [
+  850,
+  600,
+  1
+ ],
+ "assets/study/lab/neko-213-side.webp": [
+  850,
+  600,
+  1
+ ],
+ "assets/study/lab/neko-213-sleeve.webp": [
+  850,
+  600,
+  1
+ ],
+ "assets/study/lab/neko-bell.webp": [
+  1130,
+  1130,
+  1
+ ],
+ "assets/study/lab/neko-concept.webp": [
+  1740,
+  865,
+  1
+ ],
+ "assets/study/lab/neko-dance.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/neko-details.webp": [
+  1740,
+  887,
+  1
+ ],
+ "assets/study/lab/neko-flower.webp": [
+  1130,
+  1130,
+  1
+ ],
+ "assets/study/lab/neko-hair.webp": [
+  1130,
+  1130,
+  1
+ ],
+ "assets/study/lab/neko-mouth.webp": [
+  960,
+  203,
+  1
+ ],
+ "assets/study/lab/neko-rig.webp": [
+  1220,
+  336,
+  1
+ ],
+ "assets/study/lab/neko-shoulders.webp": [
+  990,
+  390,
+  1
+ ],
+ "assets/study/lab/neko-stage.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/lab/neko-views.webp": [
+  1740,
+  682,
+  1
+ ],
+ "assets/study/lab/voxel-charge.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-collapse.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-converted.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-debris.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-hero.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-intact.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-source.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-split.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/lab/voxel-throw.webp": [
+  1740,
+  979,
+  1
+ ],
+ "assets/study/recent/bear-logo.webp": [
+  1680,
+  1188,
+  1
+ ],
+ "assets/study/recent/bear-spring.webp": [
+  1680,
+  1188,
+  1
+ ],
+ "assets/study/recent/bear-v1.webp": [
+  1680,
+  1188,
+  1
+ ],
+ "assets/study/recent/bear-v2.webp": [
+  1680,
+  1188,
+  1
+ ],
+ "assets/study/recent/bear-v3.webp": [
+  1680,
+  1188,
+  1
+ ],
+ "assets/study/recent/fr-dough.webp": [
+  1500,
+  700,
+  1
+ ],
+ "assets/study/recent/fr-first.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/fr-hint.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/fr-hit.webp": [
+  1440,
+  810,
+  1
+ ],
+ "assets/study/recent/fr-knead.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/fr-loaded.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/fr-overview.webp": [
+  1200,
+  800,
+  1
+ ],
+ "assets/study/recent/fr-parts.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/fr-shards.webp": [
+  1440,
+  810,
+  1
+ ],
+ "assets/study/recent/fr-toy.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/rope-compact.webp": [
+  1100,
+  1100,
+  1
+ ],
+ "assets/study/recent/rope-first.webp": [
+  1500,
+  900,
+  1
+ ],
+ "assets/study/recent/rope-knot.webp": [
+  1100,
+  1100,
+  1
+ ],
+ "assets/study/recent/rope-silk.webp": [
+  1100,
+  1100,
+  1
+ ],
+ "assets/study/recent/rope-tension.webp": [
+  1100,
+  1100,
+  1
+ ],
+ "assets/study/recent/rope-v2.webp": [
+  1100,
+  1100,
+  1
+ ],
+ "assets/study/recent/sea-board-a.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/sea-board-b.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/sea-flash.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/tide-aim.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/tide-danger.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/recent/tide-expand.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/tide-forecast.webp": [
+  1440,
+  900,
+  1
+ ],
+ "assets/study/recent/tide-last.webp": [
+  1440,
+  900,
+  1
+ ],
+ "assets/study/recent/tide-map.webp": [
+  1366,
+  768,
+  1
+ ],
+ "assets/study/recent/tide-night.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/tide-old.webp": [
+  1366,
+  768,
+  1
+ ],
+ "assets/study/recent/tide-start.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/tide-storm.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/tide-terraces.webp": [
+  1680,
+  945,
+  1
+ ],
+ "assets/study/recent/vegas-overall.webp": [
+  1600,
+  1200,
+  1
+ ],
+ "assets/study/recent/vegas-side.webp": [
+  1600,
+  1200,
+  1
+ ],
+ "assets/study/scenes/bed-layer-clay.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/bed-layer-final.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/bed-layer-material.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/bed-layer-wire.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/bed-main-v27.webp": [
+  1536,
+  1024
+ ],
+ "assets/study/scenes/bed-main.webp": [
+  1536,
+  1024
+ ],
+ "assets/study/scenes/dining-main.webp": [
+  1720,
+  1147
+ ],
+ "assets/study/scenes/lab-main.webp": [
+  1720,
+  1144
+ ],
+ "assets/study/lab/game-demo.webp": [
+  1500,
+  990,
+  1
+ ],
+ "assets/study/lab/game-transfer.svg": [
+  1280,
+  600,
+  1
+ ],
+ "assets/study/show/face-play.webp": [
+  864,
+  552
+ ],
+ "assets/study/show/face.webp": [
+  1080,
+  690
+ ],
+ "assets/study/show/milk-play.webp": [
+  864,
+  486
+ ],
+ "assets/study/show/milk.webp": [
+  864,
+  486
+ ],
+ "assets/study/show/neko-play.webp": [
+  704,
+  396
+ ],
+ "assets/study/show/neko.webp": [
+  704,
+  396
+ ],
+ "assets/study/show/rope-set.webp": [
+  1500,
+  900
+ ],
+ "assets/study/show/sea-play.webp": [
+  784,
+  442
+ ],
+ "assets/study/show/sea.webp": [
+  1440,
+  810
+ ],
+ "assets/study/show/slam-play.webp": [
+  832,
+  468
+ ],
+ "assets/study/show/slam.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show/voxel-play.webp": [
+  880,
+  496
+ ],
+ "assets/study/show/voxel.webp": [
+  1920,
+  1080
+ ],
+ "assets/study/show-classic/dive-portal-play.webp": [
+  1088,
+  612
+ ],
+ "assets/study/show-classic/dive-portal.webp": [
+  1088,
+  612
+ ],
+ "assets/study/show-classic/star-enemy-play.webp": [
+  980,
+  552
+ ],
+ "assets/study/show-classic/star-enemy.webp": [
+  980,
+  552
+ ],
+ "assets/study/show-classic/star-idle-play.webp": [
+  440,
+  696
+ ],
+ "assets/study/show-classic/star-idle.webp": [
+  440,
+  696
+ ],
+ "assets/study/show-classic/star-moves-play.webp": [
+  980,
+  552
+ ],
+ "assets/study/show-classic/star-moves.webp": [
+  980,
+  552
+ ],
+ "assets/study/show-classic/star-walk-play.webp": [
+  440,
+  681
+ ],
+ "assets/study/show-classic/star-walk.webp": [
+  440,
+  681
+ ],
+ "assets/study/show-lab/beacon-result.webp": [
+  1280,
+  840
+ ],
+ "assets/study/show-lab/beacon.gif": [
+  1280,
+  840
+ ],
+ "assets/study/show-lab/beacon.webp": [
+  1280,
+  840
+ ],
+ "assets/study/show-lab/brotato-human.gif": [
+  640,
+  360
+ ],
+ "assets/study/show-lab/brotato-human.webp": [
+  640,
+  360
+ ],
+ "assets/study/show-lab/coach.webp": [
+  1380,
+  918
+ ],
+ "assets/study/show-lab/console.webp": [
+  1380,
+  918
+ ],
+ "assets/study/show-lab/review.gif": [
+  1380,
+  918
+ ],
+ "assets/study/show-lab/review.webp": [
+  1380,
+  918
+ ],
+ "assets/study/show-lab/six-games.gif": [
+  1280,
+  768
+ ],
+ "assets/study/show-lab/six-games.webp": [
+  1280,
+  768
+ ],
+ "assets/study/show-lab/snkrx-20b.gif": [
+  640,
+  360
+ ],
+ "assets/study/show-lab/snkrx-20b.webp": [
+  640,
+  360
+ ],
+ "assets/study/show-lab/teach.webp": [
+  1380,
+  918
+ ],
+ "assets/study/show-tide/chapters.webp": [
+  1360,
+  768
+ ],
+ "assets/study/show-tide/crab.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show-tide/final-wave-motion.webp": [
+  1024,
+  576
+ ],
+ "assets/study/show-tide/final-wave.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show-tide/first-wave-motion.webp": [
+  960,
+  540
+ ],
+ "assets/study/show-tide/first-wave.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show-tide/growth.webp": [
+  1366,
+  768
+ ],
+ "assets/study/show-tide/islands.webp": [
+  853,
+  480
+ ],
+ "assets/study/show-tide/mortar-motion.webp": [
+  736,
+  436
+ ],
+ "assets/study/show-tide/mortar.webp": [
+  864,
+  512
+ ],
+ "assets/study/show-tide/night-raid-motion.webp": [
+  1024,
+  576
+ ],
+ "assets/study/show-tide/night-raid.webp": [
+  1024,
+  576
+ ],
+ "assets/study/show-tide/pump-motion.webp": [
+  736,
+  436
+ ],
+ "assets/study/show-tide/pump.webp": [
+  864,
+  512
+ ],
+ "assets/study/show-tide/relic.webp": [
+  1366,
+  768
+ ],
+ "assets/study/show-tide/research.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show-tide/seasons-motion.webp": [
+  756,
+  448
+ ],
+ "assets/study/show-tide/seasons.webp": [
+  864,
+  512
+ ],
+ "assets/study/show-tide/terrain-motion.webp": [
+  800,
+  488
+ ],
+ "assets/study/show-tide/terrain.webp": [
+  1024,
+  624
+ ],
+ "assets/study/show-tide/two-towers.webp": [
+  1280,
+  720
+ ],
+ "assets/study/show-tide/walls.webp": [
+  1320,
+  960
+ ],
+ "assets/study/show-tide/weaver.webp": [
+  1280,
+  720
+ ],
+ "assets/study/scenes/bed-compare.webp": [
+  2052,
+  724
+ ],
+ "assets/study/scenes/bed-layout.webp": [
+  1536,
+  1024
+ ],
+ "assets/study/scenes/dining-layer-clay.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/dining-layer-final.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/dining-layer-material.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/dining-layer-wire.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/dining-layout.webp": [
+  1720,
+  1261
+ ],
+ "assets/study/scenes/dining-seat.webp": [
+  1460,
+  1095
+ ],
+ "assets/study/scenes/dining-stone.webp": [
+  1400,
+  1000
+ ],
+ "assets/study/scenes/lab-deskcam.webp": [
+  1460,
+  971
+ ],
+ "assets/study/scenes/lab-door-closed.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/lab-door-open.webp": [
+  1200,
+  800
+ ],
+ "assets/study/scenes/lab-layer-clay.webp": [
+  1200,
+  798
+ ],
+ "assets/study/scenes/lab-layer-final.webp": [
+  1200,
+  798
+ ],
+ "assets/study/scenes/lab-layer-material.webp": [
+  1200,
+  798
+ ],
+ "assets/study/scenes/lab-layer-wire.webp": [
+  1200,
+  798
+ ],
+ "assets/study/scenes/lab-layout.webp": [
+  1720,
+  1248
+ ],
+ "assets/study/scenes/lab-props.webp": [
+  1460,
+  749
+ ],
+ "assets/study/show-lab/snkrx-human.gif": [
+  640,
+  360
+ ],
+ "assets/study/show-lab/snkrx-human.webp": [
+  640,
+  360
+ ],
+ "assets/study/jensyn/uniform-portrait.webp": [
+  1820,
+  1583,
+  1
+ ],
+ "assets/study/jensyn/hair-ponytail.webp": [
+  1440,
+  1440,
+  1
+ ],
+ "assets/study/jensyn/uniform-fabric.webp": [
+  1840,
+  1600,
+  1
+ ],
+ "assets/study/arbor/cover.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/arbor/ui-drop-play.webp": [
+  1120,
+  630,
+  47
+ ],
+ "assets/study/arbor/ui-drop.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/ui-lines-play.webp": [
+  1120,
+  630,
+  66
+ ],
+ "assets/study/arbor/ui-lines.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/ui-material-play.webp": [
+  1120,
+  630,
+  45
+ ],
+ "assets/study/arbor/ui-material.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/ui-snap-play.webp": [
+  1120,
+  630,
+  53
+ ],
+ "assets/study/arbor/ui-snap.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/crown.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/flight.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/method-1.webp": [
+  660,
+  528,
+  1
+ ],
+ "assets/study/arbor/method-2.webp": [
+  660,
+  528,
+  1
+ ],
+ "assets/study/arbor/method-3.webp": [
+  665,
+  532,
+  1
+ ],
+ "assets/study/arbor/method-4.webp": [
+  685,
+  548,
+  1
+ ],
+ "assets/study/arbor/oak.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/panel.webp": [
+  297,
+  396,
+  1
+ ],
+ "assets/study/arbor/selection.webp": [
+  810,
+  540,
+  1
+ ],
+ "assets/study/arbor/trajectory.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/sole.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/treads.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/sway.webp": [
+  1152,
+  768,
+  1
+ ],
+ "assets/study/arbor/barrel.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/canopy.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/foot-play.webp": [
+  1024,
+  576,
+  52
+ ],
+ "assets/study/arbor/foot.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/leaf.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/snap.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/steps.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/arbor/vine.webp": [
+  1600,
+  900,
+  1
+ ],
+ "assets/study/classic/syneste-pair.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/voxel/impact.webp": [
+  832,
+  520,
+  1
+ ],
+ "assets/study/voxel/impact-play.webp": [
+  832,
+  520,
+  17
+ ],
+ "assets/study/voxel/section.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/section-play.webp": [
+  1120,
+  630,
+  40
+ ],
+ "assets/study/voxel/profiles.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/profiles-play.webp": [
+  1120,
+  630,
+  8
+ ],
+ "assets/study/voxel/panels.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/pickup.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/pickup-play.webp": [
+  1120,
+  630,
+  45
+ ],
+ "assets/study/voxel/threshold.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/threshold-play.webp": [
+  1120,
+  630,
+  15
+ ],
+ "assets/study/voxel/load.webp": [
+  1120,
+  630,
+  1
+ ],
+ "assets/study/voxel/load-play.webp": [
+  1120,
+  630,
+  60
+ ],
+ "assets/study/voxel/house.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/voxel/house-play.webp": [
+  960,
+  540,
+  160
+ ],
+ "assets/study/voxel/fall.webp": [
+  832,
+  468,
+  1
+ ],
+ "assets/study/voxel/fall-play.webp": [
+  832,
+  468,
+  73
+ ],
+ "assets/study/voxel/gear.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/voxel/gear-play.webp": [
+  960,
+  540,
+  126
+ ],
+ "assets/study/voxel/gear-preview.webp": [
+  608,
+  342,
+  1
+ ],
+ "assets/study/voxel/gear-preview-play.webp": [
+  608,
+  342,
+  68
+ ],
+ "assets/study/jensyn/rig-body.webp": [
+  900,
+  1270,
+  1
+ ],
+ "assets/study/jensyn/rig-shoulder.webp": [
+  1112,
+  550,
+  1
+ ],
+ "assets/study/jensyn/rig-drape.webp": [
+  798,
+  1120,
+  1
+ ],
+ "assets/study/arbor/ui-render.webp": [
+  832,
+  468,
+  1
+ ],
+ "assets/study/arbor/ui-render-play.webp": [
+  832,
+  468,
+  88
+ ],
+ "assets/study/syneste-motion/finger-rig.webp": [
+  332,
+  196,
+  1
+ ],
+ "assets/study/syneste-motion/prop-track.webp": [
+  333,
+  180,
+  1
+ ],
+ "assets/study/syneste-motion/capture.webp": [
+  834,
+  316,
+  1
+ ],
+ "assets/study/syneste-motion/capture-loop.webp": [
+  834,
+  316,
+  76
+ ],
+ "assets/study/syneste-motion/ue-turn.webp": [
+  834,
+  316,
+  1
+ ],
+ "assets/study/syneste-motion/ue-turn-loop.webp": [
+  834,
+  316,
+  113
+ ],
+ "assets/study/jensyn/rear.webp": [
+  984,
+  1692,
+  1
+ ],
+ "assets/study/tide-detail/day-rain.webp": [
+  633,
+  398,
+  1
+ ],
+ "assets/study/tide-detail/coast.webp": [
+  416,
+  264,
+  1
+ ],
+ "assets/study/tide-detail/coast-loop.webp": [
+  416,
+  264,
+  22
+ ],
+ "assets/study/tide-detail/terrace.webp": [
+  508,
+  322,
+  1
+ ],
+ "assets/study/tide-detail/terrace-loop.webp": [
+  508,
+  322,
+  39
+ ],
+ "assets/study/tide-detail/surge.webp": [
+  376,
+  238,
+  1
+ ],
+ "assets/study/tide-detail/surge-loop.webp": [
+  376,
+  238,
+  28
+ ],
+ "assets/study/dive-motion/portal.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/dive-motion/portal-play.webp": [
+  896,
+  504,
+  49
+ ],
+ "assets/study/dive-motion/wash.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/dive-motion/wash-play.webp": [
+  928,
+  522,
+  67
+ ],
+ "assets/study/dive-motion/shot.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/dive-motion/shot-play.webp": [
+  960,
+  540,
+  54
+ ],
+ "assets/study/dive-motion/capture.webp": [
+  1280,
+  720,
+  1
+ ],
+ "assets/study/dive-motion/capture-play.webp": [
+  832,
+  468,
+  108
+ ]
+}

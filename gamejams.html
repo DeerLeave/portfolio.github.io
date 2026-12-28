@@ -3,14 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Wenpeng Liao — Game Design & Game Art Portfolio">
-  <meta name="theme-color" content="#f4f6f8">
-  <title>WENPENG LIAO — Portfolio</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./app.js"></script>
+  <meta name="color-scheme" content="light dark">
+
+  <title>Game Jam 作品 · 廖文鹏</title>
+  <meta name="description" content="角色与场景、游戏开发、动画和特效，以及美术工具和游戏 AI 实验。" data-en-description="Games, characters, environments and tools, alongside motion capture research and AI experiments.">
+  <link rel="icon" href="./assets/study/wl.svg">
+  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <link rel="stylesheet" href="./assets/study/collection.css">
+  <script src="./assets/study/portfolio.js"></script>
+  <script defer src="./assets/study/arbor-cards.js"></script>
 </head>
-<body data-page="gamejams">
-  <div id="app"></div>
-  <noscript>This portfolio requires JavaScript. / 此作品集需要启用 JavaScript。</noscript>
+<body class="catalogue" id="top" data-nav="1" data-title="Game Jam projects · Wenpeng Liao" data-default="jam">
+  <header id="masthead"></header>
+  <main id="main"><section class="wrap directory">
+ <div class="intro-row"><div><div class="eyebrow"><span class="locator"></span>PORTFOLIO / WORKS</div><h1  data-en="Projects">作品索引</h1></div><p  data-en="Games, characters, environments and tools, alongside motion capture research and AI experiments.">角色与场景、游戏开发、动画和特效，以及美术工具和游戏 AI 实验。</p></div>
+ <div class="selectors" role="group" aria-label="筛选" data-label="Filter"><button data-filter="all" aria-pressed="false" data-en="All">全部</button><button data-filter="artwork" aria-pressed="false" data-en="Game art">游戏美术</button><button data-filter="game" aria-pressed="false" data-en="Games">游戏开发</button><button data-filter="tech" aria-pressed="false" data-en="Technical Art">技术美术</button><button data-filter="research" aria-pressed="false" data-en="R&amp;D">研发实验</button><button data-filter="art" aria-pressed="false" data-en="Art collections">美术图集</button><button data-filter="jam" aria-pressed="false" data-en="Game Jam">Game Jam</button><button data-filter="archive" aria-pressed="false" data-en="Archive">旧作归档</button></div>
+ <div class="work-grid"><a href="./farstar.html" class="work-card card" data-tags="works artwork tech">
+ <span class="card-image"><img width="1536" height="1024" loading="lazy" decoding="async" src="./assets/study/scenes/bed-main.webp" alt="远星号 · 船员 Jensyn 与卧室舷窗合成图" data-alt="Farstar · Jensyn in the cabin, composited with the orbital view"><span class="far-figure"><img src="./assets/study/jensyn/rest.webp" width="1373" height="1720" alt="" loading="lazy"></span><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Farstar">远星号</strong><span  data-en="Character design, base modeling and clothing">角色设计 · 基础建模 · 服装制作</span><i data-icon="diagonal"></i></span></a>
+<div class="ar-preview" data-tags="works artwork tech jam" data-preview="./assets/study/dive-motion/portal-play.webp" data-motion-zh="传送门展开与发光" data-motion-en="The portal opens and lights up" style="position:relative;min-width:0"><a href="./dive-in.html" class="work-card card">
+ <span class="card-image"><img width="1900" height="1069" loading="lazy" decoding="async" src="./assets/full-dive-009.webp" alt="突入行动 · 无人机射击与空中的传送门" data-alt="Dive In · The drone firing below an airborne portal"><b>2026.02</b></span>
+ <span class="card-info"><strong  data-en="Dive In">突入行动</strong><span  data-en="3D Art / VFX">3D 美术 / 视觉特效</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="works game" data-preview="./assets/study/show-tide/night-raid-motion.webp" style="position:relative;min-width:0"><a href="./tidebud-island.html" class="work-card card">
+ <span class="card-image"><img width="1024" height="576" loading="lazy" decoding="async" src="./assets/study/show-tide/night-raid.webp" alt="《潮芽岛》第 78 波 · 雨夜多塔齐射，使用后期测试存档" data-alt="Tidebud Island, wave 78 · Towers firing in a rainstorm, recorded from a late-game test save"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Tidebud Island">潮芽岛</strong><span  data-en="Gameplay and visual direction, playtesting">玩法与视觉设计、试玩测试</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="works tech" data-preview="./assets/study/syneste-motion/ue-turn-loop.webp" data-motion-zh="另一段转身和抬手测试，右侧是同帧放大的 UE5 角色。" data-motion-en="A separate take with a turn and a raised hand. The right side shows the UE5 character in the same frame." style="position:relative;min-width:0"><a href="./syneste.html" class="work-card card">
+ <span class="card-image"><img width="960" height="540" loading="lazy" decoding="async" src="./assets/study/classic/syneste-pair.webp" alt="Syneste 共感 · Vicon 骨架追踪与 UE5 双角色重定向" data-alt="Syneste · Vicon skeleton tracking and two characters retargeted in UE5"><b>2026.01–04</b></span>
+ <span class="card-info"><strong  data-en="Syneste">Syneste 共感</strong><span  data-en="Part-time researcher">兼职研究员</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<a href="./procedural-rope.html" class="work-card card" data-tags="works tech">
+ <span class="card-image"><img width="1200" height="1000" loading="lazy" decoding="async" src="./assets/study/home/rope.webp" alt="程序化绑绳 · 红色丝光绳的平结与纤维高光" data-alt="Procedural Rope · Fiber highlights on a red reef knot"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Procedural Rope">程序化绑绳</strong><span  data-en="Rope tool design &amp; material testing">绑绳工具设计与材质测试</span><i data-icon="diagonal"></i></span></a>
+<div class="ar-preview" data-tags="works game tech" data-preview="./assets/study/show-classic/star-moves-play.webp" data-motion-zh="主角的移动、三段攻击和受击动作" data-motion-en="Player movement, three attacks and hit reactions" style="position:relative;min-width:0"><a href="./star-and-dream.html" class="work-card card">
+ <span class="card-image"><img width="1283" height="1069" loading="lazy" decoding="async" src="./assets/study/classic/star-cover.webp" alt="Star and Dream · 蓝色夜空下的游戏标题" data-alt="Star and Dream · Game title against a starry blue sky"><b>2024.11</b></span>
+ <span class="card-info"><strong  data-en="Star and Dream">Star and Dream</strong><span  data-en="Character art, Spine animation and Unity interaction">角色原画 · Spine 动画 · Unity 交互</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<a href="./pizza-saucer.html" class="work-card card" data-tags="works artwork">
+ <span class="card-image"><img width="1720" height="968" loading="lazy" decoding="async" src="./assets/study/classic/pizza-menu.webp" alt="Pizza Saucer · 主菜单上的火箭、外星顾客与披萨" data-alt="Pizza Saucer · Rocket, alien customers and pizza on the title screen"><b>2025.09–12</b></span>
+ <span class="card-info"><strong  data-en="Pizza Saucer">Pizza Saucer</strong><span  data-en="Character design / 2D art / Game design">角色设计 / 2D 美术 / 游戏设计</span><i data-icon="diagonal"></i></span></a>
+<div class="ar-preview" data-tags="works game" data-preview="./assets/study/show/slam-play.webp" style="position:relative;min-width:0"><a href="./fridge.html" class="work-card card">
+ <span class="card-image"><img width="1280" height="720" loading="lazy" decoding="async" src="./assets/study/show/slam.webp" alt="第 12 单，装满物品后合上冰箱门" data-alt="Closing the packed fridge on order 12"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Close the Fridge!">把冰箱门关上！</strong><span  data-en="Prop behavior, interaction design &amp; playtesting">道具与交互设计、试玩测试</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="works artwork" data-preview="./assets/study/show/sea-play.webp" style="position:relative;min-width:0"><a href="./inverted-sea.html" class="work-card card">
+ <span class="card-image"><img width="1440" height="810" loading="lazy" decoding="async" src="./assets/study/show/sea.webp" alt="The Inverted Sea Industry · 闪电照亮海面和浮标阵列" data-alt="The Inverted Sea Industry · Lightning over a line of illuminated buoys"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="The Inverted Sea Industry">The Inverted Sea Industry</strong><span  data-en="Environment modeling &amp; ocean animation">场景建模与海面动画</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="research" data-preview="./assets/study/show-lab/six-games.gif" style="position:relative;min-width:0"><a href="./game-lab.html" class="work-card card">
+ <span class="card-image"><img width="1280" height="768" loading="lazy" decoding="async" src="./assets/study/show-lab/six-games.webp" alt="共享权重的六款离线游戏，独立评估首局同步回放" data-alt="First evaluation runs in six offline games sharing one set of weights"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Game Lab · Learning to Play Across Games">游习室 · 多游戏 AI 学习实验</strong><span  data-en="Teaching and replay design, playtesting">教学与回放功能设计 · 试玩评估</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="research" data-preview="./assets/study/show/neko-play.webp" style="position:relative;min-width:0"><a href="./neko.html" class="work-card card">
+ <span class="card-image"><img width="704" height="396" loading="lazy" decoding="async" src="./assets/study/show/neko.webp" alt="Neko 舞台动作 · mobiusP 制作的《CH4NGE》舞蹈" data-alt="Neko on stage with CH4NGE motion by mobiusP"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Neko">Neko · 猫猫模型</strong><span  data-en="AI-assisted character art and motion testing">AI 辅助角色制作与动作测试</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="research tech" data-preview="./assets/study/arbor/foot-play.webp" style="position:relative;min-width:0"><a href="./arbor-dynamics.html" class="work-card card">
+ <span class="card-image"><img width="1280" height="720" loading="lazy" decoding="async" src="./assets/study/arbor/cover.webp" alt="Arbor Dynamics · 鞋尖拨起石路上的金色落叶" data-alt="Arbor Dynamics · A boot lifting golden leaves from the stone path"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Arbor Dynamics">Arbor Dynamics</strong><span  data-en="Blender tool design and simulation review">Blender 工具交互设计与效果测试</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<div class="ar-preview" data-tags="research tech" data-preview="./assets/study/voxel/gear-preview-play.webp" style="position:relative;min-width:0"><a href="./voxel-destruction.html" class="work-card card">
+ <span class="card-image"><img width="608" height="342" loading="lazy" decoding="async" src="./assets/study/voxel/gear-preview.webp" alt="蓝橙齿轮转为体素，轮缘被切开" data-alt="A blue and orange gear converted to voxels and cut along the rim"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="UE5 Voxel Destruction">UE5 体素破坏</strong><span  data-en="Destruction interaction design and testing">破坏交互设计与效果测试</span><i data-icon="diagonal"></i></span></a><button type="button" hidden class="ar-play"><i data-icon="play"></i></button></div>
+<a href="./bear-studio.html" class="work-card card" data-tags="art">
+ <span class="card-image"><img width="1680" height="1188" loading="lazy" decoding="async" src="./assets/study/recent/bear-logo.webp" alt="熊熊技研 · 黄色背景上的熊熊技研角色与标志" data-alt="Bear Studio · Bear Studio mascot and logo on a yellow background"><b>2025–2026</b></span>
+ <span class="card-info"><strong  data-en="Bear Studio">熊熊技研</strong><span  data-en="Character design &amp; brand illustration">角色设定与品牌插画</span><i data-icon="diagonal"></i></span></a>
+<a href="./orbital-casino.html" class="work-card card" data-tags="art">
+ <span class="card-image"><img width="1600" height="1200" loading="lazy" decoding="async" src="./assets/study/recent/vegas-overall.webp" alt="赌场主题空间站 · 环形空间站的机械转盘和外环" data-alt="Orbital Casino · The station’s mechanical wheel and outer ring"><b>2026</b></span>
+ <span class="card-info"><strong  data-en="Orbital Casino">赌场主题空间站</strong><span  data-en="Sci-fi prop design">科幻道具造型设计</span><i data-icon="diagonal"></i></span></a>
+<a href="./endmon.html" class="work-card card" data-tags="art">
+ <span class="card-image"><img width="1900" height="1069" loading="lazy" decoding="async" src="./assets/official-endmon-banner.webp" alt="EndMon · 白色背景上的角色剪影与游戏标志" data-alt="EndMon · A character silhouette and the game logo on white"><b>2026.03</b></span>
+ <span class="card-info"><strong  data-en="EndMon">EndMon</strong><span  data-en="Chibi character art / Skill illustrations">Q 版角色立绘 / 技能插画</span><i data-icon="diagonal"></i></span></a>
+<a href="./dig-too-deep.html" class="work-card card" data-tags="art">
+ <span class="card-image"><img width="1900" height="1069" loading="lazy" decoding="async" src="./assets/official-dig-banner.webp" alt="Dig Too Deep · 地下矿道中的游戏标志" data-alt="Dig Too Deep · The game logo in an underground mine"><b>2026.04</b></span>
+ <span class="card-info"><strong  data-en="Dig Too Deep">Dig Too Deep</strong><span  data-en="Terrain, enemy and tower art">地形与资源 / 敌人与防御塔美术</span><i data-icon="diagonal"></i></span></a>
+<a href="./have-a-nice-sleep.html" class="work-card card" data-tags="art jam">
+ <span class="card-image"><img width="670" height="414" loading="lazy" decoding="async" src="./assets/sleep-gameplay-1.webp" alt="睡个好觉 · 枕头与游戏标题" data-alt="Have a Nice Sleep · Title screen with a pillow"><b>2025.01</b></span>
+ <span class="card-info"><strong  data-en="Have a Nice Sleep">睡个好觉</strong><span  data-en="Character art / Illustration / UI design">角色美术 / 插画 / 游戏界面</span><i data-icon="diagonal"></i></span></a>
+<a href="./awake-in-a-dream.html" class="work-card card" data-tags="archive">
+ <span class="card-image"><img width="1280" height="720" loading="lazy" decoding="async" src="./assets/official-awake-banner.webp" alt="Awake in a Dream · 卧室书桌与笔记本电脑的封面插画" data-alt="Awake in a Dream · Cover illustration of a bedroom desk and laptop"><b>2024.12</b></span>
+ <span class="card-info"><strong  data-en="Awake in a Dream">Awake in a Dream</strong><span  data-en="Level design / Interaction programming">关卡设计 / 交互程序</span><i data-icon="diagonal"></i></span></a>
+<a href="./orbiting.html" class="work-card card" data-tags="archive jam">
+ <span class="card-image"><img width="794" height="630" loading="lazy" decoding="async" src="./assets/orbiting-user-cover.webp" alt="ORBITING · 月面设施与游戏标题" data-alt="ORBITING · The game title over a lunar facility"><b>2025.11</b></span>
+ <span class="card-info"><strong  data-en="ORBITING">ORBITING</strong><span  data-en="Environment art / Level layout / 3D modeling">场景搭建 / 关卡布局 / 3D 美术</span><i data-icon="diagonal"></i></span></a>
+<a href="./link-echoes.html" class="work-card card" data-tags="archive jam">
+ <span class="card-image"><img width="2000" height="1125" loading="lazy" decoding="async" src="./assets/link-gameplay-3.webp" alt="林克传说：泡泡的再现 · 蓝色气泡主题的游戏主菜单" data-alt="The Legend of Link: Echoes of Bubble · The blue bubble-themed main menu"><b>2025.01</b></span>
+ <span class="card-info"><strong  data-en="The Legend of Link: Echoes of Bubble">林克传说：泡泡的再现</strong><span  data-en="Card illustration / UI design">卡牌美术 / 游戏界面</span><i data-icon="diagonal"></i></span></a>
+<a href="./alta-centauri.html" class="work-card card" data-tags="archive">
+ <span class="card-image"><img width="1280" height="720" loading="lazy" decoding="async" src="./assets/official-alta-banner.webp" alt="Alta Centauri · 紫色星空与棋盘游戏标志" data-alt="Alta Centauri · Board game logo against a purple sky"><b>2024.10</b></span>
+ <span class="card-info"><strong  data-en="Alta Centauri">Alta Centauri</strong><span  data-en="Game design / Board and card art">桌游设计 / 棋盘与卡牌美术</span><i data-icon="diagonal"></i></span></a></div></section></main>
+  <footer id="contact"></footer>
 </body>
 </html>
