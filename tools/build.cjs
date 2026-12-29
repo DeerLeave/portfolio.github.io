@@ -45,10 +45,7 @@ const coverNotes={
   "黄色背景上的熊熊技研角色与标志",
   "Bear Studio mascot and logo on a yellow background"
  ],
- "11": [
-  "《接星》早期离线演示，右侧显示模型视野和当前按键",
-  "Early offline demo of Star Catch with the model’s view and active keys"
- ],
+"11": ["SNKRX 第 24 关的模型视野与左转、直行、右转三项得分","The model’s view of SNKRX level 24 and its scores for left, straight and right"],
  "12": [
   "环形空间站的机械转盘和外环",
   "The station’s mechanical wheel and outer ring"
@@ -132,7 +129,7 @@ function save(slug,names,desc,body,nav=1,attrs=''){
   <link rel="icon" href="./assets/study/wl.svg">
   <link rel="stylesheet" href="./assets/study/portfolio.css">
   <link rel="stylesheet" href="./assets/study/collection.css">
-  <script src="./assets/study/portfolio.js"></script>${arbor.head(slug)}${slug==="voxel-destruction"?'\n  <link rel="stylesheet" href="./assets/study/support.css">\n  <script defer src="./assets/study/support.js"></script>':""}
+  <script src="./assets/study/portfolio.js"></script>${arbor.head(slug)}${slug==="game-lab"?'\n  <link rel="stylesheet" href="./assets/study/game-model.css">\n  <script defer src="./assets/study/game-model.js"></script>\n  <link rel="stylesheet" href="./assets/study/gameplay.css">\n  <script defer src="./assets/study/gameplay.js"></script>':""}${slug==="voxel-destruction"?'\n  <link rel="stylesheet" href="./assets/study/support.css">\n  <script defer src="./assets/study/support.js"></script>':""}
 </head>
 <body class="catalogue" id="top" data-nav="${nav}" data-title="${esc(names[1])} · Wenpeng Liao" ${attrs}>
   <header id="masthead"></header>
@@ -161,7 +158,7 @@ const workFilters=[['all','全部','All'],['artwork','游戏美术','Game art'],
 const indexIntro=['角色与场景、游戏开发、动画和特效，以及美术工具和游戏 AI 实验。','Games, characters, environments and tools, alongside motion capture research and AI experiments.'];
 const list=(lab=false,old=false)=>{
  const names=lab?['研发实验','R&D Lab']:['作品索引','Projects'];
- const desc=lab?['游戏 AI 学习、角色动作适配、枝叶动力学与体素破坏。','Experiments in game AI, character motion, vegetation dynamics and voxel destruction.']:indexIntro;
+ const desc=lab?['多游戏视觉决策模型、角色动作适配、枝叶动力学与体素破坏。','Experiments in visual policies, character motion, vegetation dynamics and voxel destruction.']:indexIntro;
  const h=lab?title('RESEARCH / DEVELOPMENT',['R&D Lab','R&D Lab']):title('PORTFOLIO / WORKS',names);
  const main=`<section class="wrap directory">
  <div class="intro-row"><div>${h}</div>${duo(desc,'p')}</div>
@@ -191,7 +188,7 @@ function detail(p){
  const links=(p.links||[]).length?`<div class="case-links">${p.links.map(([url,z,e])=>`<a class="text-link" rel="noopener" target="_blank" href="${esc(url)}">${duo([z,e])}${icon('diagonal')}</a>`).join('')}</div>`:'';
  const jumps=p.id===15?'<nav class="capture-jumps" aria-label="实录片段" data-label="Recorded clips">'+[['旋翼下洗','Rotor wash'],['射击命中','Gunfire'],['传送门','Portal'],['完整捕获','Capture']].map((word,index)=>'<a href="#part-'+(index+2)+'">'+icon('play')+duo(word)+'</a>').join('')+'</nav>':'';
  const meta=`<small class="specs">${esc(p.tools)}</small>${links}${jumps}`;
- const heading=p.id===11 ? `<h1 class="lab-heading" data-en="${esc(p.title[1])}">${p.title[0].split(' · ').map(esc).join('<br><span>')}</span></h1>` : duo(p.title,'h1');
+ const heading=duo(p.title,'h1');
  const hero=`<section class="work-intro"><div class="wrap">
   <div class="case-label"><a href="./${page}" class="text-link">${icon('left')}${duo(rnd?['返回研发实验','Back to R&D Lab']:gallery?['返回画廊','Gallery']:archive?['旧作归档','Archive']:['全部项目','All projects'])}</a><span>${label}　/　${esc(p.year)}</span></div>
   <div class="case-front"><div class="brief">${heading}${duo(p.intro,'p')}${meta}</div>
@@ -208,7 +205,8 @@ function detail(p){
  }).join('\n');
  const notes=p.credit?.[0]?`<aside class="case-notes wrap">${duo(['制作信息','Credits'],'b')}${duo(p.credit,'p')}</aside>`:'';
  const trail=`<nav class="case-trail wrap"><a href="${href(prev)}">${icon('left')}<span>${duo(['上一个项目','Previous project'],'small')}${duo(prev.title,'b')}</span></a><a href="${href(next)}"><span>${duo(['下一个项目','Next project'],'small')}${duo(next.title,'b')}</span>${icon('right')}</a></nav>`;
- save(p.slug,p.title,p.id===2?['UE5 体素破坏实录。蓝橙齿轮转成体素后保留表面颜色。房屋在支撑断开后坍塌，碎块还可以拾取和投掷。','UE5 captures of color-preserving mesh voxelization, structural collapse and throwing loose debris to cause further damage.']:p.id===11?['游习室是本地运行的多游戏 AI 学习实验。实验通过玩家示范和自主练习测试模型的跨游戏迁移能力，并在 SNKRX 和《土豆兄弟》中测试战斗移动。','Game Lab is a local platform for learning from player demonstrations and trial and error. Tests cover skill transfer across games and combat movement in SNKRX and Brotato.']:[p.title[0]+' · '+p.role[0]+'。'+p.intro[0].split('。')[0]+'。',p.title[1]+' · '+p.role[1]+'. '+p.intro[1].split('. ')[0].replace(/\.$/,'')+'.'],hero+process+notes+trail,rnd?2:gallery?3:1,p.id===2?'data-case="voxel"':[14,15].includes(p.id)?'data-case="motion"':'');
+ if(p.id===11)return save(p.slug,p.title,p.intro,require('./game-model.cjs')({p,duo,icon})+trail,2,'data-case="policy"');
+ save(p.slug,p.title,p.id===2?['UE5 体素破坏实录。蓝橙齿轮转成体素后保留表面颜色。房屋在支撑断开后坍塌，碎块还可以拾取和投掷。','UE5 captures of color-preserving mesh voxelization, structural collapse and throwing loose debris to cause further damage.']:[p.title[0]+' · '+p.role[0]+'。'+p.intro[0].split('。')[0]+'。',p.title[1]+' · '+p.role[1]+'. '+p.intro[1].split('. ')[0].replace(/\.$/,'')+'.'],hero+process+notes+trail,rnd?2:gallery?3:1,p.id===2?'data-case="voxel"':[14,15].includes(p.id)?'data-case="motion"':'');
 }
 
 function gallery(wip=false){

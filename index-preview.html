@@ -8,7 +8,7 @@
   <meta name="description" content="廖文鹏的技术美术与游戏美术作品集，包括角色设计、三维建模、数字服装、实时特效和美术工具。" data-en-description="Technical art and game art by Wenpeng Liao. Character art, real-time VFX, animation and tools for artists.">
   <link rel="icon" href="./assets/study/wl.svg">
   <link rel="preload" href="./assets/study/jensyn/orbit.webp" as="image">
-  <link rel="stylesheet" href="./assets/study/portfolio.css">
+  <link rel="stylesheet" href="./assets/study/portfolio.css?v=policy-1">
   <script src="./assets/study/portfolio.js"></script>
   <script defer src="./assets/study/arbor-cards.js"></script>
 </head>
@@ -98,8 +98,8 @@
     <section id="lab" class="wrap lab">
       <div class="section-head"><h2><span class="slashes"></span>R&amp;D Lab</h2><span class="secondary-name" data-en="RESEARCH &amp; DEVELOPMENT">研发实验</span><a href="./lab.html" class="text-link"><span data-en="All experiments">全部实验</span><i data-icon="right"></i></a></div>
       <div class="inline-loop"><a href="./game-lab.html" class="lab-frame">
-        <span class="lab-copy"><span class="eyebrow">AI / GAMEPLAY</span><strong data-en="Game Lab">游习室 <small>GAME LAB</small></strong><span data-en="In the teaching build, press F9 to take over, dodge an enemy and give control back to the AI. These six replays come from a separate test of one model across six offline games.">在教学版里，按 F9 接管游戏，示范一次怎么躲开敌人，再把操作交还给 AI。图中是另一组测试，同一套模型在六款离线游戏里各玩了一局。</span><span class="text-link"><span data-en="View project">项目详情</span><i data-icon="diagonal"></i></span></span>
-        <img loading="lazy" src="./assets/study/show-lab/six-games.webp" data-play="./assets/study/show-lab/six-games.gif" width="1280" height="768" alt="游习室 · 六款游戏独立评估回放" data-alt="Game Lab · Six independent evaluation replays">
+        <span class="lab-copy"><span class="eyebrow" data-en="GAME LAB / AI">游习室　/　GAME LAB</span><strong data-en="One visual policy across games">多游戏视觉决策模型</strong><span data-en="Can a model learn two control schemes from pixels and its last input? One set of weights steers the squad in SNKRX and controls eight-way movement in Brotato.">只凭画面和上一次按键，模型能学会两款游戏的走位吗？同一套权重在 SNKRX 里控制转向，在《土豆兄弟》里控制八向移动。</span><span class="text-link"><span data-en="Explore the model">查看模型决策</span><i data-icon="diagonal"></i></span></span>
+        <img loading="lazy" src="./assets/study/policy/steering.webp" data-play="./assets/study/policy/steering-live.webp" width="960" height="540" alt="SNKRX 第 24 关的模型视野与左转、直行、右转三项得分" data-alt="The model’s view of SNKRX level 24 and its scores for left, straight and right">
       </a></div>
     </section>
   </main>

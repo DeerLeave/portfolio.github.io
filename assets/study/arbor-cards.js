@@ -24,6 +24,12 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
  function position(){
   const c=card.getBoundingClientRect(),b=box.getBoundingClientRect();
+  // The policy chart occupies the right side of this particular image.
+  if(motion.endsWith('/policy/steering-live.webp')){
+   button.style.top=(b.bottom-c.top-b.height*.115-42)+'px';
+   button.style.left=(b.left-c.left+b.width*.668-42)+'px';
+   return;
+  }
   button.style.top=(b.top-c.top+12)+'px';
   button.style.left=(b.right-c.left-54)+'px';
  }

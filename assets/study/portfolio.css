@@ -365,14 +365,16 @@ html.modal{overflow:hidden}
  .feature .far-figure img{width:min(123%,935px);top:-3%}
 }
 #works .home-play{position:relative}
-.home-play .loop-button{bottom:auto;top:13px}
+#works .home-play .loop-button{top:12px;right:12px;bottom:auto;left:auto;width:42px;height:42px;min-width:42px;min-height:42px;justify-content:center;padding:0}
+#works .home-play .loop-button span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 @media(max-width:700px){
   .inline-loop .loop-button{min-height:36px;padding:8px;left:8px;bottom:8px}
   .loop-button span{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
 }
 
-.lab-frame>img[src$="six-games.webp"]{width:100%;height:auto;object-fit:contain;max-height:none;aspect-ratio:1280/768}
-.lab .inline-loop .loop-button{bottom:12px;left:auto;right:22px}
+.lab-frame>img[src*="/policy/steering"]{width:100%;height:auto;object-fit:contain;max-height:none;aspect-ratio:16/9}
+.lab .inline-loop .loop-button{bottom:12px;left:12px;right:auto}
+@media(max-width:700px){.lab .inline-loop .loop-button{bottom:auto;top:12px;right:12px;left:auto}.lab .lab-copy{padding-right:62px}.lab .inline-loop .loop-button span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}}
 @media(min-width:701px){.lab-frame .lab-copy{padding-block:clamp(26px,3vw,64px)}}
 
 /* Leave the face and the controls readable in a narrow crop. */

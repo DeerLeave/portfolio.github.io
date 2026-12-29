@@ -4,174 +4,26 @@ window.workList.push(
   "id": 11,
   "slug": "game-lab",
   "title": [
-    "游习室 · 多游戏 AI 学习实验",
-    "Game Lab · Learning to Play Across Games"
+    "游习室 · 多游戏视觉决策模型",
+    "Game Lab · A Visual Policy Across Games"
   ],
   "year": "2026",
   "role": [
-    "教学与回放功能设计 · 试玩评估",
-    "Teaching and replay design, playtesting"
+    "跨游戏学习 · 实验设计与行为分析",
+    "Skill transfer, experiments and behavior analysis"
   ],
-  "tools": "Python / PyTorch / Pygame",
+  "tools": "Python / PyTorch",
   "intro": [
-    "游习室可以在本机记录玩家的画面和按键，供 AI 模仿、练习。换一款游戏，模型能否更快学会走位，还能不能记得原来的操作？封面的六场回放使用同一组权重，每款游戏独立运行。",
-    "Game Lab records gameplay and key presses locally so a model can learn from a player. Does practice in one game help it learn another, and what does it remember? The six replays show one set of weights running independently in six games."
+    "同一套权重能学会两种走位吗？在 SNKRX 里，松开方向键，队伍继续前进。在《土豆兄弟》里，角色会停下。这个视觉模型从连续画面中判断下一步该往哪走。",
+    "In SNKRX, releasing the keys sends the squad straight ahead. In Brotato, it brings the character to a stop. One visual policy learns both controls from sequences of game frames."
   ],
-  "credit": [
-    "教学版、六游戏共享权重实验和第三代实机测试分别运行，成绩按各自的游戏和测试条件统计。",
-    "The teaching build, the six-game shared-weights experiment and the third-generation combat tests ran separately. Each result belongs to its own game and test conditions."
-  ],
-  "cover": "assets/study/show-lab/six-games.webp",
-  "sections": [
-    {
-      "title": [
-        "玩家示范与接管",
-        "Teaching the model by taking control"
-      ],
-      "text": [
-        "在单独的教学版里，按 F9 接管方向键，绕开敌人，再按一次就能交还给 AI。对局结束后，可以选用刚才那段示范来纠正走位，也可以另外录制。",
-        "In the separate teaching build, press F9 to take over the controls, steer around an enemy and press F9 again to hand control back. After the run, save that stretch of play as a correction or record a new demonstration."
-      ],
-      "images": [
-        [
-          "assets/study/show-lab/console.webp",
-          "控制中心 · 录制示范、启动训练和回看对局。",
-          "Control panel for recording demonstrations, training and replaying runs."
-        ],
-        [
-          "assets/study/show-lab/teach.webp",
-          "接管片段与单独录制的示范都保存在本机。",
-          "Takeovers and standalone demonstrations are saved locally."
-        ]
-      ]
-    },
-    {
-      "title": [
-        "混合训练与旧技能复测",
-        "Training on new examples and retesting old skills"
-      ],
-      "text": [
-        "新示范会和旧策略在六款游戏里的操作记录混合训练。训练完成后，候选模型逐款重玩，和上一版及正式版比成绩。只有各项都保留至少九成得分，示范游戏和总体成绩也有提高，才另存为个人模型。",
-        "Training mixes the new demonstration with replays of the previous policy across six games. A candidate replays each game against two baselines, the previous model and the release model. It is saved separately only if it retains at least 90% of both scores in every game and improves the demonstrated games and the overall score."
-      ],
-      "images": [
-        [
-          "assets/study/show-lab/coach.webp",
-          "用示范训练候选模型，原有权重单独保留。",
-          "Corrections train a new candidate without overwriting the original weights."
-        ],
-        [
-          "assets/study/show-lab/review.webp",
-          "CoinRun · 两段独立回放，分别记录模型在不同地图上的跳跃时机。",
-          "CoinRun · Separate replays show the timing of jumps on two different maps.",
-          "assets/study/show-lab/review.gif"
-        ]
-      ]
-    },
-    {
-      "title": [
-        "目标消失后的走位",
-        "Tracking a hidden target"
-      ],
-      "text": [
-        "《雾中信标》的目标只亮一瞬。六游戏实验用卷积网络提取每帧的画面特征，再把上一次按键和帧的先后顺序交给 Transformer。目标消失后，模型还能参考它最后一次出现的位置，结合刚才的移动判断下一步。",
-        "The beacon appears only briefly. In the six-game experiment, a convolutional network extracts visual features from each frame. A Transformer combines them with the previous input and the order of the frames. Once the beacon vanishes, its last visible position and the recent movement still inform the next turn."
-      ],
-      "images": [
-        [
-          "assets/study/show-lab/beacon.webp",
-          "同一开局和初始权重，训练总量相同。平均分配练习时过了 1 波，增加《雾中信标》的练习后，这一局通过全部 6 波。",
-          "Both runs start with the same weights and opening, with equal training budgets. Even allocation cleared one wave. Giving the beacon task extra practice cleared all six in this run.",
-          "assets/study/show-lab/beacon.gif"
-        ]
-      ]
-    },
-    {
-      "title": [
-        "跨游戏迁移",
-        "Transferring a skill"
-      ],
-      "text": [
-        "先练「定向护盾」，再学「惯性收集」，最后回去重玩护盾。两款游戏也按相反顺序测了一遍。模型尝试九种方向输入，根据画面位移判断按键的作用。键位相同时，练过护盾有时能更快学会收集。但算上先练护盾的时间，优势并不稳定。",
-        "The model starts with Directional Shield, learns Inertial Collection and returns to the first task. The test also runs in reverse. It tries nine directional inputs and uses screen movement to infer what each one does. With matching controls, shield practice sometimes speeds up collection training. Counting the initial practice cost removes any consistent advantage."
-      ],
-      "images": [
-        [
-          "assets/study/lab/game-transfer.svg",
-          "惯性收集 · 七个练习阶段的平均成功率。练完第二项再重玩第一项，检查原有动作和成绩是否保留。",
-          "Inertial Collection · Mean success over seven practice checkpoints. A return to the first task tests whether earlier actions and scores persist."
-        ]
-      ]
-    },
-    {
-      "title": [
-        "真人示范与按键记录",
-        "Player demonstrations and inputs"
-      ],
-      "text": [
-        "SNKRX 里的队伍越长，掉头需要的空间越大，转弯也要更早。《土豆兄弟》里的武器会自动开火，走位的关键是找到预警区之间的空隙。同步记录画面和按键，才能看清玩家在哪一刻决定转向。",
-        "A long squad in SNKRX needs room to turn, so players start steering early. In Brotato, weapons fire automatically and the player threads between danger zones. Recording the inputs alongside each frame shows exactly when the player changes course."
-      ],
-      "images": [
-        [
-          "assets/study/show-lab/snkrx-human.webp",
-          "SNKRX 第 7 关 · 玩家绕开敌群后过关。",
-          "SNKRX level 7 · A player circles the enemies and clears the arena.",
-          "assets/study/show-lab/snkrx-human.gif"
-        ],
-        [
-          "assets/study/show-lab/brotato-human.webp",
-          "《土豆兄弟》第 20 波 · 早期真人示范，玩家用 WASD 绕开红色预警区。",
-          "Brotato, wave 20 · An early human demonstration of steering around red warning zones with WASD.",
-          "assets/study/show-lab/brotato-human.gif"
-        ]
-      ]
-    },
-    {
-      "title": [
-        "同一套权重下的实机走位",
-        "Testing one model in two games"
-      ],
-      "text": [
-        "第三代模型共用一组基础权重，结合画面、局部运动和最近 24 步操作选择方向。SNKRX 使用独立源码环境，《土豆兄弟》在 Steam 上运行。后者从新开局起最好连过 5 波，战斗移动由模型控制，购物和升级按规则执行。",
-        "The third-generation model uses screen features, local motion and the last 24 steps to choose a direction. The same base weights ran in an isolated source build of SNKRX and the Steam version of Brotato. The best fresh run in Brotato cleared five waves. The model steered during combat while rules handled purchases and upgrades."
-      ],
-      "images": [
-        [
-          "assets/study/show-lab/snkrx-20b.webp",
-          "SNKRX 第 9 关 · 连续画面来自模型视野，队伍在敌群之间转向。",
-          "SNKRX, level 9 · The model’s view as the formation turns between enemies.",
-          "assets/study/show-lab/snkrx-20b.gif"
-        ]
-      ]
-    },
-    {
-      "title": [
-        "SNKRX 转向路线对照",
-        "Comparing turns in SNKRX"
-      ],
-      "text": [
-        "同一个开局可以回到关键路口，尝试不同的转向组合。36 场单关测试留下 11 个失败样本，提前几秒搜索路线能救回其中 3 场。关闭搜索后，原模型从相同位置接手，结果为 0/11。这个对照区分了搜索找到的路线和模型自己学会的操作。",
-        "The replay system can rewind to a turning point and try alternative sequences. Of 36 single-level trials, 11 ended in defeat. Searching a few seconds earlier recovered three of those runs. With search disabled, the unchanged policy recovered none from the same starting states. This isolates the effect of search from the policy’s learned behavior."
-      ],
-      "images": [
-        [
-          "assets/study/lab/game-trajectory.svg",
-          "第 9 关 · 在关键转弯处搜索八步，再交还原模型，这一局顺利过关。路线按操作日志绘制。",
-          "Level 9 · An eight-step search at the critical turn found a route the original policy could finish. Paths are drawn from the input logs."
-        ],
-        [
-          "assets/study/lab/game-matched.svg",
-          "独立对照 · 同一组 80 个起点，模型和随机操作各过关 64 次。两者转向频率相同，均未启用搜索。",
-          "Separate comparison · The model and random steering each cleared 64 of 80 trials from the same starting states. Both steered at the same frequency with search off."
-        ]
-      ]
-    }
-  ],
-  "coverMotion": "assets/study/show-lab/six-games.gif",
+  "credit": [],
+  "cover": "assets/study/policy/steering.webp",
+  "sections": [],
+  "coverMotion": "assets/study/policy/steering-live.webp",
   "coverAlt": [
-    "共享权重的六款离线游戏，独立评估首局同步回放",
-    "First evaluation runs in six offline games sharing one set of weights"
+    "SNKRX 第 24 关的模型视野与左转、直行、右转三项得分",
+    "The model’s view of SNKRX level 24 and its scores for left, straight and right"
   ]
 },
 {

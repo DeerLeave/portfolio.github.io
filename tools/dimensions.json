@@ -2765,5 +2765,30 @@
   832,
   468,
   108
+ ],
+ "assets/study/policy/steering.webp": [
+  960,
+  540,
+  1
+ ],
+ "assets/study/policy/steering-live.webp": [
+  960,
+  540,
+  36
+ ],
+ "assets/study/policy/turn.png": [
+  128,
+  72,
+  1
+ ],
+ "assets/study/policy/samples.png": [
+  768,
+  432,
+  1
+ ],
+ "assets/study/policy/inputs.png": [
+  32,
+  288,
+  1
  ]
 }
