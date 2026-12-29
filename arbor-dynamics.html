@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
 
-  <title>Arbor Dynamics · Blender 枝叶动力学插件 · 廖文鹏</title>
-  <meta name="description" content="在 Blender 里选中一根侧枝，指定它在哪一帧折断。枝条脱离树冠后，插件接着计算它的翻转和落点。石路上的叶子也会被鞋尖掀起，或被滚动的木桶推到路边。" data-en-description="Pick a branch in Blender and set the frame when it breaks. The simulation takes over as the branch tumbles to the ground. Below the canopy, a passing boot lifts loose leaves and a rolling barrel pushes them aside.">
+  <title>Arbor Dynamics · Blender 植被动力学插件 · 廖文鹏</title>
+  <meta name="description" content="插件从树木和藤蔓的网格中自动提取可编辑的线结构，沿枝条逐段计算弯曲和回弹，带动原模型随风摆动。动画师可以控制树枝在哪里、什么时候折断。落下的叶片会停在台阶上，也会被脚步或滚动的木桶拨开。" data-en-description="Arbor Dynamics extracts an editable network of branches and stems from tree and vine meshes. It simulates how each segment bends and springs back in the wind, then deforms the original mesh. Animators can choose where and when a branch breaks. Fallen leaves settle on steps and scatter underfoot or as a barrel rolls past.">
   <link rel="icon" href="./assets/study/wl.svg">
   <link rel="stylesheet" href="./assets/study/portfolio.css">
   <link rel="stylesheet" href="./assets/study/collection.css">
@@ -17,7 +17,7 @@
 <body class="catalogue" id="top" data-nav="2" data-title="Arbor Dynamics · Vegetation Dynamics for Blender · Wenpeng Liao" >
   <header id="masthead"></header>
   <main id="main"><div class="ar-head wrap"><div class="ar-topline"><a href="./lab.html"><i data-icon="left"></i> R&amp;D Lab</a><span>2026　/　BLENDER 5.2</span></div>
-   <div class="ar-lead"><div><h1>Arbor Dynamics</h1><strong  data-en="Blender tool design and simulation review">Blender 工具交互设计与效果测试</strong><p  data-en="Pick a branch in Blender and set the frame when it breaks. The simulation takes over as the branch tumbles to the ground. Below the canopy, a passing boot lifts loose leaves and a rolling barrel pushes them aside.">在 Blender 里选中一根侧枝，指定它在哪一帧折断。枝条脱离树冠后，插件接着计算它的翻转和落点。石路上的叶子也会被鞋尖掀起，或被滚动的木桶推到路边。</p>
+   <div class="ar-lead"><div><h1>Arbor Dynamics</h1><strong  data-en="Blender vegetation dynamics · Interaction design and testing">Blender 植被动力学插件 · 交互设计与测试</strong><p  data-en="Arbor Dynamics extracts an editable network of branches and stems from tree and vine meshes. It simulates how each segment bends and springs back in the wind, then deforms the original mesh. Animators can choose where and when a branch breaks. Fallen leaves settle on steps and scatter underfoot or as a barrel rolls past.">插件从树木和藤蔓的网格中自动提取可编辑的线结构，沿枝条逐段计算弯曲和回弹，带动原模型随风摆动。动画师可以控制树枝在哪里、什么时候折断。落下的叶片会停在台阶上，也会被脚步或滚动的木桶拨开。</p>
     <nav><a href="#branch"><span  data-en="Interactive model">查看交互模型</span><i data-icon="down"></i></a><a href="#part-1"><span  data-en="Branch break">定时断枝</span><i data-icon="down"></i></a><a href="#part-2"><span  data-en="Wind">风动</span><i data-icon="down"></i></a><a href="#part-3"><span  data-en="Leaf contacts">落叶交互</span><i data-icon="down"></i></a></nav></div>
     <figure class="ar-media">
     <div class="ar-roll" data-loop="./assets/study/arbor/foot-play.webp">
@@ -25,7 +25,7 @@
      <button class="ar-toggle" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
     </div>
     <figcaption><span  data-en="Foot contact　/　A boot brushes the edge of a leaf and flips it forward.">脚步拨叶　/　鞋底扫过叶缘，落叶向前翻起。</span></figcaption></figure>
-   </div></div><section class="ar-zone wrap" id="part-1"><header class="ar-intro"><div><div class="eyebrow"><span class="locator"></span>01 / FRACTURE</div><h2  data-en="Timing a branch break">定时断枝</h2></div><p  data-en="The shot follows one branch all the way to the road. The animator marks point #1917 to break at frame 302. At that frame the plugin releases the link to the parent while keeping the smaller branches and attached leaves together as they tumble.">镜头需要跟拍一根侧枝从断裂到落地的全过程。动画师选中枝点 #1917，指定在第 302 帧折断。插件在这一帧解除它和上游枝段的连接，保留末端分枝和挂叶，整根侧枝随之翻落。</p></header>
+   </div></div><section class="ar-zone wrap" id="part-1"><header class="ar-intro"><div><div class="eyebrow"><span class="locator"></span>01 / FRACTURE</div><h2  data-en="Wind-driven and timed breaks">风力断枝与定时断枝</h2></div><p  data-en="Animators mark a break point and set its strength. With wind-driven breaks enabled, the branch snaps when the wind load exceeds that threshold. To match a character’s action, an animator can instead set an exact frame. Clearing the frame keeps the break point and its strength.">动画师在枝条上选定断点，设置断裂强度。开启风力断枝后，风够强时枝条才会折断。需要配合角色动作时，可以直接指定折断帧。清除时间设置后，断点和强度仍然保留。</p></header>
    <div class="ar-sync" data-sync="snap" data-frames="{&quot;diagram&quot;:&quot;trajectory&quot;,&quot;first&quot;:273,&quot;step&quot;:1,&quot;ticks&quot;:175,&quot;count&quot;:88,&quot;per&quot;:7,&quot;w&quot;:960,&quot;h&quot;:540,&quot;gw&quot;:768,&quot;gh&quot;:512,&quot;poster&quot;:330}">
    <div class="ar-clock" hidden>
     <button class="ar-toggle" type="button"><i data-icon="play"></i><i data-icon="pause"></i></button>
@@ -38,7 +38,7 @@
      <button class="ar-image" type="button" data-group="sync-snap" data-zoom aria-label="放大 · 镜头跟随断枝翻转落向石路" data-label="Enlarge · Tracking shot of a broken branch falling to the path"><img width="1600" height="900" loading="lazy" decoding="async" src="./assets/study/arbor/snap.webp" alt="镜头跟随断枝翻转落向石路" data-alt="Tracking shot of a broken branch falling to the path"><i data-icon="expand"></i></button><button class="ar-toggle ar-mirror" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
 
     </div>
-    <figcaption><span  data-en="Branch fall · 0.4× speed. After release, the branch turns as it falls under gravity.">断枝跟拍 · 0.4 倍速。连接解除后，枝条在重力作用下翻落。</span></figcaption></figure><div><figure class="ar-media">
+    <figcaption><span  data-en="Branch fall · 0.4× speed. After release, the branch turns as it falls under gravity.">侧枝脱离主枝后，在重力作用下翻落。播放速度为原速的 0.4 倍。</span></figcaption></figure><div><figure class="ar-media">
     <div class="ar-roll">
      <button class="ar-image" type="button" data-group="sync-snap" data-zoom aria-label="放大 · 树体、断点和枝条翻落的轨迹" data-label="Enlarge · The tree, the release point and the falling branch"><img width="1152" height="768" loading="lazy" decoding="async" src="./assets/study/arbor/trajectory.webp" alt="树体、断点和枝条翻落的轨迹" data-alt="The tree, the release point and the falling branch"><i data-icon="expand"></i></button><button class="ar-toggle ar-mirror" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
 
@@ -46,8 +46,8 @@
     <figcaption><span  data-en="Gold traces the branch and its break point. The mint line tracks its center of mass including leaves. The tree is blue-gray. F denotes a scene frame.">金色标出侧枝和断口轨迹，青线追踪含叶质心，灰蓝色为母树。图中 F 代表工程帧。</span></figcaption></figure></div></div>
   </div>
    <div class="ar-case">
-     <h3  data-en="Framing the fall and landing">跟拍与落点</h3>
-     <p  data-en="Two things matter in the replay. Does the branch stay in frame as it clears the canopy, and where does it land on the road? It is attached at F301, breaks free at F302, tumbles at F316 and has touched down by F338. Leaf #14738 had no preset cue. It came loose in the wind at F122.">逐帧回看，先看枝条离开树冠时有没有跑出画面，再看它落在路面的什么位置。F301 还连着，F302 断开，F316 在空中翻转，F338 已经触地。单叶特写没有指定时间，叶片 #14738 在 F122 随风脱落。</p>
+     <h3  data-en="How the branch falls">断枝后的运动</h3>
+     <p  data-en="The branch is still attached at frame 301. At frame 302 the plugin disconnects point #1917 from its parent as scheduled. The smaller branches and leaves fall with it. The branch is tumbling at frame 316 and has reached the ground by frame 338.">第 301 帧，侧枝仍与主枝相连。到了指定的第 302 帧，插件断开枝点 #1917 与上游枝段的连接。末端的分枝和树叶随侧枝一起下落，第 316 帧时整根侧枝正在翻转，第 338 帧已触地。</p>
     </div>
    <div class="ar-editor" id="workflow"><div>
  <h3  data-en="Scheduling a branch break">树枝选点与定时折断</h3>
@@ -60,7 +60,7 @@
      <button class="ar-image" type="button" data-group="editor" data-zoom aria-label="放大 · Blender 中的树冠和 Arbor 插件面板" data-label="Enlarge · Tree canopy and the Arbor panel in Blender"><img width="1600" height="900" loading="lazy" decoding="async" src="./assets/study/arbor/ui-material.webp" alt="Blender 中的树冠和 Arbor 插件面板" data-alt="Tree canopy and the Arbor panel in Blender"><i data-icon="expand"></i></button>
      <button class="ar-toggle" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
     </div>
-    <figcaption><span  data-en="Tree · The tree is already selected. The shaded viewport shows its silhouette and the gaps between branches.">树冠 · 视口显示已选中的树。材质视图用来看树冠的轮廓和枝叶间的空隙。</span></figcaption></figure></div>
+    <figcaption><span  data-en="Tree · Select a tree and open the plugin’s structure editor.">树冠 · 选中树木模型，进入插件的线结构编辑模式。</span></figcaption></figure></div>
 <div class="ar-pane" id="editor-lines" hidden><figure class="ar-media">
     <div class="ar-roll" data-loop="./assets/study/arbor/ui-lines-play.webp">
      <button class="ar-image" type="button" data-group="editor" data-zoom aria-label="放大 · 树干、侧枝与藤蔓的线结构" data-label="Enlarge · Wire structure of the trunk, branches and vines"><img width="1600" height="900" loading="lazy" decoding="async" src="./assets/study/arbor/ui-lines.webp" alt="树干、侧枝与藤蔓的线结构" data-alt="Wire structure of the trunk, branches and vines"><i data-icon="expand"></i></button>
@@ -78,13 +78,13 @@
      <button class="ar-image" type="button" data-group="editor" data-zoom aria-label="放大 · 侧枝脱离并落到地面" data-label="Enlarge · The branch separates and falls in the viewport"><img width="1600" height="900" loading="lazy" decoding="async" src="./assets/study/arbor/ui-drop.webp" alt="侧枝脱离并落到地面" data-alt="The branch separates and falls in the viewport"><i data-icon="expand"></i></button>
      <button class="ar-toggle" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
     </div>
-    <figcaption><span  data-en="Cached simulation · A neutral road surface makes it easier to see how the branch turns and where it first touches down.">模拟回放 · 路面临时换成中性色，枝梢转动的方向和第一次触地的位置更清楚。</span></figcaption></figure></div>
+    <figcaption><span  data-en="Simulation · The detached branch rotates about its center of mass as the tip meets the path.">模拟 · 枝条脱离主干后绕重心翻转，枝梢碰到路面。</span></figcaption></figure></div>
 <div class="ar-pane" id="editor-render" hidden><figure class="ar-media">
     <div class="ar-roll" data-loop="./assets/study/arbor/ui-render-play.webp">
      <button class="ar-image" type="button" data-group="editor" data-zoom aria-label="放大 · Cycles 跟拍侧枝从树冠落向路面" data-label="Enlarge · Cycles shot tracking the branch down to the road"><img width="832" height="468" loading="lazy" decoding="async" src="./assets/study/arbor/ui-render.webp" alt="Cycles 跟拍侧枝从树冠落向路面" data-alt="Cycles shot tracking the branch down to the road"><i data-icon="expand"></i></button>
      <button class="ar-toggle" type="button" hidden><i data-icon="play"></i><i data-icon="pause"></i></button>
     </div>
-    <figcaption><span  data-en="Render · The camera follows the same branch as it tumbles out of the canopy and lands on the stone path.">成片 · 同一根侧枝的跟拍镜头。树枝脱离树冠后翻转，枝梢落在石路上。</span></figcaption></figure></div></div>
+    <figcaption><span  data-en="Render · Cycles uses the cached simulation to preserve the timing and trajectory of the break.">渲染 · Cycles 沿用视口中的模拟缓存，保留断枝的时机和运动轨迹。</span></figcaption></figure></div></div>
  </div><div class="ar-crops">
  <figure class="ar-media">
     <div class="ar-roll">
@@ -186,7 +186,7 @@
      <button class="ar-image" type="button" data-group="method" data-zoom aria-label="放大 · 节点移动带动表面顶点转动" data-label="Enlarge · A mesh vertex follows a rotating point"><img width="685" height="548" loading="lazy" decoding="async" src="./assets/study/arbor/method-4.webp" alt="节点移动带动表面顶点转动" data-alt="A mesh vertex follows a rotating point"><i data-icon="expand"></i></button>
 
     </div>
-    <figcaption><span  data-en="04　Deform">04　带动表面</span></figcaption></figure><p  data-en="Rotate each vertex offset with the branch and add it to the new point position.">保留顶点相对节点的偏移，随枝段一起旋转，再移到新的节点位置。</p></div></div></div></section><section class="ar-zone wrap" id="part-3"><header class="ar-intro"><div><div class="eyebrow"><span class="locator"></span>03 / CONTACT</div><h2  data-en="Leaves underfoot">脚步、滚桶与落叶</h2></div><p  data-en="The triangle beneath each leaf sets its resting height, so leaves settle on individual steps. Oriented boxes follow the boot soles and a cylinder follows the barrel. The leaves respond to contact while the boots and barrel keep their original animation.">同一片落叶落在台阶上还是台阶下，取决于脚下是哪一块三角面。插件按地表网格计算支撑高度，再用随鞋底转动的碰撞盒和贴合木桶的圆柱推开叶片。脚和木桶沿原动画运动，叶片单独响应。</p></header><div class="ar-switch" data-switch="ground"><div class="ar-tabs" role="group" aria-label="落叶交互" data-label="Leaf contacts">
+    <figcaption><span  data-en="04　Deform">04　带动表面</span></figcaption></figure><p  data-en="Rotate each vertex offset with the branch and add it to the new point position.">保留顶点相对节点的偏移，随枝段一起旋转，再移到新的节点位置。</p></div></div></div></section><section class="ar-zone wrap" id="part-3"><header class="ar-intro"><div><div class="eyebrow"><span class="locator"></span>03 / CONTACT</div><h2  data-en="Leaves underfoot">脚步、滚桶与落叶</h2></div><p  data-en="Each leaf rests on the surface triangle beneath it, so leaves settle at different heights on the steps. An oriented box follows each boot sole and a cylinder follows the barrel. The boots and barrel keep their original animation as they lift and push the leaves aside.">插件根据叶片下方的地表三角面计算支撑高度，落叶就能分别停在不同的台阶上。鞋底用随脚转动的碰撞盒，木桶用圆柱体。两者沿原动画运动，接触到的叶片会被掀起或推开。</p></header><div class="ar-switch" data-switch="ground"><div class="ar-tabs" role="group" aria-label="落叶交互" data-label="Leaf contacts">
  <button type="button" data-choice="oak" aria-controls="ground-oak" aria-pressed="true"><span  data-en="Barrel">滚桶</span></button><button type="button" data-choice="sole" aria-controls="ground-sole" aria-pressed="false"><span  data-en="Footsteps">脚步</span></button><button type="button" data-choice="treads" aria-controls="ground-treads" aria-pressed="false"><span  data-en="Steps">六级石阶</span></button></div>
  <div class="ar-pane" id="ground-oak" ><div class="ar-sync" data-sync="barrel" data-frames="{&quot;diagram&quot;:&quot;oak&quot;,&quot;first&quot;:122,&quot;step&quot;:2,&quot;ticks&quot;:112,&quot;count&quot;:56,&quot;per&quot;:7,&quot;w&quot;:896,&quot;h&quot;:504,&quot;gw&quot;:756,&quot;gh&quot;:504,&quot;poster&quot;:204}">
    <div class="ar-clock" hidden>
@@ -246,7 +246,7 @@
     <figcaption><span  data-en="At the end of the shot, 90 leaves rest on the six steps and 19 on the landing.">六级台阶上共落了 90 片叶子，平台上另有 19 片。</span></figcaption></figure></div></div>
   </div></div></div>
    <p class="ar-note" data-en="The boots and barrel touched 298 distinct leaves over the full sequence. The heat map isolates changes in velocity caused by contact, tracing the sweep of each toe and the path of the rolling barrel.">整段动画里，脚步和滚桶一共碰到 298 片落叶。热力图只记录碰撞引起的速度变化，能看出鞋尖掀起叶片和桶身推开叶片的位置。</p></section><section class="ar-credit wrap"><h3  data-en="Production &amp; credits">制作与素材</h3><div>
-   <p  data-en="The Blender viewport shows the break settings and cached simulation. The Cycles shots use slow motion to show the instant of contact.">Blender 视口展示断点设置和模拟缓存回放。成片使用 Cycles 渲染，慢放展示枝叶接触的瞬间。</p>
+   <p  data-en="The simulation was cached in Blender and rendered in Cycles. The slow-motion clips do not measure real-time performance.">枝叶运动在 Blender 中预先计算并缓存。Cycles 渲染片段使用慢放，播放速度不代表实时模拟性能。</p>
    <p  data-en="Scene, steps and barrel from European Country Cottage. Trees from cgslav Trees V2. Vines from Creeper Scapes.">场景、石阶与木桶来自《欧式乡村小木屋》。树木取自 cgslav Trees V2，藤蔓取自 Creeper Scapes。</p>
    <p  data-en="Arknights: Endfield character model (祀) © Hypergryph (鹰角网络), for noncommercial display only. Walk cycle from Adobe Mixamo, Unarmed Walk Forward.">《明日方舟：终末地》祀模型 © 鹰角网络，仅作非商业展示。行走动作来自 Adobe Mixamo 的 Unarmed Walk Forward。</p>
   </div></section>

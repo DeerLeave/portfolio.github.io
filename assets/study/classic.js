@@ -151,8 +151,8 @@ window.workList.push(
         "Niagara emitters and drone topology"
       ],
       "text": [
-        "前三张图分别是激光、枪火和传送门的发射器设置。飞行控制、按部位膨胀和捕获判定由队友实现。",
-        "The first three images show the emitters for the laser, gunfire and portal. Teammates implemented flight controls, per-part inflation and capture logic."
+        "激光束随瞄准点移动，子弹击中物体时才会在碰撞处溅出火花。飞行控制、按部位膨胀和捕获判定由队友实现。",
+        "The laser follows the aim point, while projectile collisions trigger impact sparks. Teammates implemented flight controls, per-part inflation and capture logic."
       ],
       "images": [
         [
@@ -210,8 +210,8 @@ window.workList.push(
   ],
   "year": "2026.01–04",
   "role": [
-    "兼职研究员",
-    "Part-time researcher"
+    "Vicon 动作采集与 UE5 动画重定向",
+    "Vicon motion capture and UE5 retargeting"
   ],
   "tools": "Vicon / Live Link / Unreal Engine 5",
   "intro": [
@@ -293,8 +293,8 @@ window.workList.push(
         "Research notes"
       ],
       "text": [
-        "在后续的 MotionSpell 原型里，团队还用动作触发游戏事件。UE5 同时接收动作和语音识别结果，玩家可以边做动作边发出口令。下方是动捕测试的现场照片和研究展板。",
-        "The team later used captured gestures to trigger game events in MotionSpell. The prototype combined gesture and speech recognition in UE5, so players could move and give voice commands at the same time. The photos and posters below document the capture tests."
+        "在后续的 MotionSpell 原型中，UE5 同时接收动作和语音识别结果。玩家可以一边做手势一边发出口令，触发游戏事件。",
+        "In the team’s follow-up prototype, MotionSpell, UE5 combines gesture and speech recognition. Players can trigger game events with a gesture and a spoken command at the same time."
       ],
       "images": [
         [
@@ -612,8 +612,8 @@ window.workList.push(
         "Menus and recipe book"
       ],
       "text": [
-        "暂停按钮用两条竖线，暂停页则在 PAUSE 下画了一角披萨。配方书保留了书脊、纸页和书签，翻到不同订单时，同一套配料图可以按配方重新组合。",
-        "Two bars mark the pause button. A slice of pizza sits below the word PAUSE on the pause screen. The recipe book has a visible spine, pages and a bookmark. Its recipes reuse the same topping illustrations in different combinations."
+        "配方书按订单列出需要的配料。不同页面共用一套食材插画，玩家翻页就能对照配方，找出两份披萨的用料差别。",
+        "The recipe book lists the toppings for each order. Reusing the same ingredient illustrations across pages makes it easy to spot which toppings change between pizzas."
       ],
       "images": [
         [
@@ -796,8 +796,8 @@ window.workList.push(
         "Lunar outpost layout"
       ],
       "text": [
-        "建筑集中在岩壁之间较平坦的地带。俯视时可以核对建筑间距和连接通道，压低镜头后，才看得清设施与岩壁之间的高差。",
-        "The outpost sits on flat ground between rock formations. An overhead view makes it easier to check building spacing and connecting paths. A lower angle shows how far the rock walls rise above the structures."
+        "月面基地建在岩壁之间的平地上，通道顺着地势延伸，连接分散的建筑。",
+        "The lunar outpost occupies level ground between rocky ridges. Paths follow the terrain to connect the buildings."
       ],
       "images": [
         [
@@ -1091,8 +1091,8 @@ window.workList.push(
         "Character details and combat UI"
       ],
       "text": [
-        "详情页只展示单个角色，服装上的细节都看得清。切到战斗画面，一支队伍同时出场，最先能认出的往往是武器和发型的轮廓。",
-        "The detail screen gives one character enough space to show the costume up close. In battle, the whole party shares the screen. At that scale, weapons and hairstyles are quicker to recognize than small costume details."
+        "角色界面能看清衣服上的纹样和配饰。进入战斗后，整支队伍同时出场，玩家主要靠武器和发型的轮廓辨认角色。",
+        "The character screen gives costume patterns and accessories room to stand out. In battle, the whole party shares the screen, so distinctive weapons and hairstyles help players tell the characters apart."
       ],
       "images": [
         [

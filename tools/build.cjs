@@ -206,7 +206,7 @@ function detail(p){
  const notes=p.credit?.[0]?`<aside class="case-notes wrap">${duo(['制作信息','Credits'],'b')}${duo(p.credit,'p')}</aside>`:'';
  const trail=`<nav class="case-trail wrap"><a href="${href(prev)}">${icon('left')}<span>${duo(['上一个项目','Previous project'],'small')}${duo(prev.title,'b')}</span></a><a href="${href(next)}"><span>${duo(['下一个项目','Next project'],'small')}${duo(next.title,'b')}</span>${icon('right')}</a></nav>`;
  if(p.id===11)return save(p.slug,p.title,p.intro,require('./game-model.cjs')({p,duo,icon})+trail,2,'data-case="policy"');
- save(p.slug,p.title,p.id===2?['UE5 体素破坏实录。蓝橙齿轮转成体素后保留表面颜色。房屋在支撑断开后坍塌，碎块还可以拾取和投掷。','UE5 captures of color-preserving mesh voxelization, structural collapse and throwing loose debris to cause further damage.']:[p.title[0]+' · '+p.role[0]+'。'+p.intro[0].split('。')[0]+'。',p.title[1]+' · '+p.role[1]+'. '+p.intro[1].split('. ')[0].replace(/\.$/,'')+'.'],hero+process+notes+trail,rnd?2:gallery?3:1,p.id===2?'data-case="voxel"':[14,15].includes(p.id)?'data-case="motion"':'');
+ save(p.slug,p.title,p.id===2?['UE5 插件将静态网格转换为保留表面颜色的体素。切断支撑会使结构坍塌，玩家还能拾取和投掷碎块，造成二次破坏。','A UE5 plugin converts static meshes into voxels while preserving surface colors. Cutting through supports brings structures down. Players can pick up and throw debris to cause further damage.']:[p.title[0]+' · '+p.role[0]+'。'+p.intro[0].split('。')[0]+'。',p.title[1]+' · '+p.role[1]+'. '+p.intro[1].split('. ')[0].replace(/\.$/,'')+'.'],hero+process+notes+trail,rnd?2:gallery?3:1,p.id===2?'data-case="voxel"':[14,15].includes(p.id)?'data-case="motion"':'');
 }
 
 function gallery(wip=false){
@@ -247,13 +247,18 @@ function profile(){
  [15,['3D 模型与实时特效','3D modeling and real-time VFX'],['无人机机身与旋翼建模，配合 UE5 Niagara 制作旋翼下洗、激光与传送门。','Drone modeling and Niagara effects for rotor wash, laser fire and the capture portal in Unreal Engine 5.']],
  [14,['动作捕捉','Motion capture'],['参与 Vicon 采集和数据清理，通过 Live Link 比对演员与 UE5 角色的动作。','Vicon capture and cleanup, with live comparisons between the performer and the UE5 character over Live Link.']],
  [21,['角色动画与交互','Animation and interaction'],['Spine 骨骼绑定与动画、Unity 动画状态机，以及部分角色控制和交互的 C# 脚本。','Spine rigging and animation, Unity state machines and selected C# scripts for character movement and interaction.']],
- [1,['美术工具与交互设计','Tools for artists'],['在 Arbor Dynamics 中设计选点、定时断枝的操作，对照轨迹检查落点。绑绳工具则用凹面模型测试绳索的贴合与张紧。','For Arbor Dynamics, I designed how artists select and time a break, then checked the landing against the trajectory. For the rope tool, I tested how both modes handle concave surfaces.']],
+ [1,['美术工具与交互设计','Tools for artists'],['为 Arbor Dynamics 设计断点编辑和定时断枝操作，测试风力对枝叶的影响和落叶碰撞。用凹面模型测试绑绳工具的贴面与张紧模式。','I designed controls for placing and timing branch breaks in Arbor Dynamics and tested wind response and leaf collisions. For the rope tool, I tested how surface fitting and tension work across concave shapes.']],
  [9,['AI 辅助角色制作','AI-assisted character art'],['使用 Tripo 分件生成角色，用 MMD 舞蹈检查袖口与手势，标出需要修正的动作。','Part generation in Tripo and MMD motion reviews focused on sleeve clearance and hand poses.']]
  ];
  const timeline=items=>items.map(([date,org,role,desc,id])=>`<article id="${id}" class="timeline-item"><time>${date}</time><div>${duo(org,'h3')}${duo(role,'b')}</div>${duo(desc,'p')}</article>`).join('\n');
- const desc=["我在罗切斯特理工大学（RIT）读游戏设计与开发硕士。最喜欢的工作是做角色，先画出人物设定，再用 Blender 塑造发束，给角色量身做衣服。除了在 RIT MAGIC Spell Studios 参与动捕研究，我也在腾讯做过游戏设计，在叠纸参与过国内发行。","I’m studying for a master’s in Game Design and Development at Rochester Institute of Technology. I especially enjoy sketching characters, shaping locks of hair in Blender and fitting clothes to the model. My work at RIT MAGIC Spell Studios focused on motion capture. I’ve also worked in game design at Tencent and publishing at Papergames."];
+ const bio=[
+  ['如果让我自己描述我自己的话，我会用“四个有”来进行一个概括：有自己的坚持、有自己的底线、有自己的追求、有自己的理解。','If I had to describe myself in four ways, I’d say I have principles I stand by, lines I won’t cross, goals I want to pursue and my own way of seeing things.'],
+  ['“二次元萌萌人”、“游戏屯屯鼠”、“户外背包客”、“手巧工具人”、“狂热收集者”、“热心好市民”、“休闲剧情党”说的都是我。如果说内向和选择困难症是别人对我的第一印象，那么双重人格便可以解释关系熟悉后我性格与态度的反转。','Anime fan, in-game hoarder, backpacker, handy friend, avid collector, good Samaritan and casual gamer who’s here for the story. Those are all me. I tend to come across as quiet and indecisive at first. Once we get to know each other, you might wonder if you’re talking to the same person.'],
+  ['玩熟了一款游戏，再玩同类型的，往往就容易上手些。玩过一些游戏，玩新游戏的时候，总归会有一些经验。我有点好奇，一款会玩游戏的模型，换个游戏以后，还能用上多少之前学到的东西？这也是我开始做《游习室》的原因。','Once I know my way around a game, I usually find it easier to pick up another in the same genre. After a few games, there’s always some experience I can draw on when I try something new. I wondered how much of what a model learns in one game it can use in another. That’s why I started Game Lab.']
+ ];
+ const desc=['廖文鹏的自我介绍、兴趣和游戏经历，以及开始做《游习室》的原因。','A little about me, Wenpeng Liao, the things I enjoy and why I started Game Lab.'];
  save('about',['关于我','About'],desc,`<div class="wrap directory">
- <section class="biography"><div>${title('TECHNICAL ARTIST / GAME ARTIST',['廖文鹏','Wenpeng Liao'])}${duo(desc,'p')}<a class="cta" href="#contact">${duo(['联系我','Contact'])}${icon('mail')}</a></div>
+ <section class="biography"><div>${title('TECHNICAL ARTIST / GAME ARTIST',['廖文鹏','Wenpeng Liao'])}${bio.map(line=>duo(line,'p')).join('\n')}<a class="cta" href="#contact">${duo(['联系我','Contact'])}${icon('mail')}</a></div>
  <img src="./assets/avatar.webp" alt="廖文鹏的插画头像" data-alt="Illustrated avatar of Wenpeng Liao"></section>
  <section class="cv-row">${bar(['技能与案例','Skills in practice'])}<div class="skills">${skills.map(([id,t,d])=>`<article>${duo(t,'h3')}${duo(d,'p')}${id===1?'<div class="tool-links">'+ref(1)+ref(7,['程序化绑绳','Rope tool'])+'</div>':ref(id)}</article>`).join('')}</div></section>
  <section class="cv-row">${bar(['经历','Experience'])}${timeline(rows)}</section>

@@ -78,11 +78,11 @@ module.exports = ({duo,esc,icon,save,byId,dimensions})=>{
  <div class="ar-playlist"><button type="button" class="ar-sequence" aria-pressed="false">${icon('play')}${duo(['连续播放','Play sequence'])}</button>
  ${duo(['Blender 视口录屏与 Cycles 成片','Blender viewport capture and Cycles render'],'small')}</div>
  ${tabs('editor',[
- ['material',['树冠','Tree'],picture('ui-material',['Blender 中的树冠和 Arbor 插件面板','Tree canopy and the Arbor panel in Blender'],['树冠 · 视口显示已选中的树。材质视图用来看树冠的轮廓和枝叶间的空隙。','Tree · The tree is already selected. The shaded viewport shows its silhouette and the gaps between branches.'],'editor')],
+ ['material',['树冠','Tree'],picture('ui-material',['Blender 中的树冠和 Arbor 插件面板','Tree canopy and the Arbor panel in Blender'],['树冠 · 选中树木模型，进入插件的线结构编辑模式。','Tree · Select a tree and open the plugin’s structure editor.'],'editor')],
  ['lines',['线结构','Structure'],picture('ui-lines',['树干、侧枝与藤蔓的线结构','Wire structure of the trunk, branches and vines'],['线结构 · 隐藏树叶和树皮，沿主干追踪要折断的侧枝。','Structure · With the leaves and bark hidden, the branch can be traced back to its parent.'],'editor')],
  ['select',['断点','Break'],picture('ui-snap',['橙色圆环选中了折断位置，面板显示预设的断裂帧','Selected point and its scheduled break in the Arbor panel'],['断点 · 橙色圆环标出枝点 #1917。面板已设为第 302 帧断开，视口停在断开之前。','Break · The orange ring marks point #1917. The panel shows its preset break at frame 302, before playback reaches it.'],'editor')],
- ['drop',['模拟','Cache'],picture('ui-drop',['侧枝脱离并落到地面','The branch separates and falls in the viewport'],['模拟回放 · 路面临时换成中性色，枝梢转动的方向和第一次触地的位置更清楚。','Cached simulation · A neutral road surface makes it easier to see how the branch turns and where it first touches down.'],'editor')],
- ['render',['成片','Render'],picture('ui-render',['Cycles 跟拍侧枝从树冠落向路面','Cycles shot tracking the branch down to the road'],['成片 · 同一根侧枝的跟拍镜头。树枝脱离树冠后翻转，枝梢落在石路上。','Render · The camera follows the same branch as it tumbles out of the canopy and lands on the stone path.'],'editor')]
+ ['drop',['模拟','Cache'],picture('ui-drop',['侧枝脱离并落到地面','The branch separates and falls in the viewport'],['模拟 · 枝条脱离主干后绕重心翻转，枝梢碰到路面。','Simulation · The detached branch rotates about its center of mass as the tip meets the path.'],'editor')],
+ ['render',['成片','Render'],picture('ui-render',['Cycles 跟拍侧枝从树冠落向路面','Cycles shot tracking the branch down to the road'],['渲染 · Cycles 沿用视口中的模拟缓存，保留断枝的时机和运动轨迹。','Render · Cycles uses the cached simulation to preserve the timing and trajectory of the break.'],'editor')]
  ],['断枝演示','Branch break sequence'])}
  </div><div class="ar-crops">
  ${picture('selection',['树枝选点区域的橙色圆环','Orange selection ring on the branch'],['橙色圆环标出侧枝与上游枝段的连接点。','The ring marks where this branch joins its parent.'],'settings',false)}
@@ -115,22 +115,22 @@ module.exports = ({duo,esc,icon,save,byId,dimensions})=>{
     ${picture('foot',['鞋尖掀起路面的落叶','A boot lifts dry leaves off the path'],['脚步拨叶　/　鞋底扫过叶缘，落叶向前翻起。','Foot contact　/　A boot brushes the edge of a leaf and flips it forward.'],'hero',true,true)}
    </div></div>`;
   const first=`<section class="ar-zone wrap" id="part-1">${mark('snap','01','FRACTURE',a)}
-   ${feature('snap',['镜头跟随断枝翻转落向石路','Tracking shot of a broken branch falling to the path'],['断枝跟拍 · 0.4 倍速。连接解除后，枝条在重力作用下翻落。','Branch fall · 0.4× speed. After release, the branch turns as it falls under gravity.'],'trajectory',['树体、断点和枝条翻落的轨迹','The tree, the release point and the falling branch'],['金色标出侧枝和断口轨迹，青线追踪含叶质心，灰蓝色为母树。图中 F 代表工程帧。','Gold traces the branch and its break point. The mint line tracks its center of mass including leaves. The tree is blue-gray. F denotes a scene frame.'])}
+   ${feature('snap',['镜头跟随断枝翻转落向石路','Tracking shot of a broken branch falling to the path'],['侧枝脱离主枝后，在重力作用下翻落。播放速度为原速的 0.4 倍。','Branch fall · 0.4× speed. After release, the branch turns as it falls under gravity.'],'trajectory',['树体、断点和枝条翻落的轨迹','The tree, the release point and the falling branch'],['金色标出侧枝和断口轨迹，青线追踪含叶质心，灰蓝色为母树。图中 F 代表工程帧。','Gold traces the branch and its break point. The mint line tracks its center of mass including leaves. The tree is blue-gray. F denotes a scene frame.'])}
    <div class="ar-case">
-     ${h(['跟拍与落点','Framing the fall and landing'])}
-     ${p(['逐帧回看，先看枝条离开树冠时有没有跑出画面，再看它落在路面的什么位置。F301 还连着，F302 断开，F316 在空中翻转，F338 已经触地。单叶特写没有指定时间，叶片 #14738 在 F122 随风脱落。','Two things matter in the replay. Does the branch stay in frame as it clears the canopy, and where does it land on the road? It is attached at F301, breaks free at F302, tumbles at F316 and has touched down by F338. Leaf #14738 had no preset cue. It came loose in the wind at F122.'])}
+     ${h(['断枝后的运动','How the branch falls'])}
+     ${p(['第 301 帧，侧枝仍与主枝相连。到了指定的第 302 帧，插件断开枝点 #1917 与上游枝段的连接。末端的分枝和树叶随侧枝一起下落，第 316 帧时整根侧枝正在翻转，第 338 帧已触地。','The branch is still attached at frame 301. At frame 302 the plugin disconnects point #1917 from its parent as scheduled. The smaller branches and leaves fall with it. The branch is tumbling at frame 316 and has reached the ground by frame 338.'])}
     </div>
    ${editor()}${viewer()}</section>`;
   const second=`<section class="ar-zone wrap" id="part-2">${mark('wind','02','WIND',b)}${wind()}${methods()}</section>`;
   const third=`<section class="ar-zone wrap" id="part-3">${mark('leaf','03','CONTACT',c)}${contact()}
    ${duo(["整段动画里，脚步和滚桶一共碰到 298 片落叶。热力图只记录碰撞引起的速度变化，能看出鞋尖掀起叶片和桶身推开叶片的位置。","The boots and barrel touched 298 distinct leaves over the full sequence. The heat map isolates changes in velocity caused by contact, tracing the sweep of each toe and the path of the rolling barrel."],'p','class="ar-note"')}</section>`;
   const end=`<section class="ar-credit wrap">${h(['制作与素材','Production & credits'])}<div>
-   ${p(["Blender 视口展示断点设置和模拟缓存回放。成片使用 Cycles 渲染，慢放展示枝叶接触的瞬间。","The Blender viewport shows the break settings and cached simulation. The Cycles shots use slow motion to show the instant of contact."])}
+   ${p(["枝叶运动在 Blender 中预先计算并缓存。Cycles 渲染片段使用慢放，播放速度不代表实时模拟性能。","The simulation was cached in Blender and rendered in Cycles. The slow-motion clips do not measure real-time performance."])}
    ${p(['场景、石阶与木桶来自《欧式乡村小木屋》。树木取自 cgslav Trees V2，藤蔓取自 Creeper Scapes。','Scene, steps and barrel from European Country Cottage. Trees from cgslav Trees V2. Vines from Creeper Scapes.'])}
    ${p(['《明日方舟：终末地》祀模型 © 鹰角网络，仅作非商业展示。行走动作来自 Adobe Mixamo 的 Unarmed Walk Forward。','Arknights: Endfield character model (祀) © Hypergryph (鹰角网络), for noncommercial display only. Walk cycle from Adobe Mixamo, Unarmed Walk Forward.'])}
   </div></section>
   <nav class="case-trail wrap"><a href="./${prev.slug}.html">${icon('left')}<span>${duo(['上一个项目','Previous project'],'small')}${duo(prev.title,'b')}</span></a><a href="./${next.slug}.html"><span>${duo(['下一个项目','Next project'],'small')}${duo(next.title,'b')}</span>${icon('right')}</a></nav>`;
-  save(project.slug,['Arbor Dynamics · Blender 枝叶动力学插件','Arbor Dynamics · Vegetation Dynamics for Blender'],project.intro,hero+first+second+third+end,2)
+  save(project.slug,['Arbor Dynamics · Blender 植被动力学插件','Arbor Dynamics · Vegetation Dynamics for Blender'],project.intro,hero+first+second+third+end,2)
  }
  return {head,cards,detail};
 };

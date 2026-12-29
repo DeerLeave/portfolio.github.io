@@ -55,8 +55,8 @@ window.workList.push(
         "Testing the rig in motion"
       ],
       "text": [
-        "转身时，裙摆和尾巴要跟上身体。手臂从脸前掠过，镜头正好能看清指尖和袖口的位置，也能检查发饰与铃铛会不会滑动。",
-        "Turns reveal how the skirt and tail follow the body. As the arms pass the face, the camera catches the position of the fingertips and cuffs, as well as any sliding in the hair ornaments and bells."
+        "转身时，裙摆和尾巴随身体摆动，发饰与铃铛要稳稳地跟着各自的连接点。双手从脸前交叉时，袖口既要保留宽松的轮廓，也要给手指留出空间。",
+        "The skirt and tail swing through each turn while the hair clips and bells need to stay attached. When the hands cross in front of the face, the cuffs need room for the fingers without losing their wide silhouette."
       ],
       "images": [
         [
@@ -195,25 +195,25 @@ window.workList.push(
   ],
   "year": "2026",
   "role": [
-    "Blender 工具交互设计与效果测试",
-    "Blender tool design and simulation review"
+    "Blender 植被动力学插件\u00a0· 交互设计与测试",
+    "Blender vegetation dynamics · Interaction design and testing"
   ],
   "tools": "Blender 5.2  /  Arbor Dynamics 0.12.1",
   "intro": [
-    "在 Blender 里选中一根侧枝，指定它在哪一帧折断。枝条脱离树冠后，插件接着计算它的翻转和落点。石路上的叶子也会被鞋尖掀起，或被滚动的木桶推到路边。",
-    "Pick a branch in Blender and set the frame when it breaks. The simulation takes over as the branch tumbles to the ground. Below the canopy, a passing boot lifts loose leaves and a rolling barrel pushes them aside."
+    "插件从树木和藤蔓的网格中自动提取可编辑的线结构，沿枝条逐段计算弯曲和回弹，带动原模型随风摆动。动画师可以控制树枝在哪里、什么时候折断。落下的叶片会停在台阶上，也会被脚步或滚动的木桶拨开。",
+    "Arbor Dynamics extracts an editable network of branches and stems from tree and vine meshes. It simulates how each segment bends and springs back in the wind, then deforms the original mesh. Animators can choose where and when a branch breaks. Fallen leaves settle on steps and scatter underfoot or as a barrel rolls past."
   ],
   "cover": "assets/study/arbor/cover.webp",
   "coverMotion": "assets/study/arbor/foot-play.webp",
   "sections": [
     {
       "title": [
-        "定时断枝",
-        "Timing a branch break"
+        "风力断枝与定时断枝",
+        "Wind-driven and timed breaks"
       ],
       "text": [
-        "镜头需要跟拍一根侧枝从断裂到落地的全过程。动画师选中枝点 #1917，指定在第 302 帧折断。插件在这一帧解除它和上游枝段的连接，保留末端分枝和挂叶，整根侧枝随之翻落。",
-        "The shot follows one branch all the way to the road. The animator marks point #1917 to break at frame 302. At that frame the plugin releases the link to the parent while keeping the smaller branches and attached leaves together as they tumble."
+        "动画师在枝条上选定断点，设置断裂强度。开启风力断枝后，风够强时枝条才会折断。需要配合角色动作时，可以直接指定折断帧。清除时间设置后，断点和强度仍然保留。",
+        "Animators mark a break point and set its strength. With wind-driven breaks enabled, the branch snaps when the wind load exceeds that threshold. To match a character’s action, an animator can instead set an exact frame. Clearing the frame keeps the break point and its strength."
       ]
     },
     {
@@ -232,8 +232,8 @@ window.workList.push(
         "Leaves underfoot"
       ],
       "text": [
-        "同一片落叶落在台阶上还是台阶下，取决于脚下是哪一块三角面。插件按地表网格计算支撑高度，再用随鞋底转动的碰撞盒和贴合木桶的圆柱推开叶片。脚和木桶沿原动画运动，叶片单独响应。",
-        "The triangle beneath each leaf sets its resting height, so leaves settle on individual steps. Oriented boxes follow the boot soles and a cylinder follows the barrel. The leaves respond to contact while the boots and barrel keep their original animation."
+        "插件根据叶片下方的地表三角面计算支撑高度，落叶就能分别停在不同的台阶上。鞋底用随脚转动的碰撞盒，木桶用圆柱体。两者沿原动画运动，接触到的叶片会被掀起或推开。",
+        "Each leaf rests on the surface triangle beneath it, so leaves settle at different heights on the steps. An oriented box follows each boot sole and a cylinder follows the barrel. The boots and barrel keep their original animation as they lift and push the leaves aside."
       ]
     }
   ]

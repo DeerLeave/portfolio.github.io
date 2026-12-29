@@ -50,7 +50,7 @@ module.exports=({duo,icon})=>{
  }
  function tasks(){
   return `<div class="wrap rp-tasks">
-  <div>${t('模型自主练习','Independent play','h3')}${p('同一个模型独立玩了三款自制游戏。这次离线测试保留了连续的画面和指令，每一步都能看到模型按了哪些键。','The same third-generation weights play three original games without search. Each continuous excerpt pairs the observation with the command the model issued in response.')}</div>
+  <div>${t('模型自主练习','Independent play','h3')}${p('第三代模型用同一套权重独立玩三款自制游戏。它要记住消失的信标、预判移动目标的位置，还要左右移动接住下落的星星。三项测试都没有启用搜索。','The same third-generation model plays all three games without search. It has to remember a hidden beacon, anticipate where a moving target will be and steer a catcher under falling stars.')}</div>
   <div class="rp-grid">${games.map(([id,z,e,a,b])=>`<article data-roll="${id}">
     <div class="rp-toy">
      <div class="rp-line">${t(z,e,'strong')}<button type="button" class="rp-toggle" aria-label="播放" data-label="Play">${icon('play')}${icon('pause')}</button></div>
